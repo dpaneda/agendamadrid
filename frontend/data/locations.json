@@ -54,13 +54,6 @@
     "latitude": 40.38639943136542,
     "longitude": -3.7010971746900325
   },
-  "c4da057c": {
-    "location_name": "Mercado municipal de Orcasitas",
-    "address": "CALLE VILLABONA 2",
-    "district": "Usera",
-    "latitude": 40.368880585172406,
-    "longitude": -3.715179497757883
-  },
   "620aba3b": {
     "location_name": "Matadero Madrid",
     "address": "PLAZA LEGAZPI 8",
@@ -486,13 +479,6 @@
     "latitude": 40.374166248648216,
     "longitude": -3.7032220308808577
   },
-  "f91fa53f": {
-    "location_name": "Centro Cultural Buero Vallejo (San Blas - Canillejas)",
-    "address": "CALLE BOLTAÑA 27",
-    "district": "SanBlas-Canillejas",
-    "latitude": 40.44477474902185,
-    "longitude": -3.6129105844633775
-  },
   "7f9397e2": {
     "location_name": "Centro Deportivo Municipal Orcasitas",
     "address": "AVENIDA RAFAELA YBARRA 52",
@@ -542,13 +528,6 @@
     "latitude": 40.432243310641894,
     "longitude": -3.7366613378902462
   },
-  "402a0176": {
-    "location_name": "Centro Cultural Julio Cortázar (Moncloa - Aravaca)",
-    "address": "CALLE ANTONIO MACHADO 20",
-    "district": "Moncloa-Aravaca",
-    "latitude": 40.46678417843686,
-    "longitude": -3.7195598670929315
-  },
   "e46a2db9": {
     "location_name": "Centro Cultural Orcasur (Usera)",
     "address": "PLAZA PUEBLO 2",
@@ -597,13 +576,6 @@
     "district": "Villaverde",
     "latitude": 40.34852825960244,
     "longitude": -3.674819952829727
-  },
-  "7c1958bc": {
-    "location_name": "Edificio Sociocultural Marta Escudero Díaz-Tejeiro (Villaverde)",
-    "address": "CALLE CALCIO 1",
-    "district": "Villaverde",
-    "latitude": 40.35118703272002,
-    "longitude": -3.679345889376551
   },
   "2280f84e": {
     "location_name": "Centro Cultural Puerta de Toledo (Centro)",
@@ -737,13 +709,6 @@
     "latitude": 40.350886994103284,
     "longitude": -3.6914981254409645
   },
-  "0f73d594": {
-    "location_name": "Centro Cultural Valdebernardo (Vicálvaro)",
-    "address": "BULEVAR INDALECIO PRIETO 21",
-    "district": "Vicalvaro",
-    "latitude": 40.399832138328044,
-    "longitude": -3.6212720265227873
-  },
   "e2457581": {
     "location_name": "Biblioteca Musical Víctor Espinós",
     "address": "CALLE CONDE DUQUE 9",
@@ -771,6 +736,13 @@
     "latitude": 40.37738097077752,
     "longitude": -3.715659887802671
   },
+  "f91fa53f": {
+    "location_name": "Centro Cultural Buero Vallejo (San Blas - Canillejas)",
+    "address": "CALLE BOLTAÑA 27",
+    "district": "SanBlas-Canillejas",
+    "latitude": 40.44477474902185,
+    "longitude": -3.6129105844633775
+  },
   "b1f7c00c": {
     "location_name": "Teatro Español",
     "address": "CALLE PRINCIPE 25",
@@ -791,6 +763,13 @@
     "district": "Salamanca",
     "latitude": 40.4293927571053,
     "longitude": -3.664846244443566
+  },
+  "7c1958bc": {
+    "location_name": "Edificio Sociocultural Marta Escudero Díaz-Tejeiro (Villaverde)",
+    "address": "CALLE CALCIO 1",
+    "district": "Villaverde",
+    "latitude": 40.35118703272002,
+    "longitude": -3.679345889376551
   },
   "cfdf6f71": {
     "location_name": "Espacio Abierto Quinta de los Molinos",
@@ -881,13 +860,6 @@
     "district": "Barajas",
     "latitude": 40.455320740232835,
     "longitude": -3.5876301858469386
-  },
-  "dae5bf11": {
-    "location_name": "Parque Quinta de los Molinos",
-    "address": "CALLE ALCALA 527",
-    "district": "SanBlas-Canillejas",
-    "latitude": 40.44245748722783,
-    "longitude": -3.6217095632137375
   },
   "7f7d0281": {
     "location_name": "Centro Deportivo Municipal Estadio de Atletismo Vallehermoso (Dirección General de Deporte)",
@@ -1473,12 +1445,6 @@
     "latitude": 40.4636363,
     "longitude": -3.6889212
   },
-  "d3b83b90": {
-    "location_name": "Centro Sefarad-Israel",
-    "address": "Mayor, 69",
-    "latitude": 40.4153333,
-    "longitude": -3.7111881
-  },
   "24d0cdde": {
     "location_name": "C Arte C",
     "address": "de Juan de Herrera, 2",
@@ -1685,6 +1651,12 @@
     "address": "de Fuencarral, 3",
     "latitude": 40.4204426,
     "longitude": -3.7017177
+  },
+  "d3b83b90": {
+    "location_name": "Centro Sefarad-Israel",
+    "address": "Mayor, 69",
+    "latitude": 40.4153333,
+    "longitude": -3.7111881
   },
   "b9af583f": {
     "location_name": "27 Club (The Palace, a Luxury Collection Hotel, Madrid)",
