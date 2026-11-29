@@ -40,13 +40,6 @@
     "latitude": 40.34750435286862,
     "longitude": -3.6756560101604467
   },
-  "4710abd1": {
-    "location_name": "Centro Cultural Galileo (Chamberí)",
-    "address": "CALLE GALILEO 39",
-    "district": "Chamberi",
-    "latitude": 40.433719454283505,
-    "longitude": -3.7104468992841753
-  },
   "910ecd38": {
     "location_name": "Mercado municipal de Jesús del Gran Poder",
     "address": "CALLE JESUS DEL GRAN PODER 42",
@@ -138,13 +131,6 @@
     "latitude": 40.40971737692924,
     "longitude": -3.6529822109115133
   },
-  "58c0410c": {
-    "location_name": "Centro Cultural Antonio Machado (San Blas - Canillejas)",
-    "address": "CALLE SAN ROMAN DEL VALLE 8",
-    "district": "SanBlas-Canillejas",
-    "latitude": 40.420280457570335,
-    "longitude": -3.621730741880216
-  },
   "1b4b08af": {
     "location_name": "Espacio de Igualdad Clara Campoamor. Villaverde",
     "address": "CALLE MARIA MARTINEZ OVIOL 12",
@@ -165,13 +151,6 @@
     "district": "Moratalaz",
     "latitude": 40.40610655994401,
     "longitude": -3.646521482592748
-  },
-  "f07e42d3": {
-    "location_name": "Centro Cultural Zazuar (Villa de Vallecas)",
-    "address": "CALLE ZAZUAR 4",
-    "district": "VillaDeVallecas",
-    "latitude": 40.38281866921273,
-    "longitude": -3.6061377076487906
   },
   "439b2cee": {
     "location_name": "Biblioteca Pública Municipal José Saramago (Fuencarral-El Pardo)",
@@ -229,6 +208,13 @@
     "latitude": 40.41586394930115,
     "longitude": -3.665205626185569
   },
+  "f07e42d3": {
+    "location_name": "Centro Cultural Zazuar (Villa de Vallecas)",
+    "address": "CALLE ZAZUAR 4",
+    "district": "VillaDeVallecas",
+    "latitude": 40.38281866921273,
+    "longitude": -3.6061377076487906
+  },
   "bb29009c": {
     "location_name": "CentroCentro",
     "address": "PLAZA CIBELES 1",
@@ -250,13 +236,6 @@
     "latitude": 40.37959032098656,
     "longitude": -3.62310875744905
   },
-  "3c67bbc4": {
-    "location_name": "Centro Cultural San Francisco La Prensa (Carabanchel)",
-    "address": "CALLE ALISEDA 4",
-    "district": "Carabanchel",
-    "latitude": 40.37691447788016,
-    "longitude": -3.7416256113806847
-  },
   "212de84d": {
     "location_name": "Espacio de Igualdad Elena Arnedo Soriano. Retiro",
     "address": "CALLE ARREGUI Y ARUEJ 31",
@@ -270,6 +249,13 @@
     "district": "Centro",
     "latitude": 40.42577054821346,
     "longitude": -3.700845660719608
+  },
+  "3c67bbc4": {
+    "location_name": "Centro Cultural San Francisco La Prensa (Carabanchel)",
+    "address": "CALLE ALISEDA 4",
+    "district": "Carabanchel",
+    "latitude": 40.37691447788016,
+    "longitude": -3.7416256113806847
   },
   "a7eb6f63": {
     "location_name": "Biblioteca Pública Municipal San Fermín (Usera)",
@@ -410,13 +396,6 @@
     "latitude": 40.42802889001877,
     "longitude": -3.710182353581842
   },
-  "31352bed": {
-    "location_name": "Imprenta Municipal. Artes del libro",
-    "address": "CALLE CONCEPCION JERONIMA 15",
-    "district": "Centro",
-    "latitude": 40.413896825498995,
-    "longitude": -3.7054692169323364
-  },
   "3e02e24f": {
     "location_name": "Parque Forestal Julio Alguacil Gómez",
     "district": "Distrito",
@@ -451,26 +430,19 @@
     "latitude": 40.40912277790706,
     "longitude": -3.6793179644920584
   },
+  "4710abd1": {
+    "location_name": "Centro Cultural Galileo (Chamberí)",
+    "address": "CALLE GALILEO 39",
+    "district": "Chamberi",
+    "latitude": 40.433719454283505,
+    "longitude": -3.7104468992841753
+  },
   "9e9db1a1": {
     "location_name": "Centro Sociocultural Valle Inclán (Fuencarral - El Pardo)",
     "address": "CALLE ARZOBISPO MORCILLO 7",
     "district": "Fuencarral-ElPardo",
     "latitude": 40.48106787416528,
     "longitude": -3.6933504628706095
-  },
-  "9dd9d421": {
-    "location_name": "Centro Sociocultural Cánovas del Castillo (Usera)",
-    "address": "CALLE JULIO AGUIRRE 10",
-    "district": "Usera",
-    "latitude": 40.38627312379031,
-    "longitude": -3.700074755609488
-  },
-  "9e350e28": {
-    "location_name": "Centro Cultural Meseta de Orcasitas (Usera)",
-    "address": "PLAZA ASOCIACION 1",
-    "district": "Usera",
-    "latitude": 40.36969488211539,
-    "longitude": -3.7081179166391824
   },
   "9335e955": {
     "location_name": "Centro de Educación Ambiental y Cultural Maris Stella (Usera)",
@@ -514,12 +486,19 @@
     "latitude": 40.33378974534553,
     "longitude": -3.698026716448742
   },
-  "f6706f88": {
-    "location_name": "Teatro Municipal de Vallecas",
-    "address": "CALLE PASO DE VILLAMANRIQUE 3",
-    "district": "VillaDeVallecas",
-    "latitude": 40.37762362093048,
-    "longitude": -3.6229095774784765
+  "9dd9d421": {
+    "location_name": "Centro Sociocultural Cánovas del Castillo (Usera)",
+    "address": "CALLE JULIO AGUIRRE 10",
+    "district": "Usera",
+    "latitude": 40.38627312379031,
+    "longitude": -3.700074755609488
+  },
+  "31352bed": {
+    "location_name": "Imprenta Municipal. Artes del libro",
+    "address": "CALLE CONCEPCION JERONIMA 15",
+    "district": "Centro",
+    "latitude": 40.413896825498995,
+    "longitude": -3.7054692169323364
   },
   "79c2f491": {
     "location_name": "Auditorio Joaquín Rosado (Moncloa-Aravaca)",
@@ -541,6 +520,13 @@
     "district": "VillaDeVallecas",
     "latitude": 40.36691109856854,
     "longitude": -3.6164419466246676
+  },
+  "58c0410c": {
+    "location_name": "Centro Cultural Antonio Machado (San Blas - Canillejas)",
+    "address": "CALLE SAN ROMAN DEL VALLE 8",
+    "district": "SanBlas-Canillejas",
+    "latitude": 40.420280457570335,
+    "longitude": -3.621730741880216
   },
   "76d6f7b2": {
     "location_name": "Centro Sociocultural Miguel de Cervantes (San Blas - Canillejas)",
@@ -590,13 +576,6 @@
     "district": "Salamanca",
     "latitude": 40.42206923419431,
     "longitude": -3.6629608041639368
-  },
-  "3182d5e2": {
-    "location_name": "Centro Sociocultural Eduardo Chillida (Moratalaz)",
-    "address": "CALLE ARROYO BELINCOSO 9",
-    "district": "Moratalaz",
-    "latitude": 40.40934483353835,
-    "longitude": -3.653036718771371
   },
   "cf403d6c": {
     "location_name": "Centro Sociocultural Marconi (Villaverde)",
@@ -654,27 +633,6 @@
     "latitude": 40.46900764611639,
     "longitude": -3.697595691925329
   },
-  "06f7981c": {
-    "location_name": "Centro Sociocultural García Lorca (Carabanchel)",
-    "address": "CALLE EUGENIA DE MONTIJO 105",
-    "district": "Carabanchel",
-    "latitude": 40.374208184505,
-    "longitude": -3.7510283910283873
-  },
-  "db6fe3f2": {
-    "location_name": "Centro Cultural Fernando Lázaro Carreter (Carabanchel)",
-    "address": "CALLE VERDAD 29",
-    "district": "Carabanchel",
-    "latitude": 40.39164455403764,
-    "longitude": -3.717137582860074
-  },
-  "398d56b6": {
-    "location_name": "Centro Intergeneracional Río Esmeralda",
-    "address": "CALLE RIO ESMERALDA 15",
-    "district": "PuenteDeVallecas",
-    "latitude": 40.382903228859135,
-    "longitude": -3.6520658390631127
-  },
   "69c139db": {
     "location_name": "Auditorio Canal de Panamá (Ciudad Lineal)",
     "address": "CALLE PADRE COLOMA 2",
@@ -729,13 +687,6 @@
     "latitude": 40.3914147,
     "longitude": -3.6972004
   },
-  "74b38acb": {
-    "location_name": "Centro de Ocio y Asesoramiento Juvenil Pipo Velasco (Usera)",
-    "address": "CALLE AVENA 5",
-    "district": "Usera",
-    "latitude": 40.37738097077752,
-    "longitude": -3.715659887802671
-  },
   "f91fa53f": {
     "location_name": "Centro Cultural Buero Vallejo (San Blas - Canillejas)",
     "address": "CALLE BOLTAÑA 27",
@@ -756,6 +707,13 @@
     "district": "Retiro",
     "latitude": 40.40943503279114,
     "longitude": -3.6861797800993257
+  },
+  "45843cb6": {
+    "location_name": "Biblioteca Pública Municipal Gerardo Diego (Villa de Vallecas)",
+    "address": "CALLE MONTE AYA 12",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37790196240434,
+    "longitude": -3.6227296605039516
   },
   "68bf7b77": {
     "location_name": "Centro Sociocultural Maestro Alonso (Salamanca)",
@@ -952,13 +910,6 @@
     "latitude": 40.36902428128397,
     "longitude": -3.710212677306876
   },
-  "94811600": {
-    "location_name": "Centro Sociocultural San Fermín (Usera)",
-    "address": "CALLE ESTAFETA 33",
-    "district": "Usera",
-    "latitude": 40.371654294908154,
-    "longitude": -3.692056897625109
-  },
   "a2e904a5": {
     "location_name": "Nave de Terneras del Centro Cultural Casa del Reloj",
     "address": "PASEO CHOPERA 10",
@@ -1001,6 +952,13 @@
     "latitude": 40.45529252796688,
     "longitude": -3.770356911495524
   },
+  "9e350e28": {
+    "location_name": "Centro Cultural Meseta de Orcasitas (Usera)",
+    "address": "PLAZA ASOCIACION 1",
+    "district": "Usera",
+    "latitude": 40.36969488211539,
+    "longitude": -3.7081179166391824
+  },
   "13dc04c6": {
     "location_name": "Centro Cultural Usera 1",
     "address": "AVENIDA RAFAELA YBARRA 49",
@@ -1036,12 +994,12 @@
     "latitude": 40.39496102590205,
     "longitude": -3.7327634025142253
   },
-  "aaae9f4b": {
-    "location_name": "Colegio Público Gloria Fuertes",
-    "address": "CALLE CENSO 3",
-    "district": "Usera",
-    "latitude": 40.369311628795366,
-    "longitude": -3.7051368370067617
+  "06f7981c": {
+    "location_name": "Centro Sociocultural García Lorca (Carabanchel)",
+    "address": "CALLE EUGENIA DE MONTIJO 105",
+    "district": "Carabanchel",
+    "latitude": 40.374208184505,
+    "longitude": -3.7510283910283873
   },
   "6d0e53b1": {
     "location_name": "Centro Cultural Lope de Vega (Puente de Vallecas)",
@@ -1115,12 +1073,6 @@
     "address": "de la Independencia, 5",
     "latitude": 40.4206267,
     "longitude": -3.6882458
-  },
-  "313506e8": {
-    "location_name": "Barrio de las Letras",
-    "address": "Santa Ana, s/n",
-    "latitude": 40.4147025,
-    "longitude": -3.7008389
   },
   "6e65cecf": {
     "location_name": "Teatros Luchana",
@@ -1499,12 +1451,6 @@
     "latitude": 40.4632213,
     "longitude": -3.6370595
   },
-  "65f0f805": {
-    "location_name": "SOLO CSV",
-    "address": "de San Vicente, 36",
-    "latitude": 40.4204973,
-    "longitude": -3.717292
-  },
   "438080e7": {
     "location_name": "Fundación Casa de México en España",
     "address": "de Alberto Aguilera, 20",
@@ -1670,12 +1616,6 @@
     "latitude": 40.4203039,
     "longitude": -3.6916235
   },
-  "027f0347": {
-    "location_name": "Teatros del Canal",
-    "address": "de Cea Bermúdez, 1",
-    "latitude": 40.4382782,
-    "longitude": -3.705182
-  },
   "e7a6dc9e": {
     "location_name": "Sala Alcalá 31 de la Comunidad de Madrid",
     "address": "de Alcalá, 31",
@@ -1705,6 +1645,12 @@
     "address": "de Preciados, 3",
     "latitude": 40.417669,
     "longitude": -3.7048433
+  },
+  "027f0347": {
+    "location_name": "Teatros del Canal",
+    "address": "de Cea Bermúdez, 1",
+    "latitude": 40.4382782,
+    "longitude": -3.705182
   },
   "7749c453": {
     "location_name": "Paseo de la Castellana",
