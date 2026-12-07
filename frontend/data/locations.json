@@ -1693,12 +1693,6 @@
     "latitude": 40.467976085526,
     "longitude": -3.7562084198
   },
-  "7fb49dd2": {
-    "location_name": "Pequeño Teatro Gran Vía",
-    "address": "Gran Vía, 66",
-    "latitude": 40.422430061313,
-    "longitude": -3.708958625794
-  },
   "305c5b59": {
     "location_name": "Escuela Superior de Ingenieros de Minas",
     "address": "Rios Rosas, 21",
@@ -1710,12 +1704,6 @@
     "address": "de San Vicente, 44",
     "latitude": 40.420888390866,
     "longitude": -3.718807697296
-  },
-  "d5e60251": {
-    "location_name": "Teatro Alcázar",
-    "address": "de Alcalá, 20",
-    "latitude": 40.4177853,
-    "longitude": -3.6990893
   },
   "529045ed": {
     "location_name": "Teatro Lara",
@@ -1734,18 +1722,6 @@
     "address": "de Luchana, 38",
     "latitude": 40.4318433,
     "longitude": -3.6981038
-  },
-  "f8afdb46": {
-    "location_name": "Teatro Soho Madrid",
-    "address": "de España, 6, 1 planta",
-    "latitude": 40.4225603,
-    "longitude": -3.71184
-  },
-  "eec48cba": {
-    "location_name": "Espacio Delicias",
-    "address": "de las Delicias, 61",
-    "latitude": 40.3978281,
-    "longitude": -3.6900165
   },
   "20f77603": {
     "location_name": "Museo Nacional Thyssen-Bornemisza",
@@ -1843,11 +1819,11 @@
     "latitude": 40.368838851422,
     "longitude": -3.684443235397
   },
-  "9d15f421": {
-    "location_name": "Estadio Bernabéu",
-    "address": "de Concha Espina, 1",
-    "latitude": 40.4524318,
-    "longitude": -3.6868084
+  "d5e60251": {
+    "location_name": "Teatro Alcázar",
+    "address": "de Alcalá, 20",
+    "latitude": 40.4177853,
+    "longitude": -3.6990893
   },
   "d2e1acfd": {
     "location_name": "Gran Teatro Pavón",
@@ -1927,11 +1903,11 @@
     "latitude": 40.4235445,
     "longitude": -3.7096594
   },
-  "879fc20a": {
-    "location_name": "Teatro Maravillas",
-    "address": "de Manuela Malasaña, 6",
-    "latitude": 40.4287298,
-    "longitude": -3.7030998
+  "9d15f421": {
+    "location_name": "Estadio Bernabéu",
+    "address": "de Concha Espina, 1",
+    "latitude": 40.4530417,
+    "longitude": -3.6883549
   },
   "cf31c3d5": {
     "location_name": "Espacio Alma",
@@ -1950,6 +1926,18 @@
     "address": "de Serrano, 104",
     "latitude": 40.4342799,
     "longitude": -3.6862284
+  },
+  "eec48cba": {
+    "location_name": "Espacio Delicias",
+    "address": "de las Delicias, 61",
+    "latitude": 40.3978281,
+    "longitude": -3.6900165
+  },
+  "f53c237b": {
+    "location_name": "Teatro Gran Vía",
+    "address": "de Gran Vía, 66",
+    "latitude": 40.4223941,
+    "longitude": -3.7088716
   },
   "7399986c": {
     "location_name": "Galileo Galilei",
@@ -2105,12 +2093,6 @@
     "address": "del Marqués de Casa Riera, 2",
     "latitude": 40.417742,
     "longitude": -3.6961552
-  },
-  "9b2ba2ac": {
-    "location_name": "La Usina",
-    "address": "de Palos de la Frontera, 4",
-    "latitude": 40.4025525,
-    "longitude": -3.6999978
   },
   "dc35bc1f": {
     "location_name": "Real Academia de Bellas Artes de San Fernando",
@@ -2310,35 +2292,11 @@
     "latitude": 40.4385164,
     "longitude": -3.6764022
   },
-  "7aa4af03": {
-    "location_name": "Teatro de la Comedia",
-    "address": "del Príncipe, 14",
-    "latitude": 40.4156207,
-    "longitude": -3.70072
-  },
-  "027f0347": {
-    "location_name": "Teatros del Canal",
-    "address": "de Cea Bermúdez, 1",
-    "latitude": 40.4382782,
-    "longitude": -3.705182
-  },
   "4ab76119": {
     "location_name": "Teatro de la Zarzuela",
     "address": "de Jovellanos, 4",
     "latitude": 40.417129,
     "longitude": -3.6973724
-  },
-  "2f59b0c5": {
-    "location_name": "Estadio Ontime Butarque",
-    "address": "Arquitectura, s/n",
-    "latitude": 40.3394716,
-    "longitude": -3.7627478
-  },
-  "d4e8a4c2": {
-    "location_name": "Live Las Ventas",
-    "address": "de Alcalá , 237",
-    "latitude": 40.4322427,
-    "longitude": -3.6633773
   },
   "9d5eb577": {
     "location_name": "La Riviera",
@@ -2358,6 +2316,12 @@
     "latitude": 40.4190862,
     "longitude": -3.7014813
   },
+  "027f0347": {
+    "location_name": "Teatros del Canal",
+    "address": "de Cea Bermúdez, 1",
+    "latitude": 40.4382782,
+    "longitude": -3.705182
+  },
   "c729b104": {
     "location_name": "Museo Naval",
     "address": "del Prado, 3",
@@ -2369,6 +2333,12 @@
     "address": "de Pontejos",
     "latitude": 40.4158633,
     "longitude": -3.7043273
+  },
+  "7aa4af03": {
+    "location_name": "Teatro de la Comedia",
+    "address": "del Príncipe, 14",
+    "latitude": 40.4156207,
+    "longitude": -3.70072
   },
   "ccabc517": {
     "location_name": "Sala But",
@@ -2411,6 +2381,12 @@
     "address": "Camino del Molino, s/n",
     "latitude": 40.2871803,
     "longitude": -3.8223648
+  },
+  "2f59b0c5": {
+    "location_name": "Estadio Ontime Butarque",
+    "address": "Arquitectura, s/n",
+    "latitude": 40.3394716,
+    "longitude": -3.7627478
   },
   "7749c453": {
     "location_name": "Paseo de la Castellana",
