@@ -54,13 +54,6 @@
     "latitude": 40.4166091081099,
     "longitude": -3.6795930368034804
   },
-  "7c1958bc": {
-    "location_name": "Edificio Sociocultural Marta Escudero Díaz-Tejeiro (Villaverde)",
-    "address": "CALLE CALCIO 1",
-    "district": "Villaverde",
-    "latitude": 40.35118703272002,
-    "longitude": -3.679345889376551
-  },
   "2a930101": {
     "location_name": "Espacio de Igualdad Ana Orantes. Barajas",
     "address": "CALLE PLAYA DE SAN JUAN 6",
@@ -117,8 +110,8 @@
     "latitude": 40.42446957496409,
     "longitude": -3.6504201407465917
   },
-  "4c99e2c3": {
-    "location_name": "Centro Danza Matadero - CDM",
+  "c1904cb3": {
+    "location_name": "Nave 10 Matadero. Creación Dramática Contemporánea",
     "address": "PASEO CHOPERA 14",
     "district": "Arganzuela",
     "latitude": 40.39245798191536,
@@ -159,19 +152,19 @@
     "latitude": 40.38682740756541,
     "longitude": -3.7277493066262406
   },
+  "b1f7c00c": {
+    "location_name": "Teatro Español",
+    "address": "CALLE PRINCIPE 25",
+    "district": "Centro",
+    "latitude": 40.414828532240946,
+    "longitude": -3.700164949543688
+  },
   "96aed5d1": {
     "location_name": "Centro Sociocultural El Greco (Latina)",
     "address": "CALLE EL GRECO 29",
     "district": "Latina",
     "latitude": 40.407316328180464,
     "longitude": -3.747465416906973
-  },
-  "824774c3": {
-    "location_name": "Centro de Cultura Contemporánea CondeDuque",
-    "address": "CALLE CONDE DUQUE 9",
-    "district": "Centro",
-    "latitude": 40.42739911262292,
-    "longitude": -3.710589286287491
   },
   "07486b5c": {
     "location_name": "Teatro de Títeres de El Retiro",
@@ -390,13 +383,6 @@
     "latitude": 40.36902428128397,
     "longitude": -3.710212677306876
   },
-  "c9c45e0d": {
-    "location_name": "Fernán Gómez Centro Cultural de la Villa",
-    "address": "PLAZA COLON 4",
-    "district": "Salamanca",
-    "latitude": 40.4249721516942,
-    "longitude": -3.689948085098791
-  },
   "68bf7b77": {
     "location_name": "Centro Sociocultural Maestro Alonso (Salamanca)",
     "address": "CALLE MAESTRO ALONSO 6",
@@ -544,13 +530,6 @@
     "latitude": 40.49042200599307,
     "longitude": -3.6553467891079854
   },
-  "3c67bbc4": {
-    "location_name": "Centro Cultural San Francisco La Prensa (Carabanchel)",
-    "address": "CALLE ALISEDA 4",
-    "district": "Carabanchel",
-    "latitude": 40.37691447788016,
-    "longitude": -3.7416256113806847
-  },
   "1d11f16a": {
     "location_name": "Biblioteca Pública Municipal María Lejárraga (Hortaleza)",
     "address": "CALLE PRINCESA DE EBOLI 29",
@@ -606,6 +585,13 @@
     "district": "VillaDeVallecas",
     "latitude": 40.38281866921273,
     "longitude": -3.6061377076487906
+  },
+  "3c67bbc4": {
+    "location_name": "Centro Cultural San Francisco La Prensa (Carabanchel)",
+    "address": "CALLE ALISEDA 4",
+    "district": "Carabanchel",
+    "latitude": 40.37691447788016,
+    "longitude": -3.7416256113806847
   },
   "1c1352bf": {
     "location_name": "Biblioteca Pública Municipal David Gistau (Salamanca)",
@@ -690,12 +676,6 @@
     "district": "Salamanca",
     "latitude": 40.426826159507435,
     "longitude": -3.6825349481985135
-  },
-  "1a7c6818": {
-    "location_name": "Centro de Información y Educación Ambiental de Dehesa de la Villa",
-    "district": "Moncloa-Aravaca",
-    "latitude": 40.45914104116349,
-    "longitude": -3.718270563679269
   },
   "a172fa00": {
     "location_name": "Centro Sociocultural Montecarmelo (Fuencarral - El Pardo)",
@@ -821,6 +801,13 @@
     "district": "Fuencarral-ElPardo",
     "latitude": 40.47900813206291,
     "longitude": -3.709138377702435
+  },
+  "7c1958bc": {
+    "location_name": "Edificio Sociocultural Marta Escudero Díaz-Tejeiro (Villaverde)",
+    "address": "CALLE CALCIO 1",
+    "district": "Villaverde",
+    "latitude": 40.35118703272002,
+    "longitude": -3.679345889376551
   },
   "22840c10": {
     "location_name": "Espacio de Igualdad Lucrecia Pérez. Fuencarral-El Pardo",
@@ -976,13 +963,6 @@
     "latitude": 40.434696455692084,
     "longitude": -3.6811127015295853
   },
-  "c2579d97": {
-    "location_name": "Centro Cultural Miguel Hernández (Latina)",
-    "address": "CALLE SERRADILLA 13",
-    "district": "Latina",
-    "latitude": 40.37881526578977,
-    "longitude": -3.7818814193235477
-  },
   "9b3eae76": {
     "location_name": "Espacio de Igualdad Dulce Chacón. Villaverde",
     "address": "CALLE TORDEGRILLOS 32",
@@ -990,11 +970,19 @@
     "latitude": 40.344107374451525,
     "longitude": -3.7166081132911537
   },
-  "3e02e24f": {
-    "location_name": "Parque Forestal Julio Alguacil Gómez",
-    "district": "Distrito",
-    "latitude": 40.36073540960827,
-    "longitude": -3.7177186736043275
+  "824774c3": {
+    "location_name": "Centro de Cultura Contemporánea CondeDuque",
+    "address": "CALLE CONDE DUQUE 9",
+    "district": "Centro",
+    "latitude": 40.42739911262292,
+    "longitude": -3.710589286287491
+  },
+  "c9c45e0d": {
+    "location_name": "Fernán Gómez Centro Cultural de la Villa",
+    "address": "PLAZA COLON 4",
+    "district": "Salamanca",
+    "latitude": 40.4249721516942,
+    "longitude": -3.689948085098791
   },
   "5ec0d445": {
     "location_name": "Biblioteca Pública Municipal Francisco Ayala (Vicálvaro)",
@@ -1128,13 +1116,6 @@
     "district": "Hortaleza",
     "latitude": 40.46155641637237,
     "longitude": -3.6501714580414126
-  },
-  "9c4ab070": {
-    "location_name": "Centro Cultural el Madroño (Vicálvaro)",
-    "address": "CALLE VILLARDONDIEGO 36",
-    "district": "Vicalvaro",
-    "latitude": 40.40529229274289,
-    "longitude": -3.6086152959929514
   },
   "aa25e685": {
     "location_name": "Centro Cultural Fuente de San Pedro - Valderrivas (Vicálvaro)",
@@ -1317,6 +1298,13 @@
     "latitude": 40.427887,
     "longitude": -3.710802
   },
+  "c2579d97": {
+    "location_name": "Centro Cultural Miguel Hernández (Latina)",
+    "address": "CALLE SERRADILLA 13",
+    "district": "Latina",
+    "latitude": 40.37881526578977,
+    "longitude": -3.7818814193235477
+  },
   "cf38b0cd": {
     "location_name": "Nave 10 Matadero (antes Naves del Español)",
     "address": "de la Chopera, 14",
@@ -1329,6 +1317,13 @@
     "district": "Villaverde",
     "latitude": 40.35118703272002,
     "longitude": -3.679345889376551
+  },
+  "9c4ab070": {
+    "location_name": "Centro Cultural el Madroño (Vicálvaro)",
+    "address": "CALLE VILLARDONDIEGO 36",
+    "district": "Vicalvaro",
+    "latitude": 40.40529229274289,
+    "longitude": -3.6086152959929514
   },
   "e46a2db9": {
     "location_name": "Centro Cultural Orcasur (Usera)",
@@ -1358,6 +1353,12 @@
     "latitude": 40.40943503279114,
     "longitude": -3.6861797800993257
   },
+  "1a7c6818": {
+    "location_name": "Centro de Información y Educación Ambiental de Dehesa de la Villa",
+    "district": "Moncloa-Aravaca",
+    "latitude": 40.45914104116349,
+    "longitude": -3.718270563679269
+  },
   "90467d55": {
     "location_name": "Parroquia Santa María la Blanca",
     "address": "PLAZA VILLA DE CANILLEJAS 1",
@@ -1371,13 +1372,6 @@
     "district": "Carabanchel",
     "latitude": 40.39786734087938,
     "longitude": -3.720088245008897
-  },
-  "b1f7c00c": {
-    "location_name": "Teatro Español",
-    "address": "CALLE PRINCIPE 25",
-    "district": "Centro",
-    "latitude": 40.414828532240946,
-    "longitude": -3.700164949543688
   },
   "37375b23": {
     "location_name": "Parroquia de la Asunción de Aravaca",
@@ -1515,13 +1509,6 @@
     "district": "Moratalaz",
     "latitude": 40.39928542551079,
     "longitude": -3.636600379403484
-  },
-  "9576c677": {
-    "location_name": "Parroquia Virgen del Mar",
-    "address": "PLAZA PEONES 3",
-    "district": "SanBlas-Canillejas",
-    "latitude": 40.42655202493092,
-    "longitude": -3.617507770548038
   },
   "eb02bd78": {
     "location_name": "Biblioteca Pública Municipal Pío Baroja (Arganzuela)",
@@ -1861,12 +1848,6 @@
     "latitude": 40.4111951,
     "longitude": -3.693625
   },
-  "4d6147eb": {
-    "location_name": "Biblioteca Histórica UCM Marqués de Valdecilla",
-    "address": "del Noviciado, 3",
-    "latitude": 40.4254782,
-    "longitude": -3.7078981
-  },
   "f019fdda": {
     "location_name": "Capitol Gran Vía",
     "address": "Gran Vía, 41",
@@ -1998,11 +1979,6 @@
     "address": "de Santa Isabel, 52",
     "latitude": 40.4084389,
     "longitude": -3.6941036
-  },
-  "61c10e5d": {
-    "location_name": "Varios locales",
-    "latitude": 40.424982,
-    "longitude": -3.6898922
   },
   "622c74d4": {
     "location_name": "Fundación Canal Sala Castellana 214",
@@ -2292,17 +2268,14 @@
     "latitude": 40.4385164,
     "longitude": -3.6764022
   },
+  "61c10e5d": {
+    "location_name": "Varios locales"
+  },
   "4ab76119": {
     "location_name": "Teatro de la Zarzuela",
     "address": "de Jovellanos, 4",
     "latitude": 40.417129,
     "longitude": -3.6973724
-  },
-  "9d5eb577": {
-    "location_name": "La Riviera",
-    "address": "Bajo de la Virgen del Puerto, s/n",
-    "latitude": 40.4133013,
-    "longitude": -3.7219371
   },
   "52a7cbaa": {
     "location_name": "Paseo de Recoletos",
@@ -2387,6 +2360,12 @@
     "address": "Arquitectura, s/n",
     "latitude": 40.3394716,
     "longitude": -3.7627478
+  },
+  "9d5eb577": {
+    "location_name": "La Riviera",
+    "address": "Bajo de la Virgen del Puerto, s/n",
+    "latitude": 40.4133013,
+    "longitude": -3.7219371
   },
   "7749c453": {
     "location_name": "Paseo de la Castellana",
