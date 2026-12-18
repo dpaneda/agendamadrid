@@ -5018,6 +5018,19 @@
     "formato": "puntual",
     "lid": "9b3eae76"
   },
+  "3702df11537e5a53": {
+    "title": "Defensa y color, ¡los taninos!",
+    "start_time": "10:45:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a1f064f53b562a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "naturaleza",
+      "otros"
+    ],
+    "description": "Actividad dedicada a la divulgación científica sobre el papel de los taninos en la naturaleza.",
+    "formato": "puntual",
+    "lid": "cfdf6f71"
+  },
   "e1091de2c42974d4": {
     "title": "Visita guiada: Del Parque de Aluche a Madrid Río",
     "description": "Ruta de senderismo urbano de 6 km a través de parques, acompañada por un educador ambiental.",
@@ -8247,6 +8260,19 @@
     "description": "Actividad enfocada en la expresión emocional y el bienestar personal.",
     "formato": "puntual",
     "lid": "297b23a2"
+  },
+  "eadadd8e2678335f": {
+    "title": "Proyección: La chica que saltaba a través del tiempo",
+    "start_time": "12:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=881e5dc10be72a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "cine",
+      "destacado"
+    ],
+    "description": "Película de animación centrada en una joven con la capacidad de viajar en el tiempo.",
+    "formato": "puntual",
+    "lid": "95a62894"
   },
   "6ab14c7879f9e0a9": {
     "title": "Ciclo de conferencias: La Constitución española de 1978",
@@ -11540,6 +11566,19 @@
     "price": "gratis",
     "formato": "puntual"
   },
+  "3d8dfe758b4d5124": {
+    "title": "Pasión Vega: Pasión Almodóvar",
+    "description": "Pasión Vega interpreta las canciones más emblemáticas de las películas de Pedro Almodóvar. Un recital homenaje a la banda sonora del cine español.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6ac30e2cfea80a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "destacado",
+      "conciertos"
+    ],
+    "formato": "puntual",
+    "lid": "e411800a"
+  },
   "5c66276bd2e930e2": {
     "title": "Pateando la Dehesa: historia de Madrid",
     "start_time": "11:00:00",
@@ -12635,6 +12674,21 @@
     "formato": "exposicion",
     "lid": "777fee7d"
   },
+  "af2eb033227161c8": {
+    "title": "Ritmos de época: La musicalidad de los años 20",
+    "description": "Taller práctico para aprender los pasos de baile fundamentales inspirados en la música de los años 20. Dirigido a todos los públicos con reserva previa.",
+    "start_time": "12:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=18f9adb72f362a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "danza",
+      "gratis",
+      "talleres"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "9335e955"
+  },
   "49bfb8998b3fabca": {
     "title": "Espectáculo infantil: Rojo",
     "start_time": "12:30:00",
@@ -12774,6 +12828,23 @@
     "price": "gratis",
     "formato": "exposicion",
     "lid": "6ba590e1"
+  },
+  "d22173737032a0cd": {
+    "title": "Senda botánica invernal en Pradolongo",
+    "description": "Recorrido guiado por el parque para observar la evolución de la vegetación durante el invierno. Dirigido a público familiar a partir de 7 años.",
+    "start_time": "11:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a4b7356bd2162a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "naturaleza",
+      "gratis",
+      "infantil",
+      "aire libre",
+      "visitas guiadas"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "9335e955"
   },
   "f1ae21774e4db2fc": {
     "title": "Senda Circuito de Orientación de Pradolongo",
@@ -13582,6 +13653,22 @@
     "price": "0€",
     "formato": "puntual",
     "lid": "02e88678"
+  },
+  "f83db27a6346807c": {
+    "title": "Taller de identificación: Árboles al desnudo",
+    "description": "Actividad de reconocimiento de especies arbóreas durante la época invernal. Taller familiar para mayores de 7 años.",
+    "start_time": "10:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d1e6356bd2162a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis",
+      "naturaleza",
+      "infantil"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "9335e955"
   },
   "b29589dd6b2a715c": {
     "title": "Taller de iniciación a castañuelas (tarde)",
@@ -18170,28 +18257,6 @@
     "is_multi_event": true,
     "formato": "exposicion"
   },
-  "4d2c0264c98bc651": {
-    "title": "VANG VIII. Músicas en vanguardia",
-    "description": "Ciclo de conciertos dedicado a los nuevos discursos de lo sonoro que explora formas vanguardistas de crear, entender y transmitir la música. El programa propone un acercamiento a piezas experimentales que aprovechan el poder sonoro para transformar la percepción.",
-    "start_time": "19:30:00",
-    "url": "https://www.centrocentro.org/musica/vang-VIII-musicas-en-vanguardia",
-    "price": "10 €",
-    "image": "images/events/ebdeb112b732.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/TgfucN4JdUA8AqzNxNeiFz9mW3YwDqp-4-2AJMTd0jM/mtime:1769081052/sites/default/files/eventos/eventos/vang._musicas_en_vanguardia.png",
-      "https://estaticos.esmadrid.com/cdn/farfuture/TkzM7-X61BcC7MTjJ9NHMdqtRcxiSzNgIzegdSul7xQ/mtime:1769081492/sites/default/files/eventos/eventos/jurg_frey_y_phill_niblock_-_cuartetos_de_cuerda.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/oe_vEJTl4MzV8GutBSG6rCxxvDSekQpS5COqPhxpyLE/mtime:1769081698/sites/default/files/eventos/eventos/_vacio_-_musica_de_ustvolskaya_y_feldman_en_dialogo_con_musica_barroca._marino_formenti.png",
-      "https://estaticos.esmadrid.com/cdn/farfuture/QNasVty0zoDAf74Bt5KTaaRdNYO-X0o6pQKayOceCYw/mtime:1769081810/sites/default/files/eventos/eventos/maryanne_amacher_-_plaything.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/vang-musicas-vanguardia-centrocentro",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "bb29009c"
-  },
   "7c7d9c9a522fc110": {
     "title": "No me toques el cuento",
     "description": "Una gamberra comedia musical que ofrece una visión satírica y actualizada de las princesas Disney. La obra explora la realidad de sus vidas tras el matrimonio a través de una montaña rusa de emociones, música y baile.",
@@ -18572,22 +18637,6 @@
     ],
     "formato": "exposicion",
     "lid": "9d15f421"
-  },
-  "2df59d6878f39f4d": {
-    "title": "Nuria Fergó",
-    "description": "La cantante celebra sus 25 años de trayectoria musical con un concierto íntimo acompañada únicamente por un piano. El espectáculo ofrece un repaso emotivo por sus temas más destacados en una versión desnuda y sincera.",
-    "start_time": "21:00:00",
-    "url": "https://espacioalma.es/eventos/nuria-fergo   ",
-    "price": "Desde 25 €",
-    "image": "images/events/fe3fc4473b9c.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/nuria-fergo-espacio-alma",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos",
-      "flamenco"
-    ],
-    "formato": "exposicion",
-    "lid": "cf31c3d5"
   },
   "2020a440c5ea5752": {
     "title": "Dino Kids Experience",
@@ -19647,21 +19696,6 @@
     ],
     "formato": "exposicion",
     "lid": "54913fe0"
-  },
-  "af1e8751696e6457": {
-    "title": "Exposición conmemorativa: Antonio Lamela, arquitecto 1926-2017",
-    "description": "La muestra recorre la obra y trayectoria profesional del arquitecto Antonio Lamela a través de una selección de maquetas, planos, fotografías y documentación audiovisual. La exposición se realiza con motivo del centenario de su nacimiento.",
-    "url": "https://www.lamela.com/noticia-de-prensa/exposicion-conmemorativa/",
-    "price": "Gratis",
-    "image": "images/events/5f0611b7db78.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/exposicion-conmemorativa-antonio-lamela-arquitecto-1926-2017-coam",
-    "source": "esmadrid",
-    "categories": [
-      "exposiciones",
-      "gratis"
-    ],
-    "formato": "exposicion",
-    "lid": "1e352ee3"
   },
   "f665f9d1ad50a66f": {
     "title": "Tras la casa del artista. Arquitecturas del Museo Sorolla (1905-2026)",
@@ -21023,21 +21057,6 @@
     ],
     "formato": "exposicion",
     "lid": "d0b9c3cf"
-  },
-  "77641bede4d23c80": {
-    "title": "Jowell & Randy - 3D",
-    "description": "El dúo puertorriqueño celebra sus dos décadas de trayectoria con un espectáculo inmersivo que fusiona música urbana con una puesta en escena de efectos visuales y lumínicos. El concierto repasa sus grandes éxitos y la evolución de su sonido a lo largo de su carrera.",
-    "start_time": "18:30:00",
-    "url": "https://www.movistararena.es/programacion/evento/jowell-y-randy-3d",
-    "price": "Desde 55 €",
-    "image": "images/events/d3c743c4b8b0.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/jowell-randy-3d-movistar-arena",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "formato": "puntual",
-    "lid": "1f1e0e14"
   },
   "52578c14db5d4ead": {
     "title": "Tierra bendita. Ballet Flamenco de Andalucía",
