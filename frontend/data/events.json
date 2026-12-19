@@ -39,6 +39,22 @@
     "formato": "exposicion",
     "lid": "c1904cb3"
   },
+  "b1401dce0c5d8c89": {
+    "title": "41ª Muestra del Libro Infantil y Juvenil en Biblioteca Ángel González",
+    "description": "Selección de las novedades literarias más destacadas del año anterior para valorar y recomendar lecturas. Es una guía útil para el fomento de la lectura en jóvenes y niños.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d013ccb71e462a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "exposiciones",
+      "literatura",
+      "infantil",
+      "gratis"
+    ],
+    "price": "0",
+    "is_multi_event": true,
+    "formato": "exposicion",
+    "lid": "b2aea691"
+  },
   "125b0f24a27426fa": {
     "title": "41ª Muestra del Libro Infantil y Juvenil",
     "description": "Selección destacada de las novedades literarias publicadas en el último año. Sirve como guía de lectura y recomendación para jóvenes lectores.",
@@ -53,6 +69,20 @@
     "is_multi_event": true,
     "formato": "exposicion",
     "lid": "f3bebf71"
+  },
+  "56a4aca57d583a3e": {
+    "title": "Cuentacuentos 'Me lo contó un pajarito' por Alejandra Venturini",
+    "description": "Sesión de cuentacuentos a cargo de Alejandra Venturini en el marco de la Muestra del Libro Infantil y Juvenil. Una actividad dedicada al público infantil en la Biblioteca Ángel González.",
+    "start_time": "17:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=79a698bd0c132a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "infantil",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "b2aea691"
   },
   "9f09f126d1c6a3e7": {
     "title": "Concierto 'A dos lenguas' con Paco Arrojo",
@@ -306,21 +336,6 @@
     "formato": "puntual",
     "lid": "c1904cb3"
   },
-  "b5cb0f5bb13ad3d9": {
-    "title": "Alicia en el País de las Maravillas - Cía. La Maleta de Los Cuentos",
-    "description": "Espectáculo infantil donde Alicia vive aventuras alocadas junto a personajes fantásticos. Una adaptación teatral que sumerge a los más pequeños en un mundo mágico.",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=24abd6746c632a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "teatro",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "8d90c6ff"
-  },
   "c26fd7d2457625dd": {
     "title": "X Festival de Góspel: All4Gospel",
     "description": "Festival de música góspel con voces potentes y una puesta en escena vibrante. Combina talento y pasión en un espectáculo cercano.",
@@ -335,21 +350,6 @@
     "is_multi_event": true,
     "formato": "festival",
     "lid": "395f476b"
-  },
-  "286217e921474b20": {
-    "title": "Concierto: Alma de Copla",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7be072ec20042a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "flamenco",
-      "gratis"
-    ],
-    "description": "Espectáculo musical centrado en el género de la copla española.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "e2457581"
   },
   "208174a3d8462146": {
     "title": "Ama la naturaleza. Exposición de acuarelas",
@@ -446,6 +446,18 @@
     "formato": "exposicion",
     "lid": "314b42da"
   },
+  "fe8f2ce110966a49": {
+    "title": "Obra de teatro 'Aquel último tiburón'",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6209b10dc2882a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "destacado"
+    ],
+    "description": "Representación teatral contemporánea que explora nuevas narrativas escénicas.",
+    "formato": "puntual",
+    "lid": "95a62894"
+  },
   "8b32ebf53771435e": {
     "title": "Aquelarre de humor",
     "description": "Show de comedia que mezcla astrología, tarot, música e improvisación. Forma parte del Ciclo Ventanas.",
@@ -462,6 +474,21 @@
     "formato": "puntual",
     "lid": "4ec30898"
   },
+  "137af2c3eaf5ee71": {
+    "title": "Visita guiada: Árboles de El Retiro",
+    "description": "Itinerario por el Parque de El Retiro para descubrir sus casi 170 especies arbóreas. Un recorrido por este tesoro de biodiversidad en el corazón de Madrid.",
+    "start_time": "11:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=31af9ea9aeb09810VgnVCM1000001d4a900aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "naturaleza"
+    ],
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "d6969a3d"
+  },
   "189e1fd492e9d810": {
     "title": "Archivos que queman y claman",
     "description": "Proyecto de investigación y creación artística sobre la memoria y las desapariciones en contextos fronterizos. Una reflexión sobre cómo archivamos la pérdida.",
@@ -472,19 +499,6 @@
     ],
     "formato": "exposicion",
     "lid": "95a62894"
-  },
-  "2a487bf11f76f5c0": {
-    "title": "Arriba y abajo: Exposición de cómics de Xavi Socías",
-    "description": "Muestra de cómic organizada con motivo del Día Internacional de las Montañas. Retrata la vida en las alturas y los descensos.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=70175d8890212a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "exposiciones",
-      "gratis"
-    ],
-    "price": "0€",
-    "formato": "exposicion",
-    "lid": "0418b21d"
   },
   "c53b0f0d393ac501": {
     "title": "Exposición: Artemisia. La magia de la luna",
@@ -499,6 +513,20 @@
     "price": "Gratis",
     "formato": "exposicion",
     "lid": "0b80dbd8"
+  },
+  "bb4c9194baae9070": {
+    "title": "Visita guiada: Artes en el Retiro",
+    "description": "Itinerario para conocer el papel de los jardines de El Buen Retiro como espacio de mecenazgo y expresión artística histórica. Descubre las obras ocultas en el parque.",
+    "start_time": "11:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=966be285c53d0a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis"
+    ],
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "d6969a3d"
   },
   "836aba2f65b5be32": {
     "title": "Taller de Arteterapia",
@@ -582,7 +610,7 @@
     "title": "Audición de villancicos (Alumnos de Aymée Guerrero)",
     "description": "Concierto navideño con villancicos tradicionales y modernos interpretados por alumnos con voz, piano y cuerdas.",
     "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=04e52c5052212a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dbc5f813f3712a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
@@ -962,7 +990,7 @@
   "3f94f013cfe89ca8": {
     "title": "Belén popular tradicional con materiales reciclados",
     "description": "Belén artesanal elaborado con materiales reciclados por Moisés Cuerva en el Centro de Mayores Luca de Tena.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=98e4234ad4212a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6ad4234ad4212a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -970,7 +998,7 @@
       "gratis"
     ],
     "formato": "exposicion",
-    "lid": "a2e904a5"
+    "lid": "395f476b"
   },
   "fab0c2d723324d03": {
     "title": "Belén viviente",
@@ -1069,22 +1097,6 @@
     "formato": "puntual",
     "lid": "9335e955"
   },
-  "f1ea84bd71960f60": {
-    "title": "Biodanza en el Espacio de Igualdad Nieves Torres",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=8d3abb27ea251a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "danza",
-      "talleres",
-      "gratis",
-      "bienestar"
-    ],
-    "description": "Taller de biodanza para conectar con el bienestar a través del movimiento y la expresión en grupo.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "040b80fc"
-  },
   "0437eeda9ee81c4a": {
     "title": "Biodanza: bienvenida al invierno",
     "start_time": "10:00:00",
@@ -1111,19 +1123,6 @@
     "description": "Representación teatral dirigida al público infantil sobre una historia de amistad intergaláctica.",
     "formato": "puntual",
     "lid": "07486b5c"
-  },
-  "00b8638874cabc1b": {
-    "title": "Bodas de sangre",
-    "description": "La Compañía La Tramoya presenta una adaptación de la tragedia rural de Federico García Lorca con un marcado carácter integrador. La obra explora temas como el folclore, la poesía, la venganza y el amor en una comunidad marcada por los conflictos familiares.",
-    "start_time": "10:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5209ff70c6c12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro"
-    ],
-    "price": "Desde 15 €",
-    "formato": "puntual",
-    "lid": "68bf7b77"
   },
   "7790546d1454baa8": {
     "title": "Bola mágica y hadas de Navidad",
@@ -1152,6 +1151,20 @@
     "price": "0",
     "formato": "puntual",
     "lid": "7fb097ff"
+  },
+  "291f9bc702c91ee1": {
+    "title": "Concierto de Navidad Celta por Bras Rodrigo",
+    "description": "El gaitero y compositor asturiano presenta su nuevo álbum de temática navideña en la plaza de Isabel II. Un recital al aire libre para celebrar las fiestas.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9b6c9046b0482a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "aire libre",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual"
   },
   "8cea388aa9108b3b": {
     "title": "Buen día, dije",
@@ -1211,7 +1224,8 @@
   "5d1c2087e89eec69": {
     "title": "Cabalgata de los Reyes Magos - San Fermín",
     "description": "Desfile tradicional de los Reyes Magos por el distrito de Usera recorriendo diversas avenidas y calles.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a7c3e1bfcf032a10VgnVCM100000891ecb1aRCRD",
+    "start_time": "17:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c978c116f8d02a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -1222,7 +1236,8 @@
       "2027-01-04",
       "2027-01-05"
     ],
-    "formato": "puntual"
+    "formato": "puntual",
+    "lid": "94811600"
   },
   "767560c0a956d72b": {
     "title": "Cabalgata de los Reyes Magos en Puente de Vallecas",
@@ -1350,7 +1365,7 @@
   "4d6f91d346d91db6": {
     "title": "Café entre nosotras: grupo de diálogo y movimiento",
     "start_time": "16:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=87c8319daa69e910VgnVCM100000891ecb1aRCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=30c52a2f94f52a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "danza",
@@ -1358,7 +1373,7 @@
       "gratis"
     ],
     "description": "Espacio de encuentro social y participativo para mujeres. Incluye actividades corporales y de intercambio de experiencias.",
-    "formato": "exposicion",
+    "formato": "puntual",
     "lid": "314b42da"
   },
   "abfa0cce727ab0d8": {
@@ -1482,21 +1497,6 @@
     "formato": "festival",
     "lid": "ffd2ae70"
   },
-  "a88c3d5112c5fb18": {
-    "title": "Ciclo: La Constitución española de 1978",
-    "description": "Ciclo de tres conferencias sobre el impacto histórico, jurídico y político de la Constitución española. Evento cancelado.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=ca16040b9db32a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis"
-    ],
-    "price": "0",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "61a0fba7"
-  },
   "2fc1bb5696dadd32": {
     "title": "Canta juegos",
     "description": "Espectáculo musical familiar con personajes entrañables como la Vaca Lola y el Cocodrilo. Un viaje lleno de ritmo y valores para todos los públicos.",
@@ -1543,21 +1543,6 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "1a630411"
-  },
-  "e1764a072208c451": {
-    "title": "Taller de canto en colectivo",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=722615bfea68d910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "conciertos",
-      "gratis"
-    ],
-    "description": "Actividad grupal destinada a fomentar el canto y la expresión vocal.",
-    "price": "0€",
-    "formato": "exposicion",
-    "lid": "a2e904a5"
   },
   "76c56ea2fa85f88d": {
     "title": "Capítulo XXXVII: Botánica musical",
@@ -1659,8 +1644,7 @@
   "4c7d9664e24fe7d3": {
     "title": "Cartero Real",
     "description": "Actividad navideña donde los niños pueden entregar sus cartas a los Reyes Magos con ayuda del Cartero Real.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6df2fc698ef32a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d385ccdb19b32a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -1668,8 +1652,8 @@
       "gratis"
     ],
     "price": "0",
-    "formato": "puntual",
-    "lid": "61a0fba7"
+    "formato": "exposicion",
+    "lid": "ff4b611f"
   },
   "0c52dc0bb9ea54e3": {
     "title": "Cartero Real en el Centro Cultural Sanchinarro",
@@ -1808,20 +1792,6 @@
     "formato": "puntual",
     "lid": "bfbdbd85"
   },
-  "b3693a1c993335ef": {
-    "title": "Conferencia: China 2050. Evolución y desarrollo en el siglo XXI",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=00e1321ff1472a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis"
-    ],
-    "description": "Ponencia impartida por Pedro Lavado y Alberto Carbajo sobre el futuro y desarrollo del gigante asiático. Un análisis profundo sobre el panorama económico y social actual.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "12355570"
-  },
   "7d443ea6a3b443fc": {
     "title": "Obra infantil: Chinchulina y el Ruiseñor de la China",
     "start_time": "12:30:00",
@@ -1834,20 +1804,6 @@
     "description": "Espectáculo de teatro infantil basado en el cuento clásico. Una experiencia cultural diseñada para los más pequeños de la casa.",
     "formato": "puntual",
     "lid": "07486b5c"
-  },
-  "bbd8351941c855bb": {
-    "title": "Chocolatada vecinal navideña",
-    "start_time": "10:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=cf8c2275ac632a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gratis",
-      "gastronomía"
-    ],
-    "description": "Evento comunitario con motivo de las fiestas navideñas. Una ocasión para compartir chocolate caliente con los vecinos.",
-    "formato": "puntual",
-    "lid": "212de84d"
   },
   "917a24b59fa39a4e": {
     "title": "Chocolatada y Golden Sax en Zofío (Usera)",
@@ -1874,6 +1830,10 @@
       "conciertos",
       "infantil"
     ],
+    "dates": [
+      "2026-12-20",
+      "2026-12-26"
+    ],
     "formato": "puntual",
     "lid": "1a009f5e"
   },
@@ -1890,6 +1850,20 @@
     "is_multi_event": true,
     "formato": "exposicion",
     "lid": "c6c5db82"
+  },
+  "7a6e93625e41068d": {
+    "title": "Christmas Rock Project en Plaza de Isabel II",
+    "description": "Concierto en directo que fusiona éxitos navideños con grandes himnos del rock. Un evento musical al aire libre pensado para todos los públicos.",
+    "start_time": "20:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6708565a71482a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "aire libre",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual"
   },
   "18607ee4944a6ffa": {
     "title": "Christmas Rock: Especial Navideño",
@@ -2014,35 +1988,6 @@
     "is_multi_event": true,
     "formato": "festival"
   },
-  "07cf2774b15884a9": {
-    "title": "Ciclo de talleres sobre salud financiera",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0bd484a061812a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Ciclo de sesiones informativas sobre gestión y planificación de la salud financiera personal.",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "65a790aa"
-  },
-  "73633ac831674629": {
-    "title": "Conferencia: Shakespeare, un autor de secretos y pasiones",
-    "description": "Sesión divulgativa sobre la vida y obra de William Shakespeare dentro del Ciclo de Literatura Clásica Universal.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5cf8bbae85d02a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis",
-      "literatura"
-    ],
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "f07e42d3"
-  },
   "7ea849a5aad4d41f": {
     "title": "Taller Reflexapiens: Caricias y refuerzos",
     "start_time": "18:30:00",
@@ -2072,20 +2017,19 @@
     "formato": "festival",
     "lid": "3c67bbc4"
   },
-  "c70d5d5b322aa319": {
-    "title": "Ciclo 'Mujeres que avanzan: fortalezas en acción'",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0324fdabd879e910VgnVCM200000f921e388RCRD",
+  "b8c1a628a6c4c147": {
+    "title": "Conferencia: La cuestión judía: un espejo de nuestro tiempo",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5cadd277dc382a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
-      "talleres",
+      "conferencias",
       "gratis"
     ],
-    "description": "Serie de talleres enfocados en el empoderamiento y la puesta en valor de las capacidades de las mujeres. Un espacio para el crecimiento personal y el fortalecimiento de habilidades.",
+    "description": "Sesión dentro del ciclo 'Prometeo en el jardín' dedicada a analizar la historia y relevancia de la cuestión judía.",
     "price": "0",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "a7eb6f63"
+    "formato": "puntual",
+    "lid": "12355570"
   },
   "35549147d81ab745": {
     "title": "Ciclo ¡Madrid, menuda historia!",
@@ -2102,33 +2046,6 @@
     "is_multi_event": true,
     "formato": "festival",
     "lid": "a7eb6f63"
-  },
-  "43d1f203d229e448": {
-    "title": "Ciclo: Resonancias, la música que transforma",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b60cabe0ea632a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "description": "Programa de conciertos enfocados en la música como elemento de transformación social y personal.",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "e2457581"
-  },
-  "d5a5f6d9c28e3f55": {
-    "title": "CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4045337d4cb32a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "destacado"
-    ],
-    "description": "Debate sobre el edadismo y la perspectiva de género dentro de la industria audiovisual. Organizado por la asociación CIMA.",
-    "formato": "puntual",
-    "lid": "95a62894"
   },
   "52c4140cce3883b5": {
     "title": "Cine Club: Andrzej Zulawski, El amor sin límites",
@@ -2216,20 +2133,6 @@
     "formato": "exposicion",
     "lid": "1c1352bf"
   },
-  "c4c81a6eca0ebd0d": {
-    "title": "Cineclub: Cine chino del nuevo milenio",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9a9766c659931a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "gratis"
-    ],
-    "description": "Ciclo de proyecciones cinematográficas dedicado a explorar las obras más representativas del cine chino contemporáneo.",
-    "price": "Gratis",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "5b0073c9"
-  },
   "1d63ce1ccf0935c0": {
     "title": "Cinefórum Isabel Sánchez: 'Ex Machina'",
     "start_time": "18:00:00",
@@ -2257,21 +2160,6 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "97507349"
-  },
-  "a851aebbb5303df6": {
-    "title": "Cinefórum: Las mejores películas de la historia",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c638226adbb79910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "gratis"
-    ],
-    "description": "Sesiones de cinefórum dedicadas a repasar obras maestras del séptimo arte. Una actividad gratuita para cinéfilos que incluye coloquio tras la proyección.",
-    "price": "0",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "5b0073c9"
   },
   "5318f64fef09d592": {
     "title": "Cinefórum 'Soledad No Deseada' en la Biblioteca Iván de Vargas",
@@ -2359,20 +2247,6 @@
     "description": "Espectáculo artístico de circo diseñado específicamente para el disfrute del público infantil.",
     "formato": "puntual",
     "lid": "07486b5c"
-  },
-  "b560be2fac48bd61": {
-    "title": "Círculo de mujeres: entre fuegos y raíces",
-    "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2ca29737a196b910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Espacio de encuentro y taller para el intercambio de experiencias entre mujeres.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "040b80fc"
   },
   "3819eabab7ddd284": {
     "title": "Clásicos de Jordi Bertran",
@@ -2793,21 +2667,6 @@
     "formato": "puntual",
     "lid": "2a930101"
   },
-  "eba86dfa44db3c23": {
-    "title": "Taller: Comunicación consciente, voz y autocuidado",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b3244d74b96f0a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Taller práctico sobre técnicas de comunicación, gestión de límites y bienestar personal. Un espacio para el crecimiento personal y la salud emocional.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "2a930101"
-  },
   "ffa28b93b3801fb1": {
     "title": "Concentración contra la violencia machista",
     "start_time": "11:30:00",
@@ -2837,20 +2696,6 @@
     "formato": "puntual",
     "lid": "a172fa00"
   },
-  "4ec3ab7e53c70f60": {
-    "title": "Concierto de la Banda de Música de Moratalaz",
-    "description": "Recital musical interpretado por la Banda de Música de Moratalaz bajo la dirección de Carlos Aguado Aguado.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=83235f5b5c8f1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "40c9bbca"
-  },
   "0d77faf200a9edb1": {
     "title": "Concierto de Billies & the Kid",
     "description": "Actuación en directo del grupo musical Billies & the Kid. Entrada gratuita hasta completar aforo.",
@@ -2864,33 +2709,6 @@
     "price": "0",
     "formato": "puntual",
     "lid": "8d90c6ff"
-  },
-  "9db2041c87110333": {
-    "title": "Concierto del Orfeón Moratalaz",
-    "description": "Recital coral interpretado por el Orfeón Moratalaz. El evento tendrá lugar en la calle Fobos, 2.",
-    "start_time": "19:15:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b31ae2cab68f1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "e0286fb5"
-  },
-  "b43de2dc1c58136b": {
-    "title": "Concierto de la Coral Polifónica La Montaña",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d42f7840558f1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "description": "Actuación musical de la Coral Polifónica La Montaña celebrada en el Centro Municipal de Mayores Nicolás Barroso.",
-    "formato": "puntual",
-    "lid": "40c9bbca"
   },
   "3b2d00542c43d128": {
     "title": "Concierto de la Polifónica Sagrada Familia",
@@ -2923,16 +2741,20 @@
   "9f0127ae21760d0b": {
     "title": "Concierto de Año Nuevo con Nuria Fergó",
     "description": "La cantante Nuria Fergó ofrece un entrañable concierto en la Iglesia de San Fermín de los Navarros. Un evento para celebrar la llegada del nuevo año.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=123e031f90c32a10VgnVCM200000f921e388RCRD",
+    "start_time": "18:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a6d83ac21f3e1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
       "gratis"
     ],
+    "dates": [
+      "2027-01-02",
+      "2027-01-10"
+    ],
     "price": "0",
     "formato": "puntual",
-    "lid": "a15e3fff"
+    "lid": "fcc4212b"
   },
   "a0f73d8ef63c947b": {
     "title": "Concierto de Año Nuevo: Cuarteto Black Bird",
@@ -2947,6 +2769,21 @@
     ],
     "formato": "puntual",
     "lid": "61a0fba7"
+  },
+  "012d6cccdf23a185": {
+    "title": "Concierto de góspel 'Música a mares'",
+    "description": "El coro Matritum Cantat junto a solistas de prestigio interpretan la historia del espiritual negro y el góspel. Un evento musical de acceso gratuito.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e6e918117a382a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "fiestas",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "77f82d83"
   },
   "4e378c9a9477c6d7": {
     "title": "Concierto de música antigua: Luz de invierno",
@@ -2966,22 +2803,19 @@
   "a2585480f3228daa": {
     "title": "Concierto de Navidad de la Escuela Municipal de Música",
     "description": "Concierto a cargo de las orquestas M. V. Montalbán, C. A. Bernaola y F. Chueca. Dirigido por Blanca Castillo Sanz.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=93c8c73da2c22a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f9e80afdacb22a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
       "gratis"
     ],
     "dates": [
-      "2026-12-16",
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20"
     ],
     "formato": "puntual",
-    "lid": "402a0176"
+    "lid": "13acb8c9"
   },
   "2ef99a9063eca0d0": {
     "title": "Concierto de Navidad en la Parroquia Nuestra Señora Santísimo Sacramento",
@@ -3069,47 +2903,18 @@
     ],
     "formato": "puntual"
   },
-  "d15e849f96b49c49": {
-    "title": "Concierto de la Escolanía de El Escorial",
-    "description": "Recital de la prestigiosa Escolanía de El Escorial en la iglesia de San Juan Crisóstomo.",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dec896c96e4d1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "formato": "puntual"
-  },
   "d88b2627948ccfa3": {
     "title": "Concierto Especial de Navidad",
     "description": "Orquesta Sinfónica Euroamericana junto a la soprano Cristina Cruz en un concierto de 60 minutos. Dirigido por Ángel del Palacio.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d2eedf0d35580a10VgnVCM100000891ecb1aRCRD",
+    "start_time": "20:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dec064ede4802a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
       "gratis"
     ],
-    "dates": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18"
-    ],
-    "formato": "puntual"
-  },
-  "9843039a4c245fe5": {
-    "title": "Concierto de Estrella Morente",
-    "description": "Actuación de la reconocida artista flamenca Estrella Morente en la iglesia de San Juan de la Cruz.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a9883354cd4d1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "flamenco",
-      "gratis"
-    ],
-    "formato": "puntual"
+    "formato": "puntual",
+    "lid": "0a11346d"
   },
   "00b95c0e25e3dcfc": {
     "title": "Concierto de Gisela en Chamberí",
@@ -3154,32 +2959,6 @@
     "formato": "puntual",
     "lid": "74b38acb"
   },
-  "c6b31b426cf5023b": {
-    "title": "Concierto del Aula de Guitarra Eléctrica - E.M.M. El Capricho",
-    "description": "La Escuela Municipal de Música El Capricho presenta una composición musical que dialoga entre solistas de guitarra y un conjunto de instrumentos sinfónicos.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7f297adb5a032a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "3262edc1"
-  },
-  "8e640417f59c0e04": {
-    "title": "Concierto de música moderna y Guitarra eléctrica",
-    "description": "Presentación musical de la Escuela de Música Municipal El Capricho con guitarra eléctrica y acompañamiento sinfónico.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c3d92ebd4aa32a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "formato": "puntual"
-  },
   "0478feff810ad929": {
     "title": "Concierto 'La Navidad en el Mundo' - Coro Matritum Cantat",
     "description": "El Coro Matritum Cantat ofrece un concierto navideño en la Iglesia Maris Stella para todos los públicos. Un evento familiar para dar inicio a la temporada festiva.",
@@ -3194,21 +2973,6 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "9335e955"
-  },
-  "a4f319e3f3011986": {
-    "title": "Concierto familiar de flauta: Little Musical Steps",
-    "description": "Jóvenes músicos interpretan una selección de piezas del repertorio clásico y moderno. Un evento familiar diseñado para disfrutar de la flauta travesera.",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=014d2b5bddd12a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "infantil",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "40c9bbca"
   },
   "8a08f1641a2006e3": {
     "title": "Concierto de María Parrado",
@@ -3507,20 +3271,6 @@
     "formato": "exposicion",
     "lid": "398d56b6"
   },
-  "a2ed561b36ae3479": {
-    "title": "Concurso de postales navideñas y composición de villancicos",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=49481954b7d02a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "infantil",
-      "gratis"
-    ],
-    "description": "Certamen creativo con temática navideña para la elaboración de postales y composición musical.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "439b2cee"
-  },
   "102635e24104d3ce": {
     "title": "Concurso de postales navideñas",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c592a8113bb32a10VgnVCM100000891ecb1aRCRD",
@@ -3562,21 +3312,6 @@
     "formato": "exposicion",
     "lid": "6ba590e1"
   },
-  "14c0df888002993d": {
-    "title": "Conferencia: El Belén de la memoria",
-    "description": "Antonio Basanta Reyes explora la evolución de los belenes desde la leyenda hasta su presencia en la literatura.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=ac763851bb6d1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "fiestas",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "4710abd1"
-  },
   "76188c76813ac39c": {
     "title": "Conferencia: Ceremonias de año nuevo en la tradición maya",
     "description": "Charla académica impartida por Elena San José sobre los ciclos calendáricos y rituales mayas prehispánicos.",
@@ -3604,21 +3339,6 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "0418b21d"
-  },
-  "fef9c1cd873fed4f": {
-    "title": "Conferencia: Parejas de cine - Spencer Tracy y Katharine Hepburn",
-    "description": "Análisis cinematográfico sobre la célebre pareja formada por Spencer Tracy y Katharine Hepburn. Ponencia incluida en un ciclo de conferencias sobre cine clásico.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=efa202780d032a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "cine",
-      "gratis"
-    ],
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "b07ca42a"
   },
   "de838c4f1b463241": {
     "title": "Taller: Consigue tu certificado digital",
@@ -3672,33 +3392,6 @@
     "formato": "puntual",
     "lid": "9e350e28"
   },
-  "44021aade3ca2bee": {
-    "title": "Concierto de la Coral Ciudad Lineal",
-    "description": "Presentación musical de la Coral Ciudad Lineal en la iglesia San Nicolás de Bari. Actuación abierta a todos los públicos.",
-    "start_time": "20:45:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=184727d23b532a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "formato": "puntual"
-  },
-  "704c6a244d87aba1": {
-    "title": "Concierto de la Coral Estela San Matías",
-    "description": "Recital navideño a cargo de la Coral Estela San Matías, formada en el barrio de Hortaleza en 2008. Un evento musical dirigido a mayores de 6 años con villancicos y canciones populares.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=41a6db5f1fb32a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "a15e3fff"
-  },
   "45067d45abd6d768": {
     "title": "Concierto de la Coral Génesis",
     "description": "Presentación de la Coral Génesis, con una amplia trayectoria en eventos navideños madrileños. Interpretación coral de 60 minutos apta para todos los públicos.",
@@ -3725,20 +3418,6 @@
     "formato": "puntual",
     "lid": "9f9324a7"
   },
-  "7e815cc3f7b6d043": {
-    "title": "Concierto de la Coral Jácara",
-    "description": "Actuación de la Coral Jácara, asociación compuesta por más de treinta miembros amantes de la música. Un espacio dedicado a la divulgación coral.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=cd7a7e1901e02a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "fdc5567c"
-  },
   "6c167611f618185a": {
     "title": "Concierto de la Coral Jácara (Polifonía)",
     "description": "Concierto dirigido por Joan Vida que abarca estilos desde música religiosa y villancicos hasta bandas sonoras y ópera. Una muestra diversa de polifonía.",
@@ -3753,6 +3432,35 @@
     "formato": "puntual",
     "lid": "22aff7e8"
   },
+  "7e815cc3f7b6d043": {
+    "title": "Concierto de la Coral Jácara",
+    "description": "Actuación de la Coral Jácara, asociación compuesta por más de treinta miembros amantes de la música. Un espacio dedicado a la divulgación coral.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=cd7a7e1901e02a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "fiestas",
+      "gratis"
+    ],
+    "formato": "puntual",
+    "lid": "fdc5567c"
+  },
+  "1d227446ea3801be": {
+    "title": "Coral Real del Casino de Madrid",
+    "description": "La prestigiosa agrupación vocal celebra las fiestas navideñas con un concierto especial en la plaza de Isabel II.",
+    "start_time": "20:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bf729046b0482a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "aire libre",
+      "fiestas",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual"
+  },
   "648f96355932233b": {
     "title": "Concierto de la Coral Stellar",
     "start_time": "11:00:00",
@@ -3764,20 +3472,6 @@
     ],
     "description": "Actuación musical de la Coral Stellar en las instalaciones del Mercado San Cristóbal.",
     "formato": "puntual"
-  },
-  "6729dee3a24e2a3a": {
-    "title": "Concierto de la Coral Trovada",
-    "description": "Presentación del coro Trovada, agrupación cultural del barrio de Fontarrón en Vallecas. Dedicados a la divulgación de la cultura musical desde 1991.",
-    "start_time": "20:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=29b87e1901e02a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "4296d960"
   },
   "e5211573b6cb2bc7": {
     "title": "Concierto: Luz de invierno: Música Antigua",
@@ -3832,25 +3526,10 @@
     ],
     "formato": "puntual"
   },
-  "f59c6b43a8c07a28": {
-    "title": "Coro Ars Futura en el X Festival de Góspel",
-    "description": "Un recorrido musical que conecta la tradición y la creación contemporánea con una interpretación de gran personalidad. Forma parte del X Festival de Góspel.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=adb6d0a550712a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis",
-      "destacado"
-    ],
-    "price": "0",
-    "formato": "festival",
-    "lid": "a2e904a5"
-  },
   "db5d10117197acae": {
     "title": "Coro Clave de Sol",
     "description": "Agrupación coral de adultos mayores formada en el Centro de Día Puente de Vallecas con más de 15 años de trayectoria.",
-    "start_time": "20:00:00",
+    "start_time": "18:00:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d4db7e1901e02a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
@@ -3858,18 +3537,6 @@
     ],
     "formato": "puntual",
     "lid": "9016efb0"
-  },
-  "b33b08fe1da852a7": {
-    "title": "Coro de Cámara en Mercado Chamartín",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=14188b08df4e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gastronomía"
-    ],
-    "description": "Actuación de música coral en el entorno del Mercado de Chamartín.",
-    "formato": "puntual"
   },
   "1fe1fe9fd5c551fd": {
     "title": "Coro de Cámara Stellarum en Mercado Prosperidad",
@@ -4134,20 +3801,6 @@
     "price": "gratis",
     "formato": "puntual"
   },
-  "0f12c072c133003a": {
-    "title": "Coro Escolanía El Recuerdo",
-    "description": "Concierto de la escolanía en la histórica basílica de San Miguel con una duración de 60 minutos.",
-    "start_time": "19:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2ac327d23b532a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis",
-      "patrimonio"
-    ],
-    "price": "0",
-    "formato": "puntual"
-  },
   "dba778e2d333f7cd": {
     "title": "Coro Esperanto",
     "start_time": "19:00:00",
@@ -4220,8 +3873,8 @@
   "fd3a222591aa858c": {
     "title": "Coro Matritum Cantat",
     "description": "Coro de 70 voces mixtas con más de 20 años de trayectoria en escenarios nacionales. Ofrecen una actuación de 60 minutos con un repertorio extenso.",
-    "start_time": "20:45:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b161f2ede9212a10VgnVCM200000f921e388RCRD",
+    "start_time": "20:15:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b75832d1f8212a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
@@ -4233,7 +3886,7 @@
       "2027-01-03"
     ],
     "formato": "puntual",
-    "lid": "bf703bb0"
+    "lid": "0ec57cbc"
   },
   "2dbd965196d53f11": {
     "title": "Coro Meraki",
@@ -4387,18 +4040,6 @@
     "formato": "festival",
     "lid": "95a62894"
   },
-  "7503f483a0a68d87": {
-    "title": "Crafting Reality",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=221944ba1b3f1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "destacado",
-      "talleres"
-    ],
-    "description": "Evento enfocado en la creación y experimentación artística. Actividad destacada dentro de la programación cultural actual.",
-    "formato": "exposicion",
-    "lid": "95a62894"
-  },
   "824e9a80714086e5": {
     "title": "Creadoras fantásticas",
     "start_time": "10:30:00",
@@ -4427,6 +4068,21 @@
     "formato": "puntual",
     "lid": "b2aea691"
   },
+  "b5f42beb06b7a62a": {
+    "title": "Crescendo: Jóvenes talentos del Teatro Real",
+    "description": "Recital a cargo de jóvenes promesas del programa Crescendo del Teatro Real en la plaza de Isabel II.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0d6c9046b0482a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "ópera",
+      "aire libre",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual"
+  },
   "e5856e82db0bb462": {
     "title": "Cristal oscuro",
     "description": "Proyección o actividad temática sobre el universo de fantasía creado por Jim Henson. Un evento destacado que explora la lucha por la reparación del cristal.",
@@ -4438,19 +4094,6 @@
     ],
     "formato": "puntual",
     "lid": "95a62894"
-  },
-  "c5084be689807656": {
-    "title": "Cristina Montes",
-    "start_time": "20:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=8f5b06e84e580a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "destacado"
-    ],
-    "description": "Concierto de arpa a cargo de la reconocida intérprete Cristina Montes. Un recital de técnica depurada y gran belleza sonora.",
-    "formato": "puntual",
-    "lid": "824774c3"
   },
   "b4619ac2d1796242": {
     "title": "Crónica del rey pasmado",
@@ -4466,7 +4109,7 @@
       "comedia"
     ],
     "formato": "exposicion",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "f0f8e720b12e6a07": {
     "title": "Crónica del rey pasmado. Ciclo pedagógico",
@@ -4480,7 +4123,7 @@
     "description": "Conjunto de actividades educativas centradas en la obra y el contexto histórico de 'El rey pasmado'. Ciclo diseñado por Contraproduccións para el aprendizaje.",
     "is_multi_event": true,
     "formato": "festival",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "4843a0ebea3ad9b4": {
     "title": "Cruz Novillo",
@@ -4498,20 +4141,6 @@
     "formato": "exposicion",
     "lid": "bb29009c"
   },
-  "076beccdd9b64fa6": {
-    "title": "Cuando deje de llover",
-    "description": "Melodrama familiar de Andrew Bovell que explora la incomunicación y los secretos entre generaciones. Obra de teatro con entrada libre hasta completar aforo.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9780f77e84132a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "2280f84e"
-  },
   "26147c481061baf9": {
     "title": "Cuba y la noche (Cine)",
     "start_time": "20:00:00",
@@ -4523,37 +4152,6 @@
     "description": "Proyección cinematográfica centrada en la temática cubana y nocturna.",
     "formato": "puntual",
     "lid": "95a62894"
-  },
-  "71d5f09834a5a21e": {
-    "title": "Cuentacuentos navideño y musical",
-    "description": "Sesión de cuentos acompañados de música con temática navideña. Actividad gratuita diseñada para celebrar las fiestas con magia y humor.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e00fe39e67132a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "conciertos",
-      "fiestas",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "5ec0d445"
-  },
-  "fd245bc3e9ad89a3": {
-    "title": "Cuentacuentos y taller de Navidad en Dámaso Alonso",
-    "description": "Sesión de cuentos navideños seguida de un taller creativo de manualidades. Los niños crearán adornos para decorar el árbol de la biblioteca.",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5d4843cc49c32a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "talleres",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "acc32168"
   },
   "1a1f4768c319541e": {
     "title": "Cuentacuentos: El Hada de los Deseos",
@@ -4631,26 +4229,11 @@
     "formato": "puntual",
     "lid": "9e350e28"
   },
-  "5cbf2f23d8f378db": {
-    "title": "Cuento de Navidad y manualidad en biblioteca José Hierro",
-    "description": "Actividad infantil que incluye la narración de un cuento navideño y la creación de adornos manuales. Orientado al público familiar.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4e322288b6972a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "gratis",
-      "talleres"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "57f49789"
-  },
   "81af814de1627e75": {
     "title": "Cuentos de Navidad (GatoTrapo)",
     "description": "Viaje mágico lleno de ilusión que combina cuentos navideños y trucos de magia. Actividad teatral recomendada para niños a partir de 3 años.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f15f69b100c32a10VgnVCM200000f921e388RCRD",
+    "start_time": "18:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d1e2fe0266802a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "teatro",
@@ -4665,21 +4248,7 @@
     ],
     "price": "gratis",
     "formato": "puntual",
-    "lid": "a15e3fff"
-  },
-  "bb71cfad13866e84": {
-    "title": "Cuentos y villancicos en Navidad",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9aed869907a52a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "infantil",
-      "gratis"
-    ],
-    "description": "Actividad familiar que combina la narración de historias con la música tradicional navideña.",
-    "formato": "puntual",
-    "lid": "ca84f24f"
+    "lid": "9e350e28"
   },
   "3e6e1049626124ab": {
     "title": "Taller: Cuerpos creativos. Arte y movimiento",
@@ -4775,39 +4344,19 @@
     "formato": "exposicion",
     "lid": "95a62894"
   },
-  "e058bf7387a17c0f": {
-    "title": "Curso anual de Ficción Sonora: Proyectos",
-    "description": "Curso práctico sobre los roles necesarios para producir una ficción sonora. Orientado a la puesta en marcha de proyectos de audio en directo o grabados.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=64e2ea4110e10a10VgnVCM200000f921e388RCRD",
+  "46f51761b0f315fc": {
+    "title": "Curso de francés en Biblioteca La Chata",
+    "start_time": "17:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=835968bb57542a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "talleres",
-      "cine"
+      "gratis"
     ],
-    "formato": "exposicion",
-    "lid": "95a62894"
-  },
-  "f339d4ca5d1befbf": {
-    "title": "Curso de Ficción Sonora: Nivel Iniciación",
-    "description": "Programa anual de formación en ficción sonora centrado en la técnica y la creación de relatos orales. Inscripciones disponibles por trimestres.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d872ea4110e10a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres"
-    ],
-    "formato": "exposicion",
-    "lid": "95a62894"
-  },
-  "f40cd8e49ac034a6": {
-    "title": "Curso de Ficción Sonora: Nivel Intermedio",
-    "description": "Continuación avanzada del curso de iniciación con foco en técnica y construcción narrativa. Formación práctica anual organizada por trimestres.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=aab2ea4110e10a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres"
-    ],
-    "formato": "exposicion",
-    "lid": "95a62894"
+    "description": "Taller formativo gratuito diseñado para el aprendizaje y perfeccionamiento del idioma francés.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "06d8226f"
   },
   "737922a0ec7da699": {
     "title": "Cursos trimestrales de Historia del Arte y Cultural",
@@ -4894,7 +4443,7 @@
     ],
     "price": "0",
     "formato": "puntual",
-    "lid": "7ff9694b"
+    "lid": "4710abd1"
   },
   "8aa8e2122b038621": {
     "title": "Taller: Danza entre mujeres",
@@ -4973,21 +4522,6 @@
     "formato": "puntual",
     "lid": "824774c3"
   },
-  "7f7cf74184ddabe1": {
-    "title": "Taller: Decora el árbol de Navidad en La Chata",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e34ff2fa9f042a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "naturaleza"
-    ],
-    "description": "Actividad participativa para decorar el árbol de Navidad de la biblioteca. Un taller creativo dirigido al público general.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "06d8226f"
-  },
   "af273715e711aec7": {
     "title": "Taller de cianotipia navideña en XUsera",
     "description": "Taller creativo de cianotipia en la plaza Romana para elaborar figuras navideñas. Una actividad al aire libre para decorar el entorno urbano.",
@@ -5030,19 +4564,6 @@
     "description": "Actividad dedicada a la divulgación científica sobre el papel de los taninos en la naturaleza.",
     "formato": "puntual",
     "lid": "cfdf6f71"
-  },
-  "e1091de2c42974d4": {
-    "title": "Visita guiada: Del Parque de Aluche a Madrid Río",
-    "description": "Ruta de senderismo urbano de 6 km a través de parques, acompañada por un educador ambiental.",
-    "start_time": "10:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=44afa6237197d810VgnVCM2000001f4a900aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual"
   },
   "3c8b65d37f5fc3f6": {
     "title": "Ruta: Del Parque Adolfo Suárez a Casa de Campo",
@@ -5158,19 +4679,6 @@
     "formato": "puntual",
     "lid": "9b3eae76"
   },
-  "bb7d5d0bd3ce6aed": {
-    "title": "DÍA DEL MAYOR: Actuación musical de Mrs. Robinson",
-    "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=486cccc3de8e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas"
-    ],
-    "description": "Concierto especial enmarcado en la celebración del Día del Mayor.",
-    "formato": "puntual",
-    "lid": "7b2029f7"
-  },
   "0340c9ad46d315d1": {
     "title": "Día Internacional de las Personas con Discapacidad: Club de cine 'Las chicas del celuloide'",
     "start_time": "16:45:00",
@@ -5270,20 +4778,6 @@
     "formato": "puntual",
     "lid": "cfdf6f71"
   },
-  "48ff243af120052f": {
-    "title": "Disparatadas historias de Navidad",
-    "description": "Espectáculo festivo que explora las situaciones cómicas y caóticas que surgen en las reuniones familiares durante las fiestas navideñas.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bc1d1f3243e02a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "comedia",
-      "fiestas",
-      "teatro"
-    ],
-    "formato": "puntual",
-    "lid": "6d0e53b1"
-  },
   "be2198be9e21ec98": {
     "title": "Disparatadas historias en Navidad por Romeos y Julietas",
     "description": "La compañía Romeos y Julietas presenta una obra cómica con anécdotas navideñas cotidianas. Recomendado para toda la familia.",
@@ -5358,21 +4852,6 @@
     "formato": "puntual",
     "lid": "a77bed0e"
   },
-  "cb73b7e7306d9efa": {
-    "title": "Duelo migratorio y autoestima. Especial 'Amor propio en acción'",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5f8c085772d22a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Taller enfocado en el crecimiento personal, la gestión del duelo migratorio y el fortalecimiento de la autoestima.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "1a630411"
-  },
   "869547b8adb9a7a0": {
     "title": "Dúo lírico: Concierto de Navidad",
     "description": "Concierto que forma parte del ciclo 'Música a mares', interpretando temas navideños tradicionales y actuales.",
@@ -5399,6 +4878,34 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
+  "3804feaa0154b6cd": {
+    "title": "Concierto de Edith Salazar",
+    "description": "Recital vocal de la galardonada artista Edith Salazar en la plaza de Isabel II, celebrando sus casi 30 años de trayectoria.",
+    "start_time": "20:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9a6c9046b0482a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "aire libre",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual"
+  },
+  "fae7f2bcf0bb4632": {
+    "title": "Conferencia: El Metro de Madrid durante la Guerra Civil",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5731772579382a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conferencias",
+      "gratis"
+    ],
+    "description": "Charla impartida por el autor Luis María González sobre la historia del suburbano madrileño en tiempos de conflicto.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "b2aea691"
+  },
   "4f4cdb3764609422": {
     "title": "Taller: El abrazo que nos une",
     "start_time": "16:00:00",
@@ -5412,6 +4919,25 @@
     "price": "0€",
     "formato": "exposicion",
     "lid": "b0b9722e"
+  },
+  "9ceeb1e9e41141ea": {
+    "title": "Visita guiada: El agua en los jardines de El Retiro",
+    "description": "Recorrido histórico sobre el uso recreativo de los estanques del Retiro por la nobleza.",
+    "start_time": "11:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f68eaf6138133810VgnVCM2000001f4a900aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "exposiciones",
+      "visitas guiadas",
+      "gratis"
+    ],
+    "dates": [
+      "2026-12-19",
+      "2027-02-20",
+      "2027-03-11"
+    ],
+    "formato": "puntual",
+    "lid": "d6969a3d"
   },
   "d36b0240d4327dfa": {
     "title": "Cine: El amor de Swann",
@@ -5486,7 +5012,7 @@
     "title": "Danza: El Cascanueces",
     "description": "Interpretación del clásico navideño El Cascanueces mediante una propuesta de danza contemporánea por la Compañía de Danza Arts.",
     "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0c16b7aab6d22a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=521afe0266802a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "danza",
@@ -5498,7 +5024,7 @@
     ],
     "price": "Gratis",
     "formato": "puntual",
-    "lid": "1a009f5e"
+    "lid": "74b38acb"
   },
   "9585daf546086e57": {
     "title": "El conejito que quería bizcocho",
@@ -5766,35 +5292,6 @@
     ],
     "formato": "puntual"
   },
-  "3b79849b512bdc81": {
-    "title": "El rincón de las ganchilleras",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=39fba9bb85f52a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Taller creativo de manualidades centrado en la técnica del ganchillo.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "314b42da"
-  },
-  "882332b658250076": {
-    "title": "Conferencia: El románico en el arcedianato de Calatayud",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=12b6180dc2472a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis",
-      "patrimonio"
-    ],
-    "description": "Ponencia especializada sobre el patrimonio artístico del románico en la zona de Calatayud.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "5b0073c9"
-  },
   "f59ec40329e08466": {
     "title": "El show de magia",
     "description": "Espectáculo familiar de magia con el ilusionista David Morales. Una propuesta participativa llena de humor y sorpresas para todos los públicos.",
@@ -5820,20 +5317,7 @@
     ],
     "description": "Espectáculo teatral que rinde homenaje a la figura y obra del poeta Miguel Hernández.",
     "formato": "exposicion",
-    "lid": "c9c45e0d"
-  },
-  "446119923215b2b2": {
-    "title": "El termómetro emocional en Navidad",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f142aaf11f032a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Actividad enfocada al bienestar emocional durante las fiestas navideñas.",
-    "formato": "puntual",
-    "lid": "1b4b08af"
+    "lid": "4eb3f73b"
   },
   "e04d264eef4598b4": {
     "title": "El tour de los Muppets",
@@ -6230,35 +5714,6 @@
     "formato": "puntual",
     "lid": "13acb8c9"
   },
-  "d01a5ca59769b71d": {
-    "title": "Entrega de premios: Certamen Literario Leopoldo de Luis",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9c596be978b22a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "literatura",
-      "gratis"
-    ],
-    "description": "Acto de entrega de los premios literarios de la XVIII edición del certamen.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "a0680ced"
-  },
-  "d7c84772af007eb5": {
-    "title": "Entrega de premios de los certámenes escolares",
-    "description": "Evento que reconoce la participación de los colegios del distrito en los concursos navideños.",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=98611b3c724e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "fiestas",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "7ff9694b"
-  },
   "669e791a30f31ecf": {
     "title": "Entrena tu mente: Atención y memoria",
     "start_time": "18:00:00",
@@ -6308,7 +5763,7 @@
     "title": "Escape room: ¡Salvemos la Navidad!",
     "description": "Actividad de juego de escape organizada por Fénix Producciones para niños de diversas edades.",
     "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b19335066b712a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=1ec91954b7d02a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "teatro",
@@ -6322,7 +5777,7 @@
     ],
     "price": "0",
     "formato": "puntual",
-    "lid": "f07e42d3"
+    "lid": "94811600"
   },
   "aa9a142c7e809d20": {
     "title": "Taller: Escribo lo que soy",
@@ -6339,21 +5794,6 @@
     "price": "0",
     "formato": "puntual",
     "lid": "e232e586"
-  },
-  "fbbbf37a77d650d5": {
-    "title": "Escritoras creativas",
-    "start_time": "16:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=8dcfe674135ca910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "literatura",
-      "gratis"
-    ],
-    "description": "Taller enfocado en el desarrollo de la escritura creativa y el potencial narrativo. Espacio para compartir herramientas y técnicas literarias.",
-    "price": "Gratis",
-    "formato": "puntual",
-    "lid": "7fb097ff"
   },
   "187d5d7f905ef7ec": {
     "title": "Escuela de Escalada - Deporte en la Calle en Villaverde",
@@ -6511,21 +5951,6 @@
     "formato": "puntual",
     "lid": "4710abd1"
   },
-  "fb585dea60b39241": {
-    "title": "Espectáculo musical: Viaje al centro de la Navidad",
-    "description": "Concierto lírico con soprano, tenor y piano que explora el origen de la Navidad mediante música y proyecciones. A cargo de la compañía Diverlírica.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=09d8cb6968f4e910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "ópera",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "de38613f"
-  },
   "f3662ac311aefee5": {
     "title": "Espectáculo musical: Villancicos copleros",
     "description": "Manuel de Segura ofrece una interpretación de villancicos bajo el estilo de la copla española. Una propuesta musical llena de simpatía y tradición.",
@@ -6628,21 +6053,6 @@
     "price": "0€",
     "formato": "puntual",
     "lid": "2a930101"
-  },
-  "f23df48665d1c460": {
-    "title": "Cineforum: 'Inside Llewyn Davis'",
-    "description": "Proyección y debate de la película sobre la vida de un músico folk en la Nueva York de 1961.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7cd4ba1df7a11a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "gratis"
-    ],
-    "price": "gratis",
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "12355570"
   },
   "fe84bfe5075052c9": {
     "title": "Exhibición de patinaje artístico sobre hielo",
@@ -6828,6 +6238,18 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "ebf96d4f"
+  },
+  "36d3c7b41b135bf2": {
+    "title": "Exposición de pintura: Vivencias",
+    "description": "Colección de obras pictóricas presentadas por la artista Esther Benítez.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a6c5c1da27f72a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "exposiciones",
+      "gratis"
+    ],
+    "formato": "exposicion",
+    "lid": "a3d5cce9"
   },
   "27f14164216eb626": {
     "title": "Exposición de pintura: Dos miradas",
@@ -7035,6 +6457,21 @@
     "formato": "exposicion",
     "lid": "63c0a6a0"
   },
+  "28ddf976688b6e0c": {
+    "title": "Exposición: Iguales ante la cámara (Museo Tiflológico)",
+    "description": "Selección de obras fotográficas de la colección del Museo Tiflológico de la ONCE que destacan por su calidad y enfoque artístico.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c6706d40db3f1a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "exposiciones",
+      "fotografía",
+      "accesible",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "exposicion",
+    "lid": "aa25e685"
+  },
   "4a2718b12a2605e0": {
     "title": "Exposición de pintura: Mi momento",
     "description": "Muestra pictórica de Consuelo Diaz García celebrada en el Centro Cultural Gloria Fuertes.",
@@ -7119,7 +6556,7 @@
     "title": "Festival de Navidad del Club Sanba de discapacidad",
     "description": "Celebración inclusiva donde los integrantes del Club Sanba comparten su talento y creatividad. Un encuentro lleno de espíritu navideño y alegría.",
     "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=3a7ca1ffdeb22a10VgnVCM100000891ecb1aRCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c8f82322b6712a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -7128,7 +6565,7 @@
     ],
     "price": "0€",
     "formato": "festival",
-    "lid": "0418b21d"
+    "lid": "a2e904a5"
   },
   "c8fa8de128cb9076": {
     "title": "Fiesta de fin de año 2026",
@@ -7142,19 +6579,6 @@
     "description": "Evento de celebración para despedir el año 2026.",
     "formato": "puntual",
     "lid": "7fb097ff"
-  },
-  "c4561ade9979fed5": {
-    "title": "Fiesta de invierno: Despedimos el año",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=884489432cb32a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gratis"
-    ],
-    "description": "Celebración temática de invierno para despedir el año.",
-    "formato": "puntual",
-    "lid": "b0b9722e"
   },
   "a372fc93b9525552": {
     "title": "Fiesta de Navidad en el Espacio de Igualdad Carme Chacón",
@@ -7185,20 +6609,6 @@
     "formato": "puntual",
     "lid": "a2e904a5"
   },
-  "f03c84d3bde754c3": {
-    "title": "Fiesta fin de año 2026",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4fb9065ab6f52a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gratis"
-    ],
-    "description": "Celebración comunitaria para despedir el año con actividades lúdicas.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "314b42da"
-  },
   "a0f62792a9cb4b9e": {
     "title": "Exposición de figuras gigantes de Playmobil",
     "description": "Exhibición de figuras gigantes a tamaño real del emblemático juguete. Una propuesta visual diseñada para el disfrute de todo el público en el Centro Cultural Alfonso U.",
@@ -7211,21 +6621,6 @@
     ],
     "formato": "exposicion",
     "lid": "d5bbebb2"
-  },
-  "d51acaef458a44b0": {
-    "title": "Taller: Fortaleciendo mi cuerpo (Pilates)",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b2c0853180c32a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "bienestar",
-      "deportes"
-    ],
-    "description": "Sesión de ejercicio físico enfocada en la disciplina de Pilates para fortalecer el cuerpo.",
-    "formato": "puntual",
-    "lid": "297b23a2"
   },
   "4b5f448e8548aec4": {
     "title": "Fotomatón Navidad",
@@ -7325,48 +6720,6 @@
     "formato": "puntual",
     "lid": "1a009f5e"
   },
-  "f02fa46dc124f3fe": {
-    "title": "Gospel Flame",
-    "description": "Espectáculo dentro del X Festival de Góspel que fusiona éxitos del pop con la esencia del género. Destaca por su puesta en escena dinámica y potente.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=33ebd0a550712a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0€",
-    "formato": "puntual",
-    "lid": "395f476b"
-  },
-  "830a03275cce83da": {
-    "title": "Gospel Live",
-    "description": "Presentación musical en el marco del X Festival de Góspel. Un concierto lleno de fuerza y emoción sobre la música espiritual afroamericana.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a56f3a595f612a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0€",
-    "formato": "puntual",
-    "lid": "da58038e"
-  },
-  "72e80341e616446c": {
-    "title": "Gospel Show",
-    "description": "Espectáculo vibrante dentro del X Festival de Góspel con un gran coro interpretando los clásicos del género. Una experiencia cargada de alma y pasión.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=56ad3a595f612a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0€",
-    "formato": "puntual",
-    "lid": "b7facbe9"
-  },
   "a815a059cc848411": {
     "title": "Concierto: Gospel Time",
     "description": "El grupo Gospel Time interpreta versiones animadas de música góspel. Duración estimada de 60 minutos.",
@@ -7463,54 +6816,10 @@
     "formato": "puntual",
     "lid": "58c0410c"
   },
-  "526bb74ad28d6186": {
-    "title": "Grupo de crianza - Espacio de Igualdad Elena Arnedo",
-    "start_time": "16:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=baeb64094485a910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Espacio de apoyo y encuentro para personas en proceso de crianza. Actividad enfocada en el bienestar y la igualdad.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "212de84d"
-  },
-  "e0b26a0ca6028f7c": {
-    "title": "Grupo de Crianza en el Espacio de Igualdad Gloria Fuertes",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6fa37b6dd4f58910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Este evento es un grupo de crianza organizado en el Espacio de Igualdad Gloria Fuertes, diseñado para ofrecer apoyo y recursos a familias.",
-    "price": "Gratis",
-    "formato": "exposicion",
-    "lid": "6ba590e1"
-  },
   "7283918919f401bf": {
     "title": "Taller: Bailando entre nosotras (Grupo II)",
     "start_time": "18:00:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9e2d8fb6df132a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Espacio de encuentro para mujeres orientado a compartir sabiduría a través del movimiento.",
-    "formato": "exposicion",
-    "lid": "e232e586"
-  },
-  "5c828e3636d8d998": {
-    "title": "Taller: Bailando entre nosotras (Grupo I)",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=10801bc4ec431a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "talleres",
@@ -7645,8 +6954,8 @@
   "2bb8744f467948ef": {
     "title": "Historias de Navidad",
     "description": "Espectáculo infantil con canciones y bailes protagonizado por la compañía Payasuras.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=da01b7aab6d22a10VgnVCM200000f921e388RCRD",
+    "start_time": "18:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5cbee9c4b8632a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -7659,7 +6968,7 @@
       "2027-01-04"
     ],
     "formato": "puntual",
-    "lid": "777fee7d"
+    "lid": "0f73d594"
   },
   "cbfb4b5a10bafca3": {
     "title": "Lectura dramatizada: Historias de Navidad",
@@ -7801,19 +7110,6 @@
     "formato": "puntual",
     "lid": "1a009f5e"
   },
-  "9239568947d5826d": {
-    "title": "Inauguración de la Navidad en Tetuán",
-    "description": "Evento de encendido del alumbrado navideño acompañado de un concierto de Jana Producciones. Ubicado en la Avenida del Presidente Carmona.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=efba372a71d12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas",
-      "gratis"
-    ],
-    "formato": "puntual"
-  },
   "285592694905949e": {
     "title": "Proyección: Infierno azul",
     "description": "Película de supervivencia donde una surfista queda atrapada en un islote ante el ataque de un tiburón.",
@@ -7881,21 +7177,6 @@
     "formato": "exposicion",
     "lid": "7c1958bc"
   },
-  "deafda3b126356ec": {
-    "title": "Conferencia: Isabel de Portugal",
-    "description": "La historiadora Patricia Alonso analiza la trayectoria de Isabel de Portugal, destacando su formación humanista y papel como emperatriz.",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e61dff70c6c12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "patrimonio",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "68bf7b77"
-  },
   "be98174be54d0d4c": {
     "title": "Concierto de Isma Romero",
     "description": "El cantautor español presenta sus temas de pop-rock cargados de emoción. Un repaso por sus composiciones sobre experiencias personales.",
@@ -7909,6 +7190,97 @@
     "price": "0",
     "formato": "puntual",
     "lid": "a0c50125"
+  },
+  "5699b3d0fbcd9cf4": {
+    "title": "Itinerario botánico: las plantas más locas al sur del parque",
+    "start_time": "11:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a7b65e55ea882a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "naturaleza",
+      "aire libre",
+      "gratis"
+    ],
+    "description": "Visita guiada por la naturaleza del parque centrada en la diversidad y curiosidades de las especies botánicas.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "1a7c6818"
+  },
+  "91169749f59aab38": {
+    "title": "Itinerario Ornitológico: Monte de El Pardo",
+    "description": "Paseo guiado para identificar aves del ecosistema fluvial del río Manzanares.",
+    "start_time": "09:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=8731c2fff9aac810VgnVCM1000001d4a900aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "aire libre",
+      "naturaleza"
+    ],
+    "dates": [
+      "2027-01-10",
+      "2027-02-20",
+      "2027-03-20"
+    ],
+    "formato": "puntual"
+  },
+  "3391f93b4e7ef855": {
+    "title": "Itinerario Ornitológico: Parque del Oeste",
+    "description": "Ruta de observación de aves en el primer parque público municipal de Madrid.",
+    "start_time": "09:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=fd05c2fff9aac810VgnVCM1000001d4a900aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "aire libre",
+      "naturaleza"
+    ],
+    "dates": [
+      "2027-01-10",
+      "2027-03-13"
+    ],
+    "formato": "puntual"
+  },
+  "d954200fb9b533ae": {
+    "title": "Itinerario Ornitológico: Parque Emperatriz María de Austria",
+    "description": "Explora la rica biodiversidad, praderas y humedales de este parque madrileño. Ideal para la observación de aves en un entorno natural.",
+    "start_time": "09:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7fc5c2fff9aac810VgnVCM1000001d4a900aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "naturaleza"
+    ],
+    "dates": [
+      "2027-01-09",
+      "2027-02-06"
+    ],
+    "price": "Gratis",
+    "formato": "puntual"
+  },
+  "e5eb670e16dfe049": {
+    "title": "Itinerario Ornitológico: Laguna de Valchico y entorno Retamares",
+    "description": "Paseo guiado para reconocer las aves más comunes de este entorno natural. Se recomienda llevar prismáticos para una mejor experiencia.",
+    "start_time": "09:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dd57dc2548482a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "infantil",
+      "naturaleza"
+    ],
+    "dates": [
+      "2027-01-17",
+      "2027-02-07",
+      "2027-03-14"
+    ],
+    "price": "Gratis",
+    "formato": "puntual"
   },
   "c9201f5a7e4c4741": {
     "title": "IV Concierto de Villancicos Tradicionales",
@@ -8020,20 +7392,6 @@
     "is_multi_event": true,
     "formato": "exposicion",
     "lid": "58c0410c"
-  },
-  "4c8453f8ba25e909": {
-    "title": "Jornadas del Festival Relatos del ruido",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d8408dbceda52a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "conferencias",
-      "destacado"
-    ],
-    "description": "Ciclo de sesiones musicales y ponencias en torno al festival de música experimental.",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "95a62894"
   },
   "155b4ea44ce7f0d9": {
     "title": "Exposición: Joyas con alma",
@@ -8178,19 +7536,6 @@
     "formato": "puntual",
     "lid": "fdc5567c"
   },
-  "cd6b32e899c449ff": {
-    "title": "Taller: Korrillo de 'Savias'",
-    "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6e93c080deb32a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Actividad poética participativa que combina el bordado sobre corteza de árbol con el intercambio de sabiduría femenina.",
-    "formato": "puntual",
-    "lid": "1a630411"
-  },
   "f558dbc4b869f391": {
     "title": "Exposición: La arquitectura de los sueños",
     "description": "Exposición de Fernando Asián que invita a adentrarse en un universo pictórico donde la realidad y la imaginación se funden. Un lenguaje artístico cargado de misterio.",
@@ -8315,21 +7660,6 @@
     "formato": "puntual",
     "lid": "58c0410c"
   },
-  "eab81aecfd074686": {
-    "title": "Taller: La escritura como forma de resiliencia",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=069a53274f681a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "literatura",
-      "gratis"
-    ],
-    "description": "Sesión práctica enfocada en el uso de la escritura como herramienta para el bienestar personal y el desarrollo de la resiliencia.",
-    "formato": "puntual",
-    "lid": "c2271205"
-  },
   "04ae8f41e448f692": {
     "title": "La Forja Dance: Exhibición de Hip-hop",
     "description": "Espectáculo de coreografías de hip-hop con la colaboración de expertos del sector. Una muestra de danza urbana de alto nivel.",
@@ -8415,26 +7745,11 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
-  "8f3e9e5256f54f59": {
-    "title": "Reuniones informativas de La Liga de la Leche",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=fcb489f90b1bb910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Espacio de apoyo, asesoramiento y acompañamiento sobre lactancia materna.",
-    "price": "0€",
-    "formato": "puntual",
-    "lid": "212de84d"
-  },
   "f63e52aa25479212": {
     "title": "Cuentacuentos: La magia de los cuentos",
     "description": "Una niña descubre que los libros pueden cobrar vida cuando su lectura favorita la transporta a un mundo fantástico.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d678317e2c712a10VgnVCM200000f921e388RCRD",
+    "start_time": "12:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b062fdee85802a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "infantil",
@@ -8445,21 +7760,7 @@
       "2026-12-29"
     ],
     "formato": "puntual",
-    "lid": "f07e42d3"
-  },
-  "f5087aac9e2e600b": {
-    "title": "Cine-Foro: La memoria es un caracol",
-    "description": "Proyección del documental de Óscar Murat seguida de un espacio de debate. Dirigido a público adulto.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bdc35252a8fba910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "conferencias",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "13acb8c9"
+    "lid": "74b38acb"
   },
   "cba0aa7814d69335": {
     "title": "Concierto: La música de la navidad",
@@ -8573,19 +7874,6 @@
     "formato": "puntual",
     "lid": "07486b5c"
   },
-  "d50ee76d99854fb4": {
-    "title": "Concierto: La Rebanda VK",
-    "description": "Actuación de la banda intergeneracional e inclusiva de Vallecas, vinculada al proyecto cultural Todo a un Arte.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=8d6e1f3243e02a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "fiestas"
-    ],
-    "formato": "puntual",
-    "lid": "6d0e53b1"
-  },
   "f8da20fbb6fb8379": {
     "title": "Exposición: La riqueza de los pastos del Sistema Central",
     "start_time": "10:00:00",
@@ -8614,21 +7902,7 @@
       "teatro"
     ],
     "formato": "exposicion",
-    "lid": "c9c45e0d"
-  },
-  "2fb23015be1078cb": {
-    "title": "Actividades pedagógicas: La Señorita Julia",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b22a0e085a632a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "talleres",
-      "destacado"
-    ],
-    "description": "Programa educativo y pedagógico desarrollado por La Raíz Producciones en torno a la obra 'La Señorita Julia'.",
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "7279ca433265d58d": {
     "title": "Monólogo: La sombra de la risa",
@@ -8732,53 +8006,6 @@
     "formato": "puntual",
     "lid": "127a1864"
   },
-  "1a49b56c85b3596e": {
-    "title": "Laboratorio de creatividad infantil: Sombreros navideños",
-    "description": "Actividad infantil de manualidades para niños de 5 a 12 años donde crearán sombreros y diademas navideñas. El acceso es gratuito hasta completar aforo.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=87248c5d3d462a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "talleres",
-      "fiestas",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "08cc2680"
-  },
-  "7960c2556fa1f85c": {
-    "title": "Laboratorio de K-pop",
-    "description": "Taller coreográfico centrado en el estilo de baile K-pop.",
-    "start_time": "17:15:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f95c5a212320a910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "danza",
-      "gratis",
-      "talleres"
-    ],
-    "price": "0€",
-    "formato": "exposicion",
-    "lid": "cf403d6c"
-  },
-  "93bac5fc85047da5": {
-    "title": "Ciclo: Laboratorio infantil 'Preparando la Navidad'",
-    "description": "Actividades creativas infantiles donde los niños diseñarán tarjetas pop-up, sombreros y diademas navideñas.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9c746d4edd212a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "infantil",
-      "gratis"
-    ],
-    "price": "0",
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "08cc2680"
-  },
   "6e7602a2bb241dfb": {
     "title": "Laboratorio Infantil: Cuentos y Títeres navideños",
     "description": "Sesiones creativas enfocadas en la creación de títeres y la invención de cuentos basados en la Navidad.",
@@ -8873,21 +8100,6 @@
     "formato": "puntual",
     "lid": "aa25e685"
   },
-  "c72424241dcb8dcf": {
-    "title": "Las brujas de la Navidad por Max Estrella",
-    "description": "Espectáculo festivo que utiliza el humor para retratar las situaciones cotidianas y familiares propias de las fiestas navideñas.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=64ba27ec49c12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "comedia",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "5651c399"
-  },
   "5b8002ba3102a7d3": {
     "title": "Las cuatro estaciones, esperando a la Navidad",
     "description": "Representación teatral familiar que recorre las estaciones del año para prepararse ante la llegada de la Navidad.",
@@ -8943,35 +8155,6 @@
     "description": "Evento destacado de carácter artístico o cultural relacionado con la trayectoria de Laura Lio.",
     "formato": "exposicion",
     "lid": "bb29009c"
-  },
-  "4a97cc2b7c52f403": {
-    "title": "Lazada madrileña coral",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=18bddd0b568e1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "description": "Concierto coral que pone en valor la tradición musical de la ciudad.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "34cb8a1c"
-  },
-  "25527b7880606dec": {
-    "title": "Taller de lectura y escritura creativa",
-    "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=73f50c0a7b011a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "literatura",
-      "gratis"
-    ],
-    "description": "Sesión práctica destinada al desarrollo de habilidades literarias y técnicas de narrativa. Fomenta la expresión personal y el amor por la escritura.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "b0b9722e"
   },
   "01311b4558552a41": {
     "title": "Lejos de los árboles",
@@ -9078,7 +8261,7 @@
     "title": "Los duendes del like",
     "description": "La compañía teatral Splash presenta una obra sobre dos personajes enfrentados por la búsqueda de popularidad en redes sociales durante la Navidad. Un espectáculo cómico y familiar.",
     "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f2ed0403d2e22a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=1675006c392f1a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -9094,7 +8277,7 @@
     ],
     "price": "0",
     "formato": "puntual",
-    "lid": "13acb8c9"
+    "lid": "68bf7b77"
   },
   "dbaa21cf130564c9": {
     "title": "Conferencia: Los grandes embaucadores (parte 2)",
@@ -9113,9 +8296,9 @@
     "lid": "12355570"
   },
   "d13149465455f9d5": {
-    "title": "Los Miserables",
+    "title": "Los miserables",
     "description": "El musical narra una historia de sueños rotos, amor, sacrificio y redención ambientada en la Francia posrevolucionaria. Es una aclamada producción basada en el cuento clásico de Victor Hugo con una icónica partitura original.",
-    "start_time": "12:00:00",
+    "start_time": "19:00:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6d061f3243e02a10VgnVCM100000891ecb1aRCRD",
     "source": "esmadrid,madrid_agenda",
     "categories": [
@@ -9217,21 +8400,6 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
-  "6da98af5635b6e63": {
-    "title": "Visita a las galerías de los Viajes de Agua de Amaniel",
-    "description": "Recorrido guiado por las antiguas infraestructuras hidráulicas del siglo XVII en Madrid. Una visita para conocer el patrimonio histórico del agua.",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9d6ca6986a7e0a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "patrimonio",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "1a7c6818"
-  },
   "ea8380f6a0c87a7e": {
     "title": "Los viajes del agua y el Canal de Isabel II en el Barrio del Pilar",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=375610b2dd04f910VgnVCM200000f921e388RCRD",
@@ -9246,20 +8414,6 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "439b2cee"
-  },
-  "3227593c8080d59e": {
-    "title": "Love me Tender",
-    "description": "Drama sobre una madre que lucha por recuperar la custodia de su hijo tras revelar su orientación sexual.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=148489105ec12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "fdc5567c"
   },
   "542f23b54db410cf": {
     "title": "Concierto infantil: Los Zumikids",
@@ -9701,20 +8855,6 @@
     "formato": "puntual",
     "lid": "61a0fba7"
   },
-  "c62c4799466283c6": {
-    "title": "Taller: Más allá de la pantalla",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c8fee39523b60a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Taller enfocado en el uso crítico de las tecnologías y el consumo de medios digitales. Actividad orientada a la reflexión y el aprendizaje práctico.",
-    "price": "0€",
-    "formato": "puntual",
-    "lid": "9b3eae76"
-  },
   "928b5a1f64397111": {
     "title": "Exposición: Más que una casa",
     "start_time": "19:30:00",
@@ -9857,20 +8997,6 @@
     "formato": "exposicion",
     "lid": "314b42da"
   },
-  "9da9d03893bfdf6c": {
-    "title": "Mentes de oro: Taller creativo",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5b5649f662de0a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Taller dinámico enfocado en el desarrollo creativo y la participación activa.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "22840c10"
-  },
   "d2130deef6f8e900": {
     "title": "Taller: Meriendas del mundo",
     "start_time": "18:00:00",
@@ -9958,21 +9084,6 @@
     "is_multi_event": true,
     "formato": "festival"
   },
-  "bf0d6d43217cd25d": {
-    "title": "Microteatro en San Fermín",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b0eb89b88a212a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "gratis"
-    ],
-    "description": "Ciclo de representaciones teatrales de pequeño formato en el barrio de San Fermín.",
-    "price": "Gratis",
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "a7eb6f63"
-  },
   "4d5f8369ba4dc0ac": {
     "title": "Taller: Migrar con derechos",
     "start_time": "18:00:00",
@@ -10048,21 +9159,6 @@
     "formato": "exposicion",
     "lid": "9e9db1a1"
   },
-  "c06a47ce7bf9db07": {
-    "title": "Taller de Mindfulness: Relajación guiada",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=87f6f1a058b22a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Sesión de relajación guiada mediante técnicas de atención plena para reducir el estrés. Una oportunidad para alcanzar el equilibrio emocional y físico.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "c2271205"
-  },
   "830872eb3fccfbd5": {
     "title": "Cinefórum: Miradas cruzadas (cine, género y migración)",
     "start_time": "17:00:00",
@@ -10127,21 +9223,6 @@
     "formato": "puntual",
     "lid": "297b23a2"
   },
-  "7f2cdce9e7c69bdc": {
-    "title": "Moverse consciente",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7e50fe25d86f0a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "bienestar"
-    ],
-    "description": "Taller enfocado en el trabajo corporal y la conciencia física como vía de bienestar.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "2a930101"
-  },
   "28819fb0c4cce2fb": {
     "title": "Taller de Movimiento creativo",
     "start_time": "17:00:00",
@@ -10184,7 +9265,7 @@
     "description": "Exposición de las originales calabazas participantes en el XII Concurso de Calabazas Gigantes y Raras. Un evento visualmente divertido para todos los públicos, ideal para disfrutar en familia.",
     "price": "Gratis",
     "formato": "exposicion",
-    "lid": "02e88678"
+    "lid": "d6969a3d"
   },
   "a05ae3382f6fec62": {
     "title": "Cantata Navideña: Muestra de villancicos",
@@ -10285,20 +9366,6 @@
     "formato": "puntual",
     "lid": "61a0fba7"
   },
-  "a173adebf2372eab": {
-    "title": "Taller de Mural Colectivo",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4df8819a3ab22a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Actividad creativa colaborativa donde los participantes contribuyen a la creación de una obra de arte común. Taller participativo abierto a todos los públicos.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "c2271205"
-  },
   "67cefd94b8965413": {
     "title": "Exposición: Museo de ciencias poco naturales",
     "start_time": "16:30:00",
@@ -10356,19 +9423,6 @@
     "description": "El Coro Femenino Iris, integrado en la Coral Bel Cámara, ofrece un recital en la Parroquia de Nuestra Señora de los Ángeles.",
     "start_time": "19:30:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e039fd8b035d1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual"
-  },
-  "d9bfafb87359aa0c": {
-    "title": "Concierto del Coro Maristas Chamberí (Convento)",
-    "description": "Segunda actuación del Coro Maristas Chamberí en el Convento de las Siervas de María. La agrupación coral presenta un repertorio especial para este entorno.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=53b11379b05d1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
@@ -10489,19 +9543,6 @@
     "formato": "puntual",
     "lid": "7fb097ff"
   },
-  "4cc788efb5934883": {
-    "title": "Orquesta de Púa y Pulso: Piezas de Navidad y cascabeles",
-    "description": "Selección de piezas navideñas interpretadas instrumentalmente. Ofrece una visión multicultural de estas fiestas.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=1400a3ea53802a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "69c139db"
-  },
   "164576c4b017115e": {
     "title": "Concierto: Sabor Navideño con María Nevado",
     "description": "María Nevado interpreta sus versiones más entrañables y navideñas de la historia. Duración aproximada de 60 minutos.",
@@ -10514,19 +9555,6 @@
     ],
     "formato": "puntual",
     "lid": "5435f959"
-  },
-  "59c06134a3a20aa4": {
-    "title": "Madrid Gospel Choir: A very Gospel Christmas",
-    "description": "Concierto que recorre diversos estilos del gospel, desde los espirituales negros hasta la música contemporánea. Respetuoso con sus orígenes eclesiásticos.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=28b7f2168bc12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "f799769f"
   },
   "aa6992c90f72ab0c": {
     "title": "Concierto de Karina",
@@ -10675,21 +9703,6 @@
       "talleres"
     ],
     "formato": "puntual"
-  },
-  "0d35f95ba420f7a3": {
-    "title": "Navidad de cuentos y poemas",
-    "description": "Sesión de cuentacuentos navideños para niños con historias sobre personajes clásicos.",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6b1cfb35a3f52a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "literatura",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "97507349"
   },
   "2033e92c00fdc4b1": {
     "title": "Navidad de villancico",
@@ -10990,20 +10003,6 @@
     "formato": "puntual",
     "lid": "61a0fba7"
   },
-  "6c4be1dca241b258": {
-    "title": "Taller: Ni blanco, ni negro. Salir de la polaridad",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=da293de211132a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "bienestar"
-    ],
-    "description": "Sesión práctica orientada a la reflexión y el crecimiento personal. Actividad gratuita abierta al público.",
-    "formato": "exposicion",
-    "lid": "1b4b08af"
-  },
   "9bd9c1050e7fdfe4": {
     "title": "Cine: Niko: más allá de la aurora boreal",
     "description": "Película infantil que narra las aventuras de un joven reno que sueña con ayudar a Santa Claus. Apta para todos los públicos.",
@@ -11105,20 +10104,6 @@
     "formato": "puntual",
     "lid": "13acb8c9"
   },
-  "6d727cf1983a4f2a": {
-    "title": "Nuestra mirada",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e0a7d6040b181a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Taller enfocado en la perspectiva y el desarrollo creativo.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "2a930101"
-  },
   "d23540e961fa7d8e": {
     "title": "O Nata Lux De Lumine",
     "description": "Concierto del grupo vocal femenino Alaia Ensemble en la Parroquia Nuestra Señora del Buen Suceso. Proyecto artístico coral residente en Madrid.",
@@ -11152,7 +10137,7 @@
     "title": "Oh, canta Navidad",
     "description": "Concierto de temática navideña con entrada libre hasta completar aforo.",
     "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0d2cb7aab6d22a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=3d94b9402919e910VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "conciertos",
@@ -11165,7 +10150,7 @@
     ],
     "price": "gratis",
     "formato": "puntual",
-    "lid": "4ec30898"
+    "lid": "eb5a720a"
   },
   "eb8041245469591c": {
     "title": "Olivia y el terremoto invisible",
@@ -11254,6 +10239,18 @@
     "formato": "puntual",
     "lid": "b54db917"
   },
+  "31b8f217a990c761": {
+    "title": "Paisajes literarios",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=87f9aae74e382a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "literatura",
+      "patrimonio"
+    ],
+    "description": "Actividad cultural centrada en la relación entre los lugares emblemáticos de Madrid y la literatura. Un acercamiento a los escenarios que han inspirado grandes obras y autores.",
+    "formato": "exposicion",
+    "lid": "cfdf6f71"
+  },
   "3de958f9700a1c52": {
     "title": "Paisajes y latidos: El arte que nos une",
     "description": "Exposición de pintura impulsada por AFANIAS que ofrece un recorrido por diferentes visiones artísticas. Se inaugura en diciembre de 2026.",
@@ -11270,8 +10267,8 @@
   "9b19899129abd5dc": {
     "title": "Pajes Reales",
     "description": "Los Pajes Reales visitan la Parroquia de San Fermín de los Navarros para traer la magia de la Navidad a Chamberí.",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bd4eb7aab6d22a10VgnVCM200000f921e388RCRD",
+    "start_time": "17:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=33870003ed3e1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "infantil",
@@ -11283,7 +10280,7 @@
     ],
     "price": "gratis",
     "formato": "puntual",
-    "lid": "4ec30898"
+    "lid": "fcc4212b"
   },
   "0fa641e090099464": {
     "title": "Pajes Reales, talleres y manualidades",
@@ -11476,21 +10473,6 @@
     "price": "gratis",
     "formato": "puntual"
   },
-  "5fd6135fc21e8324": {
-    "title": "Pasacalles navideño: Los Destellos Lunares y las Hadas de Invierno",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=15af8b08df4e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "infantil",
-      "aire libre",
-      "gratis"
-    ],
-    "description": "Pasacalles fantástico en la Plaza de Prosperidad con temática de hadas y luz. Un evento mágico para niños al aire libre.",
-    "price": "gratis",
-    "formato": "puntual"
-  },
   "e023cf350d1c744f": {
     "title": "Pasacalles navideño: Los Elfos del Bosque en Calle Mauricio Legendre",
     "start_time": "19:00:00",
@@ -11638,21 +10620,6 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "40c9bbca"
-  },
-  "15d1ed855ac96e5b": {
-    "title": "Cine: El baile (1959)",
-    "description": "Proyección dentro del ciclo de Edgar Neville sobre dos entomólogos que compiten por el amor de una mujer. Una joya de la filmografía selecta del cine español.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7f40c4fdbc212a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "gratis"
-    ],
-    "price": "gratis",
-    "is_multi_event": true,
-    "formato": "puntual",
-    "lid": "0418b21d"
   },
   "14c3b8d9e91ea363": {
     "title": "Teatro: Peneque, el sueño de los títeres",
@@ -11828,19 +10795,6 @@
     "formato": "puntual",
     "lid": "61a0fba7"
   },
-  "f2b109c92cd68539": {
-    "title": "Espectáculo: Pinito del Oro. A ras de cielo",
-    "start_time": "20:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6a2f089ceac81a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "circo",
-      "destacado"
-    ],
-    "description": "Homenaje o representación inspirada en la mítica funambulista Pinito del Oro. Un evento destacado dentro de la programación.",
-    "formato": "puntual",
-    "lid": "95a62894"
-  },
   "13a8f977bdf262c2": {
     "title": "Teatro: Pinito, el árbol de juguete",
     "description": "Historia tierna para mayores de 3 años sobre un arbolito de juguete que llega a un hogar. Un espectáculo infantil de 60 minutos lleno de espíritu navideño.",
@@ -11861,8 +10815,8 @@
   "faa5900155c57b79": {
     "title": "Teatro: Pinito, el árbol de juguete",
     "description": "Un pequeño árbol de juguete sueña con vivir la Navidad todo el año con la ayuda de un duende mágico. Incluye regalos que cobran vida y mucha fantasía.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=370669b100c32a10VgnVCM200000f921e388RCRD",
+    "start_time": "18:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4cf9cd6b47d02a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
       "teatro",
@@ -11877,7 +10831,7 @@
     ],
     "price": "gratis",
     "formato": "puntual",
-    "lid": "a15e3fff"
+    "lid": "f6706f88"
   },
   "2e31267a6fd04bf6": {
     "title": "Piragüismo por Madrid 2026-2027",
@@ -11978,19 +10932,6 @@
     "formato": "festival",
     "lid": "824774c3"
   },
-  "e26c1cfb405ee730": {
-    "title": "Taller: Por amor al arte",
-    "start_time": "16:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a75bde0d36cf0a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Espacio creativo dedicado a la expresión artística mediante actividades prácticas.",
-    "formato": "exposicion",
-    "lid": "9b3eae76"
-  },
   "d284f61446dfe410": {
     "title": "Preuvas en Huerta de la Salud",
     "description": "Celebración anticipada de las campanadas de fin de año en los jardines de Huerta de la Salud.",
@@ -12006,21 +10947,6 @@
     "formato": "puntual",
     "lid": "6dd5948c"
   },
-  "1691274b4ca5bd8c": {
-    "title": "Visita guiada: Prerrafaelismos, itinerarios femeninos",
-    "description": "Recorrido guiado por la exposición de la Fundación MAPFRE sobre el papel de las mujeres artistas entre 1850 y 1914. Dirigido por la guía oficial Belén García Naharro.",
-    "start_time": "11:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f186efbcc5c12a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "gratis",
-      "exposiciones"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "68bf7b77"
-  },
   "5c582f9b77cd0115": {
     "title": "Presentación del cupón ONCE: 75 aniversario de la anexión de Vicálvaro",
     "description": "Evento de presentación oficial del cupón conmemorativo emitido por la ONCE para celebrar los 75 años de la unión de Vicálvaro a Madrid. Tendrá lugar el 21 de diciembre de 2026.",
@@ -12034,26 +10960,11 @@
     "formato": "puntual",
     "lid": "aa25e685"
   },
-  "cfb0a91ca8366801": {
-    "title": "Presentación del libro: Las calles de Madrid de Víctor de la Serna",
-    "description": "Presentación editorial de la obra que recorre la historia y anécdotas de las vías madrileñas, programada para el 16 de diciembre.",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e2068e31ce011a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "literatura",
-      "gratis",
-      "conferencias"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "303984c9"
-  },
   "690d941bfaf8d65d": {
     "title": "Preuvas en la Plaza de Olavide",
     "description": "Celebración festiva con música en directo para dar la bienvenida anticipada al año nuevo el 31 de diciembre. Evento popular en el centro de Madrid.",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=877f317e2c712a10VgnVCM200000f921e388RCRD",
+    "start_time": "12:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=16b00003ed3e1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "fiestas",
@@ -12065,7 +10976,8 @@
       "2026-12-31"
     ],
     "price": "0",
-    "formato": "puntual"
+    "formato": "puntual",
+    "lid": "8a4de647"
   },
   "3a839315ce14314d": {
     "title": "Preuvas 2027 con Zumo Animaciones",
@@ -12081,20 +10993,6 @@
     "price": "0",
     "formato": "puntual",
     "lid": "94811600"
-  },
-  "55c54a80de039202": {
-    "title": "Preuvas de Navidad en Puente de Vallecas",
-    "start_time": "16:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5737e11555c22a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gratis"
-    ],
-    "description": "Celebración festiva de preuvas organizada en el distrito de Puente de Vallecas para disfrutar en comunidad.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "398d56b6"
   },
   "94d39eb872342dd0": {
     "title": "Preúvas de Usera",
@@ -12164,22 +11062,6 @@
     "formato": "exposicion",
     "lid": "95a62894"
   },
-  "fa5cccec4a485c82": {
-    "title": "Programa de desarrollo profesional: Empoderamiento laboral y emocional",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dfe46ee45250d910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Taller orientado a fortalecer las capacidades profesionales y el bienestar emocional de los participantes.",
-    "price": "0",
-    "is_multi_event": true,
-    "formato": "exposicion",
-    "lid": "1a630411"
-  },
   "e1541f6b7a06558e": {
     "title": "Programa de navidad de Educación de Calle",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c2b1a8bb13ae1a10VgnVCM100000891ecb1aRCRD",
@@ -12208,7 +11090,7 @@
     "price": "gratis",
     "is_multi_event": true,
     "formato": "festival",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "bc1b4ae11b088fdb": {
     "title": "Programas trimestrales en la Casa del Lector",
@@ -12427,20 +11309,6 @@
     "formato": "puntual",
     "lid": "ccc906e4"
   },
-  "72c6f6be9d8f197c": {
-    "title": "Visita guiada: Real Sitio de la Florida (Tramo I)",
-    "description": "Recorrido histórico desde el origen del Real Sitio de la Florida hasta la ermita de San Antonio de la Florida en Madrid Río.",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e94359067b1de810VgnVCM1000001d4a900aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "patrimonio",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual"
-  },
   "8e984017d5af2470": {
     "title": "Visita guiada: Real Sitio de la Florida (Tramo II)",
     "description": "Itinerario para interpretar la evolución arquitectónica y urbana de la zona de Ciudad Universitaria desde el Faro de Moncloa.",
@@ -12454,20 +11322,6 @@
     ],
     "price": "0",
     "formato": "puntual"
-  },
-  "2859f8e59ae950d0": {
-    "title": "Taller: Recibiendo al invierno",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e7645edab0b32a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Actividad de carácter creativo para celebrar la llegada de la estación invernal.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "7fb097ff"
   },
   "fe092277763269c6": {
     "title": "Recital de villancicos flamencos: Siguiendo una estrella",
@@ -12522,12 +11376,20 @@
       "patrimonio",
       "gratis"
     ],
-    "dates": [
-      "2026-12-16",
-      "2026-12-18"
-    ],
     "formato": "puntual",
     "lid": "303984c9"
+  },
+  "d79b4e9642a5cdba": {
+    "title": "Recorriendo barreras, creando oportunidades",
+    "start_time": "17:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=3c3b6cd458c22a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "otros",
+      "gratis"
+    ],
+    "description": "Actividad social enfocada en la eliminación de barreras y la creación de nuevos horizontes. Un espacio dedicado a la inclusión y al desarrollo de oportunidades comunitarias.",
+    "formato": "puntual"
   },
   "0fab356d49cef61c": {
     "title": "Recorriendo el mundo a través de la danza",
@@ -12596,20 +11458,6 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "c1904cb3"
-  },
-  "83b5fc454f65e113": {
-    "title": "Reparto de churros y bailes de Casa Aragón",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dc1b52ae819e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gastronomía",
-      "gratis"
-    ],
-    "description": "Evento social con degustación tradicional de churros y animación musical. Una jornada festiva organizada por Casa Aragón para fomentar el encuentro vecinal.",
-    "formato": "puntual",
-    "lid": "7b2029f7"
   },
   "7bb85f33df06364b": {
     "title": "Teatro infantil: Rudolph y otros cuentos de Navidad",
@@ -12784,21 +11632,6 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "4710abd1"
-  },
-  "0cf26f2703c3baba": {
-    "title": "Salud mental y género",
-    "start_time": "10:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=3a30b41b9cfa0a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "bienestar"
-    ],
-    "description": "Taller formativo sobre la intersección entre la salud mental y las perspectivas de género. Espacio de debate y herramientas prácticas.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "a2e904a5"
   },
   "a5f928a8de3578b0": {
     "title": "Concierto: Seis personas, una misma emoción",
@@ -13102,18 +11935,6 @@
     "formato": "puntual",
     "lid": "1b4b08af"
   },
-  "4378c0e1d50a6389": {
-    "title": "Conferencia: Sostener el ruido",
-    "description": "Chema de Francisco analiza el coleccionismo y la difusión del arte sonoro y las músicas experimentales en España.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d1fe70e6d53e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "conciertos"
-    ],
-    "formato": "puntual",
-    "lid": "95a62894"
-  },
   "172ee8935d3f967e": {
     "title": "Soul woman góspel",
     "start_time": "19:00:00",
@@ -13127,21 +11948,6 @@
     "price": "Gratis",
     "formato": "puntual",
     "lid": "c3355e2c"
-  },
-  "e26ce81f9ab5f93c": {
-    "title": "Taller: Soy yo, que me miro con buenos ojos",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d1f0d732e4732a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Sesión práctica enfocada en el desarrollo de la autoestima y el autoconocimiento personal.",
-    "price": "Gratis",
-    "formato": "exposicion",
-    "lid": "e232e586"
   },
   "f75ff16b6188bea2": {
     "title": "Strepito navideño con Mago Juanjo Barón",
@@ -13334,20 +12140,6 @@
     "formato": "exposicion",
     "lid": "4890119b"
   },
-  "d286a26f0b5dc3b0": {
-    "title": "Taller de ajedrez en la Biblioteca Miguel Delibes",
-    "description": "Taller de iniciación al ajedrez con minijuegos, retos y partidas guiadas para jóvenes de hasta 17 años.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=657c89a80ec02a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "infantil"
-    ],
-    "formato": "exposicion",
-    "lid": "867ee94b"
-  },
   "acac2a077e74c476": {
     "title": "Taller de bichos",
     "start_time": "17:15:00",
@@ -13438,7 +12230,7 @@
     ],
     "price": "0€",
     "formato": "puntual",
-    "lid": "02e88678"
+    "lid": "d6969a3d"
   },
   "b8566ccc7c9dacb4": {
     "title": "Taller de cómic en la Biblioteca Gerardo Diego",
@@ -13482,19 +12274,6 @@
     "price": "gratis",
     "formato": "exposicion",
     "lid": "57f49789"
-  },
-  "f8f9b2f600d05378": {
-    "title": "Taller de cómic en la Biblioteca Miguel Delibes",
-    "description": "Espacio creativo para definir un estilo personal y desarrollar historias de cómic con autonomía.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=33fc54fb527a1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "formato": "exposicion",
-    "lid": "867ee94b"
   },
   "c00530e07b353e5c": {
     "title": "Taller de cómic en la Biblioteca Pío Baroja",
@@ -13652,7 +12431,7 @@
     ],
     "price": "0€",
     "formato": "puntual",
-    "lid": "02e88678"
+    "lid": "d6969a3d"
   },
   "f83db27a6346807c": {
     "title": "Taller de identificación: Árboles al desnudo",
@@ -13756,21 +12535,6 @@
     "formato": "exposicion",
     "lid": "867ee94b"
   },
-  "c1c09f3e95e5db41": {
-    "title": "Taller de manualidades para el Belén de Guindalera",
-    "description": "Taller creativo para crear figuras para el Belén del barrio. Sesiones diferenciadas para adultos y familias en diciembre.",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4e6a25f889ee1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "fiestas",
-      "infantil",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "c3355e2c"
-  },
   "8f85f9b52d7f2dbb": {
     "title": "Taller de poesía en la Biblioteca Francisco Ayala",
     "description": "Taller enfocado en el estudio del lenguaje poético y la creación de textos propios. Dirigido a aficionados a la lectura y la escritura.",
@@ -13798,20 +12562,6 @@
     ],
     "formato": "exposicion",
     "lid": "8df27ab6"
-  },
-  "759c0164e8510703": {
-    "title": "Taller de poesía infantil 'Un tren puede ocultar otro'",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4e759b33a0580a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "infantil",
-      "literatura"
-    ],
-    "description": "Actividad creativa de poesía dirigida al público infantil.",
-    "formato": "exposicion",
-    "lid": "eb02bd78"
   },
   "c88c7933d5e0d68f": {
     "title": "Taller de Psicología y Crecimiento Personal en Biblioteca Dámaso Alonso",
@@ -13860,21 +12610,6 @@
     "formato": "exposicion",
     "lid": "e2457581"
   },
-  "60ab28b530497aeb": {
-    "title": "Taller de 'Escritura compartida' (Programa Soledad No Deseada)",
-    "start_time": "11:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b798276850260a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis",
-      "bienestar",
-      "literatura"
-    ],
-    "description": "Actividad de escritura creativa diseñada para fomentar la conexión y el bienestar emocional. Parte del programa municipal contra la soledad no deseada.",
-    "formato": "exposicion",
-    "lid": "439b2cee"
-  },
   "9edf51c5a69a1a19": {
     "title": "Taller eco-collage: cortar, pegar, transformar",
     "description": "Taller creativo de reciclaje artístico donde se transforman revistas y cartones en nuevas obras. Dirigido a niños a partir de 5 años.",
@@ -13906,21 +12641,6 @@
     "price": "0",
     "formato": "puntual",
     "lid": "824774c3"
-  },
-  "0a91b2bee88dd828": {
-    "title": "Taller filosófico",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d4aff4d24b410a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "conferencias",
-      "gratis"
-    ],
-    "description": "Espacio participativo donde se exploran temas de pensamiento crítico y filosofía práctica a través de ejercicios guiados. Ideal para fomentar la reflexión y el diálogo.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "5b0073c9"
   },
   "8563d4e2c27fb17e": {
     "title": "Taller herramientas de vida: Vive la Navidad con el corazón",
@@ -14048,8 +12768,8 @@
   "e1e0dadb240066b2": {
     "title": "Taller infantil: El Duende Travieso de Navidad",
     "description": "Actividad infantil centrada en la temática del duende navideño. Inscripción disponible diez minutos antes de comenzar en el C.C. Nicolás Salmerón.",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0e269f71279e1a10VgnVCM200000f921e388RCRD",
+    "start_time": "11:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=9ec29f71279e1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
       "infantil",
@@ -14201,21 +12921,6 @@
     "formato": "puntual",
     "lid": "a2e904a5"
   },
-  "8478d7fd6937a737": {
-    "title": "Taller para dejar de fumar",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6a8395081c580a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Sesiones orientadas al bienestar y la salud para abandonar el hábito tabáquico.",
-    "price": "gratis",
-    "formato": "exposicion",
-    "lid": "12355570"
-  },
   "78114c25a1d5e2ce": {
     "title": "Taller para Mujeres: Apertura y Comunicación",
     "description": "Taller semanal enfocado en el cuerpo, la voz y la imaginación para mejorar la expresión personal. Espacio de empoderamiento para mujeres.",
@@ -14259,6 +12964,21 @@
     "description": "Taller de narrativa o creación de historias dirigido a profundizar en la expresión escrita. Una invitación a la creatividad literaria.",
     "formato": "puntual",
     "lid": "cfdf6f71"
+  },
+  "012857a730adcfd6": {
+    "title": "Taller 'Escritura compartida'",
+    "start_time": "11:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b798276850260a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis",
+      "literatura"
+    ],
+    "description": "Taller participativo diseñado para fomentar la creatividad literaria en grupo. Un espacio gratuito de aprendizaje y expresión bajo la guía de expertos.",
+    "price": "0",
+    "formato": "exposicion",
+    "lid": "439b2cee"
   },
   "d9589060fe25f335": {
     "title": "Taller: La patata temprana",
@@ -14394,22 +13114,6 @@
     "description": "Ciclo de sesiones formativas sobre diversas temáticas programadas para el mes de enero. Espacios dedicados al aprendizaje y la adquisición de nuevas competencias.",
     "is_multi_event": true,
     "formato": "exposicion"
-  },
-  "2153cfc359be41cf": {
-    "title": "Talleres de Navidad para mayores",
-    "description": "Sesiones creativas enfocadas en la elaboración de arreglos florales. Requiere inscripción previa.",
-    "start_time": "09:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2c0022f6fc4d1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "fiestas",
-      "bienestar",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "8be4e9e7"
   },
   "3241fd172ff93736": {
     "title": "Talleres para colegios - Curso 26/27",
@@ -14547,7 +13251,7 @@
       "gratis"
     ],
     "formato": "exposicion",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "cc956b094111c79d": {
     "title": "Teatro de títeres: Los regalos de Pinocho",
@@ -14831,20 +13535,6 @@
     "formato": "puntual",
     "lid": "12355570"
   },
-  "4d2fe8aec8e9d8c6": {
-    "title": "Teatro: El año se despide",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=ebcdb8b056472a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "gratis"
-    ],
-    "description": "Obra teatral reflexiva sobre el paso del tiempo y la despedida del año. Entrada gratuita.",
-    "price": "0",
-    "formato": "puntual",
-    "lid": "12355570"
-  },
   "4466585886878b72": {
     "title": "Teatro: La Despedida",
     "description": "La cancelación de un vuelo obliga a una pareja a pasar un último día juntos. Un drama teatral sobre las relaciones.",
@@ -14888,6 +13578,20 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "40c9bbca"
+  },
+  "e700d98c2f244877": {
+    "title": "Exposición: Techos de Madrid",
+    "description": "Muestra de cúpulas de la ciudad realizada por el artista Antonio Enrique Muñoz Martín. Disponible de lunes a sábado.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=84faed31a2882a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "exposiciones",
+      "gratis",
+      "fotografía"
+    ],
+    "price": "Gratis",
+    "formato": "exposicion",
+    "lid": "8d90c6ff"
   },
   "8184fecc662210bc": {
     "title": "Tejeclaras: Grupo de ganchillo",
@@ -14944,19 +13648,6 @@
     "formato": "exposicion",
     "lid": "bb29009c"
   },
-  "97f8c7504d9c3fd7": {
-    "title": "Terror químico: las moléculas andan sueltas",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=cf8e40ed26a52a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis"
-    ],
-    "description": "Conferencia divulgativa sobre química presentada de forma amena y sorprendente.",
-    "formato": "puntual",
-    "lid": "5b0073c9"
-  },
   "0cc2ae4c640409e9": {
     "title": "Tertulia literaria de poemas y relatos",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5afee6844fb50a10VgnVCM200000f921e388RCRD",
@@ -15012,20 +13703,6 @@
     ],
     "formato": "exposicion",
     "lid": "c8b2fc5c"
-  },
-  "e23c663220083955": {
-    "title": "Tertulia literaria: El escribidor - Recuerdos de Navidad",
-    "description": "Encuentro literario donde diversos escritores comparten sus memorias y relatos sobre la Navidad. Evento de acceso gratuito.",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=274a01cecf3f1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "literatura",
-      "gratis"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "97507349"
   },
   "c393a34452728748": {
     "title": "Tertulias de filosofía - Biblioteca Ángel González",
@@ -15089,7 +13766,7 @@
   },
   "9078e52d591fe853": {
     "title": "Tertulias Poéticas y Literarias - Asociación Española de Amigos de la Poesía",
-    "start_time": "00:00:00",
+    "start_time": "17:30:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e467c091aaaff910VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
@@ -15217,12 +13894,11 @@
       "infantil",
       "fiestas",
       "gratis",
-      "teatro",
-      "talleres"
+      "teatro"
     ],
     "price": "0",
     "formato": "puntual",
-    "lid": "9c4ab070"
+    "lid": "aa25e685"
   },
   "42d001e97894be03": {
     "title": "Trashumancia: Patrimonio Cultural Inmaterial de la Humanidad",
@@ -15413,19 +14089,6 @@
     "formato": "exposicion",
     "lid": "95a62894"
   },
-  "f0049afb04fb3239": {
-    "title": "Conferencia: Una estrella en la Tierra. Energía de Fusión",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=92e5419c73232a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias",
-      "gratis"
-    ],
-    "description": "Sesión divulgativa sobre los avances y la ciencia detrás de la energía de fusión nuclear.",
-    "formato": "puntual",
-    "lid": "439b2cee"
-  },
   "6aaf7383ae7836cc": {
     "title": "Conferencia: Una mirada incómoda",
     "description": "Charla impartida por Laura Malato Sanz sobre su experiencia educativa con adolescentes en riesgo de exclusión social.",
@@ -15531,20 +14194,6 @@
     "price": "gratis",
     "is_multi_event": true,
     "formato": "festival"
-  },
-  "e7191c6a4715f602": {
-    "title": "Taller: Uso práctico de teléfonos móviles",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f65b3cbcf75a6910VgnVCM1000001d4a900aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Curso destinado a aprender el manejo básico y funcionalidades avanzadas de dispositivos móviles.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "9b3eae76"
   },
   "5fc3868261c6b3ce": {
     "title": "Utopías pasadas. Ciudades presentes",
@@ -15701,20 +14350,6 @@
     ],
     "formato": "puntual"
   },
-  "16fdf6fcb200174c": {
-    "title": "Taller: Vínculos compartidos",
-    "start_time": "18:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=acbf4c27b6d71a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "gratis"
-    ],
-    "description": "Actividad enfocada al trabajo relacional y comunitario a través de dinámicas guiadas.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "040b80fc"
-  },
   "dcd09f2214637af3": {
     "title": "Violeta",
     "start_time": "20:00:00",
@@ -15754,37 +14389,6 @@
     ],
     "formato": "puntual",
     "lid": "9e757641"
-  },
-  "15d26c470e085b69": {
-    "title": "Visita guiada al Museo de Arte Contemporáneo de Madrid",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b93e255e2fdcd910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "exposiciones",
-      "gratis"
-    ],
-    "description": "Recorrido cultural por la colección del museo para explorar su patrimonio artístico.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "4890119b"
-  },
-  "7c8dbede7e71ea35": {
-    "title": "Visita guiada al Museo del Romanticismo: Voces de mujeres",
-    "start_time": "10:40:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b9531ce911212a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "patrimonio",
-      "exposiciones",
-      "gratis"
-    ],
-    "description": "Recorrido por el museo que destaca la vida y las luchas de las mujeres del siglo XIX. Un análisis histórico sobre la superación de desigualdades.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "c2271205"
   },
   "0cd5096eed1fae2f": {
     "title": "Visita científica interactiva: Ruta matemática",
@@ -15842,6 +14446,7 @@
   },
   "b22839b43bda2b23": {
     "title": "Visita de Papá Noel",
+    "description": "Evento navideño para niños y familias con la presencia de Papá Noel.",
     "start_time": "12:00:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2b84620b149e1a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
@@ -15850,7 +14455,6 @@
       "infantil",
       "gratis"
     ],
-    "description": "Evento navideño para niños y familias con la presencia de Papá Noel.",
     "formato": "puntual",
     "lid": "7b2029f7"
   },
@@ -15900,52 +14504,6 @@
     ],
     "formato": "exposicion",
     "lid": "9335e955"
-  },
-  "725f83514be0b2ca": {
-    "title": "Visita guiada al Campo del Moro",
-    "description": "Recorrido histórico y natural por los jardines del Campo del Moro. Actividad dirigida a público adulto.",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=adf895a1d05ca910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "naturaleza",
-      "patrimonio",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "0402c527"
-  },
-  "a057520b2618795f": {
-    "title": "Visita Guiada al Museo Torres Quevedo",
-    "description": "Explora el legado del ingeniero Leonardo Torres Quevedo en este museo ubicado en la Escuela Técnica Superior de Ingenieros de Caminos. Descubre sus innovadoras creaciones técnicas.",
-    "start_time": "10:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5b88a5b9e9312a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "exposiciones",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "aed4d982"
-  },
-  "88cdc232dff6303a": {
-    "title": "Visita guiada al Museo Reina Sofía (Enfoque feminista)",
-    "description": "Recorrido por el museo con perspectiva de género y pensamiento crítico. Actividad dirigida a mujeres interesadas en la historia del arte.",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=68dd60e627e31a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "visitas guiadas",
-      "exposiciones",
-      "gratis"
-    ],
-    "price": "Gratis",
-    "formato": "puntual",
-    "lid": "a2e904a5"
   },
   "789d13ffabadb151": {
     "title": "Visita teatralizada: Un día de 1926 (29 de diciembre)",
@@ -16064,20 +14622,6 @@
     "formato": "exposicion",
     "lid": "c1904cb3"
   },
-  "88f4aad45ff1bd50": {
-    "title": "X Concurso fotográfico: Mujer en su día a día",
-    "description": "Ceremonia de entrega de premios de la décima edición del concurso fotográfico organizado por la Asociación Mujeres Progresistas de Retiro. Una década celebrando la mirada fotográfica.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=3b446dbb5b42d910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fotografía",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "13acb8c9"
-  },
   "8f97f640c2bdb063": {
     "title": "XLV Exposición de Navidad de soldaditos de plomo",
     "description": "Tradicional exposición navideña de miniaturas organizada por la Asociación de Miniaturistas Dos de Mayo. Una cita clásica que se celebra anualmente.",
@@ -16164,50 +14708,6 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "0402c527"
-  },
-  "7ee0f00c38620527": {
-    "title": "Sesiones de Yoga en el Espacio de Igualdad Dulce Chacón",
-    "start_time": "16:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a1aeefc92388e910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Actividad física para el bienestar personal y la relajación en el Espacio de Igualdad.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "9b3eae76"
-  },
-  "8ff55d7a8ddaa031": {
-    "title": "Sesiones de Yoga y Meditación en el Espacio de Igualdad Elena Arnedo",
-    "start_time": "16:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=1f5389ee25e8f910VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Sesiones prácticas destinadas a fomentar el equilibrio físico y mental a través de técnicas de yoga y meditación. Actividad dirigida a mejorar el bienestar personal en un entorno comunitario.",
-    "price": "0",
-    "formato": "exposicion",
-    "lid": "212de84d"
-  },
-  "9b5198e32a99d637": {
-    "title": "Sesión de Yoguilates",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=a792896c84cf0a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "bienestar",
-      "talleres",
-      "gratis"
-    ],
-    "description": "Clase combinada de yoga y pilates para fortalecer el cuerpo y mejorar la flexibilidad. Actividad orientada al bienestar personal.",
-    "formato": "exposicion",
-    "lid": "9b3eae76"
   },
   "b064f0fe732a37a8": {
     "title": "Zambomba flamenca en Plaza Manuel Gómez Moreno",
@@ -16300,21 +14800,6 @@
     "formato": "puntual",
     "lid": "61a0fba7"
   },
-  "c5168f93abc43f85": {
-    "title": "Taller creativo: Zentangle en Espacio de Igualdad María Moliner",
-    "start_time": "10:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e1a44ef1aea6b910VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "talleres",
-      "bienestar",
-      "gratis"
-    ],
-    "description": "Taller artístico de dibujo para el bienestar personal en el Espacio de Igualdad.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "32296fa0"
-  },
   "461e225e6d7ef8e6": {
     "title": "Proyección: Zorro y liebre salvan el bosque",
     "start_time": "12:00:00",
@@ -16392,6 +14877,23 @@
     "formato": "exposicion",
     "lid": "d90efab0"
   },
+  "a5392fc8ae65b9e0": {
+    "title": "Taller para adultos: La mirada de Goya, del muro al color",
+    "description": "Visita guiada a la Ermita de San Antonio de la Florida seguida de un taller creativo. Los participantes descubrirán los secretos técnicos de los frescos de Goya.",
+    "start_time": "10:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=aa79c1da27f72a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis",
+      "visitas guiadas",
+      "patrimonio",
+      "exposiciones"
+    ],
+    "price": "0",
+    "formato": "exposicion",
+    "lid": "d90efab0"
+  },
   "e843bb5113afb3a7": {
     "title": "Taller de gorros de Nochevieja",
     "description": "Taller creativo para niños a partir de 5 años donde fabricarán su propio gorro para recibir el nuevo año. Requiere inscripción previa por aforo limitado.",
@@ -16431,20 +14933,6 @@
     "description": "Muestra pictórica compuesta por obras en acuarela y acrílico realizadas por el artista Alberto Camino.",
     "formato": "exposicion",
     "lid": "e2457581"
-  },
-  "3002df9e2dbd56d2": {
-    "title": "Bebecuentos: 'Al dormir' con Israel Hergón",
-    "description": "Sesión de cuentacuentos para bebés enfocada en el estímulo sensorial y el fortalecimiento del vínculo mediante la literatura infantil.",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=25bbdce06f2f1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "literatura",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "09e2acfe"
   },
   "7ba147002939b3c8": {
     "title": "Ciclo 'Con Lorcura Teatro' - Biblioteca David Gistau",
@@ -16549,34 +15037,34 @@
     "formato": "puntual",
     "lid": "1d11f16a"
   },
-  "5c4e152cd8968e6e": {
-    "title": "'Cuentos de Carabás' con Aurora Maroto",
-    "description": "Espectáculo de narración oral infantil con historias cargadas de fantasía y aventuras sorprendentes.",
+  "05a2b14d4ce34233": {
+    "title": "De niñas a leyendas, con Qnarik Grigoryan Ghimoyan",
     "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d1a377341d032a10VgnVCM200000f921e388RCRD",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b033cd8432382a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
-      "infantil",
-      "literatura",
+      "conferencias",
       "gratis"
     ],
+    "description": "Evento inspirador que recorre historias de figuras femeninas transformadas en leyendas. Un encuentro dedicado al empoderamiento y la narrativa histórica.",
     "price": "0",
     "formato": "puntual",
-    "lid": "5a2ec7ad"
+    "lid": "b2aea691"
   },
-  "aaf07c4676810927": {
-    "title": "Exposición: 'De niñas a leyendas' de Amaya Barrena García",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4c4ffb35a3f52a10VgnVCM100000891ecb1aRCRD",
+  "0fad1f08b61baaa5": {
+    "title": "Egipto eterno: Imágenes del pasado y legado en el presente",
+    "start_time": "18:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c3faed31a2882a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
-      "exposiciones",
-      "gratis"
+      "conferencias",
+      "gratis",
+      "patrimonio"
     ],
-    "description": "Muestra artística que explora el recorrido vital y profesional de distintas mujeres a través de la obra de Amaya Barrena García.",
+    "description": "Conferencia divulgativa sobre el fascinante mundo del Antiguo Egipto y su influencia en nuestra cultura actual. Un análisis sobre la pervivencia del legado faraónico.",
     "price": "0",
     "formato": "puntual",
-    "lid": "f6706f88"
+    "lid": "12355570"
   },
   "354ed894a7cffc95": {
     "title": "Club de Lectura 'En compañía de las letras' (María Lejárraga)",
@@ -16728,20 +15216,6 @@
     "formato": "exposicion",
     "lid": "3fa55718"
   },
-  "a30ae0965c0f9b83": {
-    "title": "'Palabra, palabrita, palabrón' con Andrea Ortúzar",
-    "description": "Sesión de cuentacuentos interactiva diseñada para fomentar la imaginación infantil. Un espacio mágico donde los personajes cobran vida.",
-    "start_time": "18:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5c7577341d032a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "e7c7e926"
-  },
   "1fb6ee7039b8a18c": {
     "title": "Taller: Pintar la luz de Madrid",
     "description": "Visita guiada a la exposición 'De Madrid al cielo' combinada con un taller creativo de pintura para adultos. Descubre la ciudad a través del arte y el color.",
@@ -16762,21 +15236,6 @@
     "price": "Gratis",
     "formato": "puntual",
     "lid": "303984c9"
-  },
-  "cf2fed722141db3a": {
-    "title": "Cine-fórum: 'Los fantasmas atacan al jefe'",
-    "description": "Proyección de la comedia navideña seguida de un debate dinamizado por especialistas del CMS. Un espacio para analizar la salud emocional y la convivencia.",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4710641fe1760a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "cine",
-      "comedia",
-      "gratis"
-    ],
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "439b2cee"
   },
   "4ea4abbe7e9b0c93": {
     "title": "Quedada de cine en la Biblioteca Francisco Ayala",
@@ -16912,34 +15371,20 @@
     "formato": "puntual",
     "lid": "a7eb6f63"
   },
-  "47add6f6bfe807fb": {
-    "title": "Taller de etiqueta: '¡Qué bien puesto!'",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=6dae10b7959e1a10VgnVCM100000891ecb1aRCRD",
+  "94c898588b5d0ea9": {
+    "title": "¡Puedo! Construye tu pensamiento positivo, de Carmen Valero",
+    "start_time": "18:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=da2c1b186d382a10VgnVCM200000f921e388RCRD",
     "source": "madrid_agenda",
     "categories": [
-      "talleres",
-      "gastronomía",
+      "bienestar",
+      "conferencias",
       "gratis"
     ],
-    "description": "Sesión práctica sobre protocolo, normas de mesa y buenas maneras. Aprende a organizar una comida con estilo y educación.",
-    "price": "gratis",
-    "formato": "puntual",
-    "lid": "a7eb6f63"
-  },
-  "2bb488f2cdf9c427": {
-    "title": "Comida navideña: No estamos solas",
-    "start_time": "14:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0b55c1c808142a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "gratis"
-    ],
-    "description": "Encuentro social con motivo de las celebraciones navideñas. Un espacio de convivencia abierto a todas las participantes.",
+    "description": "Sesión práctica orientada al desarrollo personal y la adopción de una mentalidad positiva. Un encuentro enfocado en el bienestar y la motivación individual.",
     "price": "0",
     "formato": "puntual",
-    "lid": "32296fa0"
+    "lid": "ca84f24f"
   },
   "bc1edc751c28dc9d": {
     "title": "Taller infantil: ¡Emociones y mil lecciones! con Laura Herrera Caro",
@@ -16969,21 +15414,6 @@
     "formato": "exposicion",
     "lid": "58c0410c"
   },
-  "f43528b1032310f1": {
-    "title": "Navidad en la biblio: Cuento del revés y manualidad infantil",
-    "description": "Actividad infantil donde los niños escucharán un cuento navideño interactivo y realizarán una manualidad. Es necesario estar atento para ayudar a Ruperta a corregir los errores de su historia.",
-    "start_time": "17:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=90321dc3e3042a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "gratis",
-      "talleres"
-    ],
-    "price": "0",
-    "formato": "puntual",
-    "lid": "ca84f24f"
-  },
   "e3ef1b87de4eb24d": {
     "title": "Cine: ¡Tintorera!",
     "description": "Proyección de la película de acción sobre dos cazadores de tiburones que viven intensas vacaciones. Un título clásico del cine de aventuras y naturaleza marina.",
@@ -17006,7 +15436,7 @@
     ],
     "description": "Espacio abierto de debate y participación ciudadana sobre temas de interés local. Comparte tus propuestas y sugerencias para mejorar el entorno.",
     "formato": "exposicion",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "d3df925cea89d988": {
     "title": "Taller familiar: '¡Viajeros en el tiempo: destino Madrid!'",
@@ -17038,18 +15468,6 @@
     "description": "Recital que utiliza la música para narrar una inspiradora historia de resiliencia y superación personal. Una experiencia cultural emotiva y gratuita.",
     "formato": "puntual",
     "lid": "c8b2fc5c"
-  },
-  "11b0e066a7d2b39e": {
-    "title": "Conferencia: Del videojuego, el cómic y el tarot al arte contemporáneo",
-    "start_time": "19:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=523ce9fdbd580a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conferencias"
-    ],
-    "description": "Charla analítica sobre la influencia de la cultura pop, el esoterismo y los videojuegos en las prácticas del arte contemporáneo actual. Se exploran las conexiones estéticas y narrativas entre estos lenguajes.",
-    "formato": "puntual",
-    "lid": "824774c3"
   },
   "3e412031ebafc02f": {
     "title": "Taller: ¿Qué ocurre si necesito ayuda para tomar decisiones?",
@@ -20894,7 +19312,7 @@
     ],
     "is_multi_event": true,
     "formato": "festival",
-    "lid": "c9c45e0d"
+    "lid": "4eb3f73b"
   },
   "53b116d273329221": {
     "title": "El Bosque de los Deseos",
