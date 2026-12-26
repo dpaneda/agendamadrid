@@ -331,18 +331,6 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
-  "43acb098b830f025": {
-    "title": "Animales",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c3aeb620276a1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil"
-    ],
-    "description": "Espectáculo diseñado para el público infantil con temática centrada en el reino animal.",
-    "formato": "puntual",
-    "lid": "07486b5c"
-  },
   "6043b8b742f7f796": {
     "title": "Obra de teatro infantil: Animales fabulosos",
     "description": "Espectáculo de la Cía. Animathor sobre las aventuras de Nuriguri y su pasión por los cuentos de animales. Un espacio pensado para compartir historias con los más pequeños.",
@@ -372,21 +360,6 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "08cc2680"
-  },
-  "c49388f46ba1d5fd": {
-    "title": "Teatro familiar: Salvemos la Navidad",
-    "description": "Espectáculo teatral dirigido a toda la familia, aplazado para su celebración el 4 de enero. Una oportunidad para disfrutar del espíritu navideño con los más pequeños.",
-    "start_time": "17:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=603e52ae819e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "teatro",
-      "infantil",
-      "fiestas",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "7b2029f7"
   },
   "95d48584d48ed25e": {
     "title": "Taller: Aprende a decir no y poner límites",
@@ -1616,19 +1589,6 @@
     "formato": "exposicion",
     "lid": "0418b21d"
   },
-  "3db404d20d6cbe49": {
-    "title": "Charanga de Navidad",
-    "description": "Pasacalles y música festiva recorriendo las calles Zumel, Amposta y Alberique. Un evento para disfrutar del ambiente navideño en la calle.",
-    "start_time": "11:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=82f86cd458c22a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "otros",
-      "fiestas",
-      "aire libre"
-    ],
-    "formato": "puntual"
-  },
   "7d443ea6a3b443fc": {
     "title": "Obra infantil: Chinchulina y el Ruiseñor de la China",
     "start_time": "12:30:00",
@@ -2732,20 +2692,6 @@
       "aire libre"
     ],
     "description": "Concierto coral al aire libre.",
-    "formato": "puntual"
-  },
-  "b40e364ca734a652": {
-    "title": "Coro en Plaza de El Salvador",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=83c3953c4e972a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "conciertos",
-      "gratis",
-      "aire libre"
-    ],
-    "description": "Concierto coral navideño celebrado en la céntrica Plaza de El Salvador. Música abierta al público en un entorno urbano.",
-    "price": "gratis",
     "formato": "puntual"
   },
   "8f0e37faebf3f1e3": {
@@ -5073,6 +5019,22 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
+  "b8583ec1cee912c4": {
+    "title": "Conferencia y visita: Felipe II y su tiempo",
+    "description": "Actividad conmemorativa por el V centenario del nacimiento de Felipe II, incluyendo charla y recorrido guiado.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=aa1d8f608ec92a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conferencias",
+      "visitas guiadas",
+      "gratis",
+      "patrimonio"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "7b2029f7"
+  },
   "4bd73f5c0dd33062": {
     "title": "Feria de Artesanía y Recinto de Navidad",
     "description": "Mercado navideño que incluye puestos de regalos, alimentación, pista de hielo y atracciones infantiles.",
@@ -5978,6 +5940,21 @@
     "description": "Película de animación centrada en una joven con la capacidad de viajar en el tiempo.",
     "formato": "puntual",
     "lid": "95a62894"
+  },
+  "63a5a60e0414a154": {
+    "title": "Conferencia: La condesa de Chinchón",
+    "description": "Análisis artístico del retrato de Goya a la condesa de Chinchón dentro del ciclo 'Francisco de Goya'. Explora la relación personal y la ternura detrás de la obra maestra.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e7762668b6892a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conferencias",
+      "gratis",
+      "patrimonio"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "fdc5567c"
   },
   "c6a96deb7bbf309f": {
     "title": "La despedida del año por todo lo alto",
@@ -7762,10 +7739,6 @@
       "fiestas",
       "gratis"
     ],
-    "dates": [
-      "2026-12-24",
-      "2026-12-26"
-    ],
     "formato": "puntual"
   },
   "12a169d878aaa0b6": {
@@ -8685,6 +8658,20 @@
     "formato": "puntual",
     "lid": "0f73d594"
   },
+  "c650699487675054": {
+    "title": "Taller: Quiero usar mi móvil (nivel avanzado)",
+    "start_time": "16:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=fe76b542963a2a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis"
+    ],
+    "description": "Sesión de formación dirigida a personas que desean profundizar en el uso de aplicaciones y herramientas avanzadas de su teléfono móvil.",
+    "price": "0€",
+    "formato": "puntual",
+    "lid": "212de84d"
+  },
   "296a0704e1f6b9e0": {
     "title": "Taller: Quiero usar mi móvil (nivel básico)",
     "start_time": "16:30:00",
@@ -9002,6 +8989,21 @@
     "description": "Concierto de la banda de rock alternativo Rufus T. Firefly.",
     "formato": "puntual",
     "lid": "e411800a"
+  },
+  "09c310790e47b6d2": {
+    "title": "Ruta por el Madrid de la caza de brujas",
+    "start_time": "16:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=85223dfd3fc92a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "patrimonio",
+      "gratis"
+    ],
+    "description": "Visita guiada histórica por los rincones de la ciudad vinculados con la caza de brujas y la historia oculta de Madrid. Actividad gratuita.",
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "1b4b08af"
   },
   "8102f3a8728c23ae": {
     "title": "Ruta: Encinar de San Pedro",
@@ -10080,21 +10082,6 @@
     "categories": [
       "infantil",
       "talleres",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "7b2029f7"
-  },
-  "c615752819c68423": {
-    "title": "Taller infantil: Marcapáginas Navideños",
-    "description": "Taller de manualidades infantiles para diseñar marcapáginas con motivos navideños. Inscripción en el C.C. Nicolás Salmerón diez minutos antes.",
-    "start_time": "12:30:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=b7b1a9a4f79e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "infantil",
-      "talleres",
-      "literatura",
       "gratis"
     ],
     "formato": "puntual",
@@ -11543,20 +11530,6 @@
     "formato": "puntual",
     "lid": "7b2029f7"
   },
-  "b22839b43bda2b23": {
-    "title": "Visita de Papá Noel",
-    "description": "Evento navideño para niños y familias con la presencia de Papá Noel.",
-    "start_time": "12:00:00",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2b84620b149e1a10VgnVCM200000f921e388RCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "fiestas",
-      "infantil",
-      "gratis"
-    ],
-    "formato": "puntual",
-    "lid": "7b2029f7"
-  },
   "421dc1b6142c80e2": {
     "title": "Visita guiada a la biblioteca y Basílica Pontificia de San Miguel",
     "start_time": "12:00:00",
@@ -12189,6 +12162,20 @@
     "formato": "exposicion",
     "lid": "f3bebf71"
   },
+  "1b7f56838dc9479c": {
+    "title": "Club de lectura con Manuel Rico: 'Los filos de la noche'",
+    "start_time": "18:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=893fa0006a972a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "literatura",
+      "gratis"
+    ],
+    "description": "Encuentro literario con el autor Manuel Rico para comentar su obra 'Los filos de la noche'. Actividad enfocada al fomento de la lectura y el debate.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "3f386eb8"
+  },
   "bc6f668d291a35c8": {
     "title": "Exposición y charla: Medio ambiente y cambio climático, por Miguel Ángel Sánchez",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5fe45cf6d46a1a10VgnVCM100000891ecb1aRCRD",
@@ -12400,6 +12387,20 @@
     "description": "Evento de naturaleza incierta que requiere información adicional para su clasificación.",
     "formato": "exposicion",
     "lid": "cfdf6f71"
+  },
+  "50365f8a6ad0a2b7": {
+    "title": "¿Es una oferta fiable? Taller de verificación en internet",
+    "start_time": "10:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=696933293ec92a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis"
+    ],
+    "description": "Taller práctico para aprender a identificar ofertas veraces y evitar fraudes online. Mejora tu seguridad y criterio al navegar en la red.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "1b4b08af"
   },
   "17d84c1b695b8b07": {
     "title": "Concierto: 'Candela Viva' con Miguel Vega",
@@ -13116,31 +13117,6 @@
     ],
     "formato": "exposicion",
     "lid": "044f7fc6"
-  },
-  "322d4554ec3d9335": {
-    "title": "WAH Madrid",
-    "description": "Un espectáculo inmersivo que fusiona música de diversos géneros con una propuesta gastronómica original en un entorno distópico. El show combina tecnología visual de vanguardia con actuaciones en vivo al estilo de los grandes musicales de Broadway.",
-    "start_time": "19:30:00",
-    "url": "https://wahshow.com/",
-    "price": "Desde 36 €",
-    "image": "images/events/57826eafc2d9.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/FK2L2Udj-vhPKXtXEXMCIw9zM59xN94UrIr3I2qaliQ/mtime:1737031886/sites/default/files/eventos/eventos/wah_madrid_fachada.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/4pO4QB7rnTYNE-PSFEBgW1kJiHfnBgQEJyY7u-q9RIc/mtime:1731928910/sites/default/files/eventos/eventos/wah_16septiembre_127.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/dqLNriLEF3GNUGkDfvV5zJWVy9AWMdkmWeMKVIoH7rY/mtime:1731928889/sites/default/files/eventos/eventos/wah_16septiembre_277.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/8_ygGLqASjcOqdQ39FZdnePv_E7iGIVfEnh8zsnkuNA/mtime:1727685207/sites/default/files/eventos/eventos/wah_madrid_2024_0.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/oyw_57GRWTWJPgbyuuivorI4gJJ6Qrv2lFRRQ34kRt8/mtime:1727685154/sites/default/files/eventos/eventos/wah_madrid_2_1.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/IWF2CgDV3za6qIWE6HRq7KTTSAR3lyfC6ssLzAMfOsM/mtime:1727685182/sites/default/files/eventos/eventos/wah_madrid_5.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/djPwBKHsbKiVa8YQAYgUEB6Bbjix2G4WqUT5FcmWyG4/mtime:1726830101/sites/default/files/eventos/eventos/wah_madrid_2024.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/9totsbeezEEqxs3C0GJiX0fm5MiChlsk4f9KEIM_ckA/mtime:1726830049/sites/default/files/eventos/eventos/wah_madrid_food_hall.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/wah-madrid-ifema-madrid",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "formato": "exposicion",
-    "lid": "ed301dfc"
   },
   "9d8e296edc5e7516": {
     "title": "Gourmet Golf Experience",
@@ -15871,28 +15847,6 @@
     "formato": "exposicion",
     "lid": "8c9213a0"
   },
-  "8b2020faf6bd41f8": {
-    "title": "Un obús en el corazón",
-    "description": "Un intenso monólogo que narra la desgarradora historia de un joven libanés obligado a abandonar su país a causa de la guerra. La obra explora la poética escénica a través de las vivencias del protagonista y la memoria personal del actor.",
-    "start_time": "20:00:00",
-    "url": "https://tickets.oneboxtds.com/teatroinfantaisabel/events/56092",
-    "price": "Desde 22 €",
-    "image": "images/events/4762a3bbfe42.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/SUCEQy3yE6ZLR-2h4OVy7ELUx95lROvTU_8wLY059fE/mtime:1792490517/sites/default/files/eventos/eventos/un_obus_en_el_corazon.jpeg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/y0Z993vgXnHOQ8N7cKBEt6aVO4dauUTXC1l0bCgKDqs/mtime:1792490504/sites/default/files/eventos/eventos/un_obus_en_el_corazon2.jpeg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/nOTlicVd5hGWxsfkAFQkwI50mjhT6zlXIwh1lF3gLbU/mtime:1487809035/sites/default/files/agenda/teatro/obus.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/QsTqeOLXRB8jPjA2-ZWJKowZa63gS4s5CGSlWP27F3g/mtime:1487809044/sites/default/files/agenda/teatro/obus2.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/YGfNnV6sLEQUys6-kChUCjghN2CyNY3BTtDUPTuAfT4/mtime:1487809049/sites/default/files/agenda/teatro/obus3.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/obus-corazon-teatro-infanta-isabel",
-    "source": "esmadrid",
-    "categories": [
-      "teatro"
-    ],
-    "formato": "exposicion",
-    "lid": "8c5e05a1"
-  },
   "b1211b7147dac57c": {
     "title": "Medusa Winter Blizzard 2026",
     "description": "El festival de música electrónica Medusa traslada su emblemática escenografía y producción visual a un formato bajo techo en Madrid. La edición, denominada 'Blizzard: La Ciudad del Hielo', destaca por su puesta en escena inmersiva con pirotecnia, láseres y efectos especiales.",
@@ -16176,22 +16130,6 @@
     "formato": "exposicion",
     "lid": "bb29009c"
   },
-  "e6741549982b1263": {
-    "title": "Miguel Poveda",
-    "description": "El cantaor Miguel Poveda ofrece una actuación como parte de su nueva gira en la que celebra el decimoquinto aniversario de Coplas del querer, su disco más vendido. El músico celebra así el aniversario de este trabajo publicando nuevas versiones y una reedición con material inédito.",
-    "start_time": "20:30:00",
-    "url": "https://www.movistararena.es/informacion?evento=miguel-poveda-coplas-del-querer-gira-15-aniversario",
-    "price": "Desde 52,80 €",
-    "image": "images/events/a2c5aca55da3.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/miguel-poveda-movistar-arena",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos",
-      "flamenco"
-    ],
-    "formato": "puntual",
-    "lid": "1f1e0e14"
-  },
   "9c090bf26fcc4e98": {
     "title": "Sin embargo se mueve",
     "description": "Un espectáculo de danza-teatro que profundiza en algunas de las grandes preguntas de la existencia humana, propuesto por la creadora y directora Ana Vallés. Esta experiencia escénica sitúa al cuerpo en el centro de la investigación, reflexionando sobre el tiempo, el deseo y la experiencia compartida.",
@@ -16211,22 +16149,6 @@
     ],
     "formato": "puntual",
     "lid": "b7019de4"
-  },
-  "f942da8c1df322cc": {
-    "title": "El Mesías",
-    "description": "El Coro de cámara RIAS y la orquesta Akademie für Alte Musik interpretan el célebre oratorio de Georg Friedrich Händel. La obra recorre a través de tres partes los episodios de la tradición cristiana centrados en la profecía, la pasión y la redención.",
-    "start_time": "19:30:00",
-    "url": "https://www.teatroreal.es/es/espectaculo/mesias",
-    "price": "Consultar página oficial",
-    "image": "images/events/8589e6164b92.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/mesias-teatro-real",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos",
-      "ópera"
-    ],
-    "formato": "puntual",
-    "lid": "50107e1c"
   },
   "440369c78c353278": {
     "title": "Hamlet",
