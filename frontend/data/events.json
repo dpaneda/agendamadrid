@@ -16,19 +16,6 @@
     "formato": "exposicion",
     "lid": "0d332ccb"
   },
-  "143297c37930131a": {
-    "title": "25 días, 25 historias por descubrir",
-    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=4143cc9b239e1a10VgnVCM100000891ecb1aRCRD",
-    "source": "madrid_agenda",
-    "categories": [
-      "exposiciones",
-      "gratis"
-    ],
-    "description": "Exposición temática que invita a explorar historias variadas durante 25 días. Una propuesta cultural para descubrir nuevas narrativas.",
-    "is_multi_event": true,
-    "formato": "exposicion",
-    "lid": "a7eb6f63"
-  },
   "07583e729c78d421": {
     "title": "27 Generation Tour",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=54574f89331be910VgnVCM200000f921e388RCRD",
@@ -2589,6 +2576,20 @@
     "formato": "puntual",
     "lid": "9e9db1a1"
   },
+  "66c6a844b74e8eeb": {
+    "title": "Taller: Conoce tus derechos laborales",
+    "start_time": "17:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=c51b851fcfc92a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis"
+    ],
+    "description": "Sesión informativa sobre el contrato de trabajo y aspectos fundamentales de la legislación laboral. Orientado a resolver dudas sobre derechos y obligaciones.",
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "1b4b08af"
+  },
   "ab0e53c3e21075a9": {
     "title": "Investigación en la Hemeroteca: Lyceum Club Femenino",
     "start_time": "18:30:00",
@@ -3383,6 +3384,21 @@
     "formato": "puntual",
     "lid": "95a62894"
   },
+  "1fb5aa200258001d": {
+    "title": "Taller: Dependencia emocional",
+    "start_time": "16:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=860ab43491d92a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "bienestar",
+      "gratis"
+    ],
+    "description": "Taller enfocado a identificar y gestionar los patrones de dependencia en las relaciones afectivas. Espacio seguro para el crecimiento personal y la independencia emocional.",
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "65a790aa"
+  },
   "711d31fbf057b8d5": {
     "title": "Deportes Urbanos - Deporte en la Calle en Villaverde",
     "start_time": "17:00:00",
@@ -4084,6 +4100,20 @@
     "price": "0",
     "formato": "puntual",
     "lid": "07486b5c"
+  },
+  "fe696397700deb35": {
+    "title": "Taller: Empléate, preparación a entrevistas",
+    "start_time": "10:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e8c0ea43f5240a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis"
+    ],
+    "description": "Sesión práctica destinada a mejorar las habilidades y técnicas necesarias para afrontar entrevistas de trabajo con éxito.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "65a790aa"
   },
   "55cc470333a8c872": {
     "title": "Belén tradicional: En un portal nació",
@@ -6987,6 +7017,19 @@
     "formato": "exposicion",
     "lid": "314b42da"
   },
+  "2cf8a3898ab2770a": {
+    "title": "Mercedes Martín",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bcd04f89331be910VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "gratis"
+    ],
+    "description": "Evento o presentación artística de Mercedes Martín.",
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "c1904cb3"
+  },
   "8644ec2dd780c0d8": {
     "title": "Concierto: Meritxell Neddermann",
     "start_time": "20:00:00",
@@ -8657,6 +8700,19 @@
     ],
     "formato": "puntual",
     "lid": "0f73d594"
+  },
+  "b67755c420b4725b": {
+    "title": "Queridísimos seres peludos, plumosos, escamosos",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=fcc31862ec580a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conferencias",
+      "naturaleza"
+    ],
+    "description": "Conferencia de divulgación sobre el mundo animal y su relación con el ser humano. Un análisis desde diferentes perspectivas científicas y naturales.",
+    "formato": "puntual",
+    "lid": "824774c3"
   },
   "c650699487675054": {
     "title": "Taller: Quiero usar mi móvil (nivel avanzado)",
@@ -11021,6 +11077,18 @@
     "formato": "puntual",
     "lid": "cf403d6c"
   },
+  "bc54f718e8f1a7da": {
+    "title": "Cine: Tokio-Ga",
+    "description": "Documental dirigido por Wim Wenders sobre el universo vital y creativo del cineasta Yasujirō Ozu. Un título destacado para amantes del cine clásico japonés.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d90ed9b649972a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "cine",
+      "destacado"
+    ],
+    "formato": "puntual",
+    "lid": "95a62894"
+  },
   "efc70c52805e8591": {
     "title": "Espectáculo: Trap trap - Trapo Mimo",
     "description": "Actuación infantil basada en el mimo, recomendada para niños a partir de 2 años. Evento de entrada gratuita.",
@@ -13134,27 +13202,6 @@
     "formato": "exposicion",
     "lid": "7aeba039"
   },
-  "b1ac68ff10f29de5": {
-    "title": "LAB theClub",
-    "description": "Espacio cultural que ofrece sesiones de música electrónica con DJs internacionales de renombre. El recinto combina propuestas musicales con espectáculos escénicos y una oferta gastronómica.",
-    "start_time": "23:55:00",
-    "url": "https://www.labtheclub.com/agenda/",
-    "price": "Consultar página oficial",
-    "image": "images/events/e2b0a93791a8.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/QyAOrDouhvfLjyH1lvCuTjahMbukfeucrbmwxVE9WVs/mtime:1773657597/sites/default/files/eventos/eventos/lab_theclub_-_sven_vath.png",
-      "https://estaticos.esmadrid.com/cdn/farfuture/dPB-WNwewmnD3jeqY_Rg59HIpCv8v_IoUCS6bidc8UY/mtime:1773657655/sites/default/files/eventos/eventos/lab_theclub_-_tardeo_madriz.png",
-      "https://estaticos.esmadrid.com/cdn/farfuture/Dh_ccahAG5xvbLiS-bwzYy4JE3FRyAw1q6XblL_YDbM/mtime:1630410387/sites/default/files/eventos/eventos/lab_theclub.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/lab-theclub-estacion-chamartin",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "is_multi_event": true,
-    "formato": "festival",
-    "lid": "ae68c123"
-  },
   "467d52ad006453a2": {
     "title": "Santas y perversas",
     "description": "Un thriller cómico sobre un asesinato en un convento donde un inspector investiga a cuatro monjas sospechosas. La obra cuenta con dramaturgia y dirección de Jose Warletta.",
@@ -13756,29 +13803,6 @@
     "formato": "exposicion",
     "lid": "72c7b587"
   },
-  "ddf4ce83f97c9cf9": {
-    "title": "Gag Movie - Yllana",
-    "description": "La compañía Yllana presenta una comedia de humor gestual que rinde homenaje al séptimo arte a través de un disparatado rodaje cinematográfico. La obra ofrece un recorrido por momentos y personajes emblemáticos de la historia del cine mediante el característico estilo de humor mudo de la agrupación.",
-    "start_time": "18:00:00",
-    "url": "https://yllana.com/espectaculo/gag-movie/",
-    "price": "Desde 21,50 €",
-    "image": "images/events/f800c254c2dc.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/t-2_bFgTCeF0uqCUnStwrMypIcas9TmM4-dG80hnE5w/mtime:1677150858/sites/default/files/eventos/eventos/gag_movie_-_yllanacartel.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/mSMRO9-bisoWP87wP79b5kvIGaSz-86g-zdtA0lnpm0/mtime:1601214012/sites/default/files/eventos/eventos/gag-movie.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/z4mJaarGXCcPt-x3huTxj7b_-3hoZtViwO_4ABKeb2c/mtime:1601214026/sites/default/files/eventos/eventos/gag-movie-2.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/WU0S3bRytsetlKwBxVC_249_BrUAojCzl3clE6F_Oew/mtime:1601214039/sites/default/files/eventos/eventos/gag-movie-3.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/fV5Ym0vpYaUwOvU3pHr4_SFwhwByQE1asm9pOYX_TCA/mtime:1601214054/sites/default/files/eventos/eventos/gag-movie-4.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/gag-movie-yllana-teatro-serrano",
-    "source": "esmadrid",
-    "categories": [
-      "teatro",
-      "comedia"
-    ],
-    "formato": "exposicion",
-    "lid": "4869348f"
-  },
   "31cc727f08f21bab": {
     "title": "Human Universe - The Experience",
     "description": "Exposición inmersiva que permite recorrer el interior del cuerpo humano utilizando tecnología avanzada como realidad virtual y mapping. La muestra combina ciencia, arte y divulgación para ofrecer una travesía didáctica y visual por el organismo.",
@@ -13879,21 +13903,6 @@
     ],
     "formato": "exposicion",
     "lid": "f53c237b"
-  },
-  "cde2a0a550fb36ab": {
-    "title": "La Regenta",
-    "description": "La compañía Aedo Teatro presenta una adaptación contemporánea de la novela de Leopoldo Alas Clarín que reflexiona sobre la condición de la mujer y el peso de las convenciones sociales. El montaje integra testimonios reales y elementos escénicos actuales para establecer un diálogo entre el siglo XIX y la época actual.",
-    "start_time": "13:00:00",
-    "url": "https://teatroserrano.com/",
-    "price": "Desde 15 €",
-    "image": "images/events/e86014b55c03.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/regenta-teatro-serrano",
-    "source": "esmadrid",
-    "categories": [
-      "teatro"
-    ],
-    "formato": "exposicion",
-    "lid": "4869348f"
   },
   "9f3c3905238ed43d": {
     "title": "Prerrafaelismo. Itinerarios femeninos, 1850-1914",
@@ -16189,21 +16198,6 @@
     "formato": "exposicion",
     "lid": "fddc208c"
   },
-  "ff6980dbe405de34": {
-    "title": "Yung Beef",
-    "description": "El referente indiscutible del trap en español que ha revolucionado la música urbana ofrece un espectáculo de gran intensidad. El concierto contará con la participación de invitados especiales.",
-    "start_time": "19:30:00",
-    "url": "https://www.palaciovistalegre.com/event/yung-beef-the-end-of-el-pluggg/",
-    "price": "Desde 39 €",
-    "image": "images/events/4bc049dbb12d.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/yung-beef-palacio-vistalegre-arena",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "formato": "puntual",
-    "lid": "9a5be362"
-  },
   "77744500c63aa264": {
     "title": "Tren de Navidad Museo del Ferrocarril",
     "description": "Un viaje a bordo de un tren histórico formado por coches de madera donde se ofrece animación infantil y la presencia del Paje Real. Los pasajeros pueden disfrutar de una experiencia temática navideña recorriendo la red ferroviaria madrileña.",
@@ -16237,21 +16231,6 @@
     ],
     "formato": "exposicion",
     "lid": "1e8020f3"
-  },
-  "a34530c30dec412c": {
-    "title": "Raphael",
-    "description": "El icónico artista presenta su gira Raphaelísimo, donde combina grandes clásicos de su carrera con temas de su último trabajo discográfico. El concierto ofrece una oportunidad para disfrutar en directo de uno de los mayores exponentes de la balada romántica en España.",
-    "start_time": "19:00:00",
-    "url": "https://www.movistararena.es/informacion?evento=raphael-raphaelisimo-tour-2025",
-    "price": "Desde 38,50 €",
-    "image": "images/events/293ae79ce5d8.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/raphael-movistar-arena",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "formato": "puntual",
-    "lid": "1f1e0e14"
   },
   "e65fe59881cdb5cb": {
     "title": "Ruslana",
