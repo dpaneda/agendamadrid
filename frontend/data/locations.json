@@ -1,4 +1,11 @@
 {
+  "b1f7c00c": {
+    "location_name": "Teatro Español",
+    "address": "CALLE PRINCIPE 25",
+    "district": "Centro",
+    "latitude": 40.414828532240946,
+    "longitude": -3.700164949543688
+  },
   "0d332ccb": {
     "location_name": "Museo de San Isidro. Los Orígenes de Madrid",
     "address": "de San Andrés, 2",
@@ -109,13 +116,6 @@
     "district": "Fuencarral-ElPardo",
     "latitude": 40.47860087334554,
     "longitude": -3.7094408342979954
-  },
-  "b1f7c00c": {
-    "location_name": "Teatro Español",
-    "address": "CALLE PRINCIPE 25",
-    "district": "Centro",
-    "latitude": 40.414828532240946,
-    "longitude": -3.700164949543688
   },
   "61a0fba7": {
     "location_name": "Centro Cultural Carril del Conde (Hortaleza)",
@@ -1391,12 +1391,6 @@
     "latitude": 40.324707,
     "longitude": -3.863246
   },
-  "9d921ff1": {
-    "location_name": "Carabanchel",
-    "address": "Calle del Petirrojo, 34",
-    "latitude": 40.3907951,
-    "longitude": -3.7462663
-  },
   "50107e1c": {
     "location_name": "Teatro Real",
     "address": "de Isabel II, s/n",
@@ -1511,23 +1505,11 @@
     "latitude": 40.3978281,
     "longitude": -3.6900165
   },
-  "f53c237b": {
-    "location_name": "Teatro Gran Vía",
-    "address": "de Gran Vía, 66",
+  "7fb49dd2": {
+    "location_name": "Pequeño Teatro Gran Vía",
+    "address": "Gran Vía, 66",
     "latitude": 40.4223941,
     "longitude": -3.7088716
-  },
-  "c05dd0a1": {
-    "location_name": "Teatro Calderón",
-    "address": "de Atocha, 18",
-    "latitude": 40.414043355837,
-    "longitude": -3.703497648239
-  },
-  "6d218d36": {
-    "location_name": "MAD (Madrid Artes Digitales) Centro de Experiencias Inmersivas",
-    "address": "de Legazpi, 8",
-    "latitude": 40.3910873,
-    "longitude": -3.6981435
   },
   "94c2d0f2": {
     "location_name": "Fundación MAPFRE. Sala Recoletos",
@@ -1583,11 +1565,11 @@
     "latitude": 40.3997348,
     "longitude": -3.6906652
   },
-  "9940699e": {
-    "location_name": "Teatro Marquina",
-    "address": "de Prim, 11",
-    "latitude": 40.42196654292,
-    "longitude": -3.693729043007
+  "c05dd0a1": {
+    "location_name": "Teatro Calderón",
+    "address": "de Atocha, 18",
+    "latitude": 40.4136878,
+    "longitude": -3.7035805
   },
   "31e63917": {
     "location_name": "La Casa Encendida",
@@ -1763,12 +1745,6 @@
     "latitude": 40.4149623,
     "longitude": -3.6953722
   },
-  "cf38b0cd": {
-    "location_name": "Nave 10 Matadero (antes Naves del Español)",
-    "address": "de la Chopera, 14",
-    "latitude": 40.3914147,
-    "longitude": -3.6972004
-  },
   "e7a6dc9e": {
     "location_name": "Sala Alcalá 31 de la Comunidad de Madrid",
     "address": "de Alcalá, 31",
@@ -1817,12 +1793,6 @@
     "latitude": 40.411436,
     "longitude": -3.7087536
   },
-  "e42e13eb": {
-    "location_name": "Teatro Valle-Inclán",
-    "address": "de Ana Diosdado, s/n",
-    "latitude": 40.4083829,
-    "longitude": -3.7006353
-  },
   "a6035e83": {
     "location_name": "Sala de Arte Joven de la Comunidad de Madrid",
     "address": "de América, 13",
@@ -1834,6 +1804,12 @@
     "address": "de Fernández de los Ríos, 42",
     "latitude": 40.4354489,
     "longitude": -3.7095712
+  },
+  "e42e13eb": {
+    "location_name": "Teatro Valle-Inclán",
+    "address": "de Ana Diosdado, s/n",
+    "latitude": 40.4083829,
+    "longitude": -3.7006353
   },
   "4ab76119": {
     "location_name": "Teatro de la Zarzuela",
@@ -1913,20 +1889,18 @@
     "latitude": 40.421704983309,
     "longitude": -3.720283817992
   },
-  "3b56e983": {
-    "location_name": "Plaza de toros Monumental de Las Ventas",
-    "address": "de Alcalá , 237",
-    "latitude": 40.43,
-    "longitude": -3.66
-  },
-  "9a5be362": {
-    "location_name": "Palacio Vistalegre Arena",
-    "address": "de Utebo , 1",
-    "latitude": 40.3862023,
-    "longitude": -3.7379421
+  "cf38b0cd": {
+    "location_name": "Nave 10 Matadero (antes Naves del Español)",
+    "address": "de la Chopera, 14",
+    "latitude": 40.3914147,
+    "longitude": -3.6972004
   },
   "dd0b08cb": {
     "location_name": "San Silvestre Vallecana 2026",
     "address": "Madrid, Spain"
+  },
+  "f53c237b": {
+    "location_name": "Teatro Gran Vía",
+    "address": "Calle de Gran Vía, 66"
   }
 }
