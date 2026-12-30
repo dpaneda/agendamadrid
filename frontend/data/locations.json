@@ -739,6 +739,13 @@
     "latitude": 40.433958260960964,
     "longitude": -3.7143358486689415
   },
+  "824774c3": {
+    "location_name": "Centro de Cultura Contemporánea CondeDuque",
+    "address": "CALLE CONDE DUQUE 9",
+    "district": "Centro",
+    "latitude": 40.42739911262292,
+    "longitude": -3.710589286287491
+  },
   "f14ce3db": {
     "location_name": "Espacio de Igualdad Carme Chacón. Hortaleza",
     "address": "CALLE MATAPOZUELOS 2",
@@ -865,13 +872,6 @@
     "latitude": 40.515712291624084,
     "longitude": -3.6860532895354448
   },
-  "824774c3": {
-    "location_name": "Centro de Cultura Contemporánea CondeDuque",
-    "address": "CALLE CONDE DUQUE 9",
-    "district": "Centro",
-    "latitude": 40.42739911262292,
-    "longitude": -3.710589286287491
-  },
   "63c0a6a0": {
     "location_name": "Centro Sociocultural Teresa de Calcuta (Barajas)",
     "address": "PLAZA NAVIO 4",
@@ -975,6 +975,13 @@
     "district": "Latina",
     "latitude": 40.39597072367931,
     "longitude": -3.7562716852987847
+  },
+  "f6706f88": {
+    "location_name": "Teatro Municipal de Vallecas",
+    "address": "CALLE PASO DE VILLAMANRIQUE 3",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37762362093048,
+    "longitude": -3.6229095774784765
   },
   "7d1896a5": {
     "location_name": "Jardines de la Plaza de Chamberí",
@@ -1098,13 +1105,6 @@
     "district": "Moncloa-Aravaca",
     "latitude": 40.45867841791346,
     "longitude": -3.7863499043313373
-  },
-  "45843cb6": {
-    "location_name": "Biblioteca Pública Municipal Gerardo Diego (Villa de Vallecas)",
-    "address": "CALLE MONTE AYA 12",
-    "district": "VillaDeVallecas",
-    "latitude": 40.37790196240434,
-    "longitude": -3.6227296605039516
   },
   "eb02bd78": {
     "location_name": "Biblioteca Pública Municipal Pío Baroja (Arganzuela)",
@@ -1343,8 +1343,8 @@
     "latitude": 40.324707,
     "longitude": -3.863246
   },
-  "50107e1c": {
-    "location_name": "Teatro Real",
+  "30c87bc1": {
+    "location_name": "Salón de Baile del Teatro Real",
     "address": "de Isabel II, s/n",
     "latitude": 40.4184102,
     "longitude": -3.7093957
@@ -1457,12 +1457,6 @@
     "latitude": 40.3978281,
     "longitude": -3.6900165
   },
-  "7fb49dd2": {
-    "location_name": "Pequeño Teatro Gran Vía",
-    "address": "Gran Vía, 66",
-    "latitude": 40.4223941,
-    "longitude": -3.7088716
-  },
   "94c2d0f2": {
     "location_name": "Fundación MAPFRE. Sala Recoletos",
     "address": "de Recoletos, 23",
@@ -1516,12 +1510,6 @@
     "address": "de Ramírez de Prado, 3",
     "latitude": 40.3997348,
     "longitude": -3.6906652
-  },
-  "c05dd0a1": {
-    "location_name": "Teatro Calderón",
-    "address": "de Atocha, 18",
-    "latitude": 40.4136878,
-    "longitude": -3.7035805
   },
   "31e63917": {
     "location_name": "La Casa Encendida",
@@ -1594,6 +1582,12 @@
     "address": "del Marqués de Casa Riera, 2",
     "latitude": 40.417742,
     "longitude": -3.6961552
+  },
+  "c05dd0a1": {
+    "location_name": "Teatro Calderón",
+    "address": "de Atocha, 18",
+    "latitude": 40.4136878,
+    "longitude": -3.7035805
   },
   "ba4d6e71": {
     "location_name": "Arlequín Gran Vía Teatro",

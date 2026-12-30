@@ -14,16 +14,17 @@
   },
   "17aafb1db52678d8": {
     "title": "25 años del Museo de San Isidro. Los Orígenes de Madrid",
-    "description": "El museo presenta una selección de quince piezas que recorren la historia de la institución y sus hitos de investigación a lo largo de sus veinticinco años. La muestra propone una narrativa donde las propias piezas explican su contribución al conocimiento de los orígenes de la ciudad.",
+    "description": "Exposición conmemorativa sobre la historia y los orígenes de la ciudad de Madrid en el Museo de San Isidro.",
     "start_time": "10:00:00",
     "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/25-anos-del-Museo-de-San-Isidro-Los-Origenes-de-Madrid/?vgnextfmt=default&vgnextoid=39b35c3f9fe7f910VgnVCM200000f921e388RCRD&vgnextchannel=7911f073808fe410VgnVCM2000000c205a0aRCRD&",
-    "price": "Gratis",
+    "price": "Gratuito",
     "image": "images/events/12ef488a66d0.jpg",
     "source_url": "https://www.esmadrid.com/agenda/25-anos-museo-san-isidro-origenes-madrid-museo-san-isidro",
     "source": "esmadrid,madrid_agenda",
     "categories": [
       "exposiciones",
-      "gratis"
+      "gratis",
+      "patrimonio"
     ],
     "formato": "exposicion",
     "lid": "0d332ccb"
@@ -2868,11 +2869,9 @@
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e713e04b55160a10VgnVCM100000891ecb1aRCRD",
     "source": "madrid_agenda",
     "categories": [
-      "teatro",
-      "infantil"
+      "destacado"
     ],
-    "description": "Montaje interactivo infantil donde la imitación se transforma en una herramienta creativa y educativa a través de la improvisación. La obra difumina la frontera entre intérpretes y público integrando a niños en una dramaturgia de luces y sonido.",
-    "price": "9 €",
+    "description": "Evento destacado de la agenda cultural de Madrid.",
     "formato": "puntual",
     "lid": "c1904cb3"
   },
@@ -3111,16 +3110,15 @@
   },
   "b4619ac2d1796242": {
     "title": "Crónica del rey pasmado",
-    "description": "Adaptación teatral de la sátira de Gonzalo Torrente Ballester sobre el poder, el deseo y la libertad. El montaje reflexiona sobre el miedo, la hipocresía y los límites impuestos a la libertad de pensamiento a través del humor y la ironía.",
+    "description": "Representación teatral basada en la célebre obra de Gonzalo Torrente Ballester. Una sátira histórica que explora los entresijos de la corte española del siglo XVII.",
     "start_time": "19:00:00",
     "url": "https://www.teatrofernangomez.es/actividades/cronica-del-rey-pasmado",
-    "price": "22 €",
+    "price": "Entrada general: 22 €Carné joven, mayores de 65, familia numerosa, discapacidad y acompañante, desempleados y carné de bibliotecas municipales de Madrid: 18 €Amigos TFG: 15 €Grupos (+ de 20): 17 €Discapacidad y acompañante: 18 €Personas con movilidad reducida y acompañante: 16 €Menores de 14 años: 17 €",
     "image": "images/events/15369d961529.jpg",
     "source_url": "https://www.esmadrid.com/agenda/cronica-rey-pasmado-fernan-gomez-centro-cultural-villa",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "teatro",
-      "comedia"
+      "teatro"
     ],
     "formato": "exposicion",
     "lid": "c9c45e0d"
@@ -3141,10 +3139,10 @@
   },
   "4843a0ebea3ad9b4": {
     "title": "Cruz Novillo",
-    "description": "La exposición ofrece un recorrido no lineal por la obra del artista, abarcando desde la década de 1960 hasta trabajos producidos en 2025. La muestra explora conceptos como la geometría, el color y el sonido a través de diversas esculturas, collages y materiales documentales.",
+    "description": "Exposición dedicada a la obra y trayectoria del reconocido diseñador gráfico y artista plástico Cruz Novillo.",
     "start_time": "10:00:00",
     "url": "https://www.centrocentro.org/exposicion/cruz-novillo",
-    "price": "Gratis",
+    "price": "0€",
     "image": "images/events/bb6398420d42.jpg",
     "source_url": "https://www.esmadrid.com/agenda/cruz-novillo-centrocentro",
     "source": "esmadrid,madrid_agenda",
@@ -3875,6 +3873,31 @@
     "formato": "exposicion",
     "lid": "e232e586"
   },
+  "905be5572253dc43": {
+    "title": "Taller: El arte de volar",
+    "start_time": "19:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=aacb3199509a0a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres"
+    ],
+    "description": "Taller creativo enfocado en el desarrollo artístico.",
+    "formato": "puntual",
+    "lid": "824774c3"
+  },
+  "62680918dfa3a63a": {
+    "title": "Taller: El arte de volar, de Altarriba y Kim",
+    "start_time": "19:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=20b5c6260ba80a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "literatura"
+    ],
+    "description": "Taller creativo basado en la novela gráfica 'El arte de volar'. Espacio para aprender técnicas de narración visual y cómic.",
+    "formato": "puntual",
+    "lid": "824774c3"
+  },
   "cf262db5f1b87bac": {
     "title": "El Bistró de Julieta",
     "start_time": "12:30:00",
@@ -3930,6 +3953,19 @@
     "formato": "puntual",
     "lid": "74b38acb"
   },
+  "5ab773d8e6f9eb8d": {
+    "title": "El combate de Keiko",
+    "description": "Historia inspiradora sobre una joven con discapacidad auditiva que lucha por ser boxeadora profesional durante la pandemia. Un relato de superación y tenacidad.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=ec073f66b9d92a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "destacado",
+      "accesible",
+      "deportes"
+    ],
+    "formato": "puntual",
+    "lid": "95a62894"
+  },
   "9585daf546086e57": {
     "title": "El conejito que quería bizcocho",
     "start_time": "12:30:00",
@@ -3956,6 +3992,20 @@
     "price": "gratis",
     "formato": "puntual",
     "lid": "77f82d83"
+  },
+  "7afd0ef8f0463d44": {
+    "title": "Celebración del día de la Virgen en Fuencarral",
+    "start_time": "18:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=e44c06b9fe1a2a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "fiestas",
+      "patrimonio",
+      "gratis"
+    ],
+    "description": "Actos y festividades locales organizadas con motivo del día de la Virgen en el distrito de Fuencarral.",
+    "formato": "puntual",
+    "lid": "ab545dfb"
   },
   "70c0fb74cbd268f2": {
     "title": "El embrujado",
@@ -4000,14 +4050,15 @@
   },
   "c6928c2c568631fe": {
     "title": "El instante es semilla viva",
-    "description": "Muestra colectiva que reúne obras de ocho artistas que exploran la creación como un gesto vivo en constante evolución. La exposición propone un diálogo sutil entre pinturas, esculturas e instalaciones que invitan a la reflexión y la calma.",
+    "description": "Exposición de arte contemporáneo centrada en el concepto del momento efímero. Una propuesta reflexiva sobre la naturaleza del presente.",
     "start_time": "10:00:00",
     "url": "https://www.centrocentro.org/exposicion/el-instante-es-semilla-viva",
-    "price": "Gratis",
+    "price": "Entrada gratuita",
     "image": "images/events/70703c87705a.jpg",
     "source_url": "https://www.esmadrid.com/agenda/instante-es-semilla-viva-centrocentro",
     "source": "esmadrid,madrid_agenda",
     "categories": [
+      "destacado",
       "exposiciones",
       "gratis"
     ],
@@ -4355,6 +4406,20 @@
     "price": "0",
     "formato": "puntual"
   },
+  "74088253753d596c": {
+    "title": "Encuentros de mujeres",
+    "start_time": "17:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=04a8c9c226f99910VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "gratis"
+    ],
+    "description": "Espacio de reunión y sororidad diseñado para el intercambio de experiencias y el fortalecimiento de redes entre mujeres.",
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "1b4b08af"
+  },
   "090492f8a9619829": {
     "title": "Encuentros para Conversar en Francés",
     "start_time": "11:00:00",
@@ -4628,6 +4693,22 @@
     "formato": "puntual",
     "lid": "4710abd1"
   },
+  "5116eda961f3ab94": {
+    "title": "Espectáculo: Poesía, tango y flamenco",
+    "description": "Un homenaje a la Generación del 27 donde la voz de Miguel Óscar Menassa se une al verso y el baile. Presentado por Virginia Valdominos Pastor.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=39b228cf41e92a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "danza",
+      "flamenco",
+      "gratis"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "de38613f"
+  },
   "a5bfb6ba6ec5638a": {
     "title": "Cine: Espejos n.º 3 (2025)",
     "description": "Drama dirigido por Christian Petzold que forma parte de la pequeña filmoteca de panorama contemporáneo. No recomendada para menores de 12 años.",
@@ -4686,6 +4767,21 @@
     "price": "0",
     "formato": "puntual",
     "lid": "13acb8c9"
+  },
+  "da2a39ba59926497": {
+    "title": "Teatro: Estamos Lorcas",
+    "description": "Propuesta escénica que sigue los ensayos de una compañía contemporánea trabajando fragmentos emblemáticos de las obras de Lorca.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=ab082668b6892a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "gratis"
+    ],
+    "price": "0",
+    "is_multi_event": true,
+    "formato": "puntual",
+    "lid": "6d0e53b1"
   },
   "c18cbd27b7fa13c1": {
     "title": "Taller: Estar tranquilas, vivir en el buentrato",
@@ -5603,16 +5699,14 @@
     "lid": "95a62894"
   },
   "0bca05bf0211e1bf": {
-    "title": "Historia de una escalera",
+    "title": "Teatro: Historia de una escalera",
     "start_time": "19:00:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=2c3ce0d7b396e910VgnVCM200000f921e388RCRD",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "teatro",
-      "accesible"
+      "teatro"
     ],
-    "description": "Esta obra maestra de Antonio Buero Vallejo retrata la vida y frustraciones de varias familias que conviven en una modesta escalera a lo largo de tres décadas. La pieza reflexiona sobre la superación y los sueños de gentes sencillas que intentan sobrevivir en una sociedad en transformación.",
-    "price": "Desde 6 €",
+    "description": "Representación de la clásica obra teatral que retrata la vida y frustraciones de varios vecinos en un bloque de viviendas.",
     "formato": "exposicion",
     "lid": "b1f7c00c"
   },
@@ -5821,6 +5915,18 @@
     "formato": "exposicion",
     "lid": "7c1958bc"
   },
+  "4a24ced1352a05c7": {
+    "title": "Isla indómita",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=fdc965dfdda82a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "cine",
+      "destacado"
+    ],
+    "description": "Obra cinematográfica que explora una narrativa inmersiva y cautivadora.",
+    "formato": "puntual",
+    "lid": "95a62894"
+  },
   "5699b3d0fbcd9cf4": {
     "title": "Itinerario botánico: las plantas más locas al sur del parque",
     "start_time": "11:00:00",
@@ -5945,15 +6051,15 @@
   },
   "369c5b6a1d93cece": {
     "title": "Juan López",
-    "description": "Una intervención artística site-specific que convierte la arquitectura del espacio en un lenguaje propio a través del sonido, la imagen y la escultura. La muestra explora la relación entre el pasado disciplinario del edificio y el presente mediante elementos sensoriales.",
+    "description": "Presentación musical del artista Juan López.",
     "start_time": "10:00:00",
     "url": "https://www.condeduquemadrid.es/actividades/juan-lopez",
-    "price": "Gratis",
+    "price": "gratis",
     "image": "images/events/2aeee998393b.jpg",
     "source_url": "https://www.esmadrid.com/agenda/juan-lopez-conde-duque",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "exposiciones",
+      "conciertos",
       "gratis"
     ],
     "formato": "exposicion",
@@ -6310,15 +6416,16 @@
   },
   "7b2022cab027911c": {
     "title": "La señorita Julia",
-    "description": "Una reinterpretación contemporánea del clásico de August Strindberg que explora las tensiones sociales y los deseos humanos en la noche de San Juan. La obra propone una reflexión sobre la transformación y los conflictos de clase a través de un rito de paso cargado de simbolismo.",
+    "description": "Adaptación del clásico de August Strindberg que explora las tensiones de clase y los conflictos pasionales. Una pieza fundamental del teatro dramático contemporáneo.",
     "start_time": "19:30:00",
     "url": "https://www.teatrofernangomez.es/actividades/la-senorita-julia-0",
-    "price": "20 €",
+    "price": "Entrada general: 20 €Carné joven, mayores de 65, familia numerosa, discapacidad y acompañante, desempleados y carné de bibliotecas municipales de Madrid: 16 €Amigos TFG: 14 €Grupos (+ de 20): 15 €Discapacidad y acompañante: 16 €Personas con movilidad reducida y acompañante: 14,5 €Menores de 14 años: 15 €",
     "image": "images/events/4a6b1c808501.jpg",
     "source_url": "https://www.esmadrid.com/agenda/senorita-julia-fernan-gomez-centro-cultural-villa",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "teatro"
+      "teatro",
+      "destacado"
     ],
     "formato": "exposicion",
     "lid": "c9c45e0d"
@@ -6424,6 +6531,21 @@
     "formato": "exposicion",
     "lid": "b1f7c00c"
   },
+  "e27a7c2ae33876d0": {
+    "title": "Taller: Las cosas que me hacen bien",
+    "start_time": "12:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=601b39dd21cb2a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "talleres",
+      "bienestar",
+      "gratis"
+    ],
+    "description": "Taller participativo orientado al autocuidado, la reflexión y la identificación de hábitos positivos para el bienestar.",
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "6ba590e1"
+  },
   "1742a61e90698a1e": {
     "title": "Las Variaciones de Violeta",
     "description": "Proyección del cortometraje dirigido por Irene Aguilera y Rodrigo Martín Montoya, seguida de un coloquio sobre el dolor crónico.",
@@ -6477,6 +6599,20 @@
     "price": "0",
     "formato": "exposicion",
     "lid": "439b2cee"
+  },
+  "e13e745dd902166e": {
+    "title": "LIKÀ: Nono García, Aysu Çöğür y Pablo Hernández Ramos",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=7bd806b9fe1a2a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "gratis"
+    ],
+    "description": "Concierto conjunto en el distrito de Retiro con la participación de Nono García, Aysu Çöğür y Pablo Hernández Ramos.",
+    "price": "0",
+    "formato": "puntual",
+    "lid": "13acb8c9"
   },
   "3a8ccd8d0697fff3": {
     "title": "Like Asura",
@@ -6888,6 +7024,22 @@
     "formato": "puntual",
     "lid": "7b2029f7"
   },
+  "8561494789bb78ac": {
+    "title": "Gran Gala de Magia Familiar",
+    "description": "Espectáculo de magia familiar de 75 minutos organizado por la Hermandad Mágica con la participación de 6 artistas.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=22b3106859892a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "magia",
+      "infantil",
+      "teatro",
+      "gratis"
+    ],
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "a77bed0e"
+  },
   "930dbabd57d51852": {
     "title": "Magia: Mr. Noel y la fábrica de juguetes",
     "description": "Espectáculo festivo donde objetos cotidianos cobran vida a través de la magia. Una historia llena de sorpresas diseñada para el disfrute de toda la familia.",
@@ -7003,16 +7155,31 @@
     "is_multi_event": true,
     "formato": "festival"
   },
+  "5740b0f4cbc76a26": {
+    "title": "Concierto: Maria Rodés «Lo Que Me Pasa»",
+    "start_time": "20:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=5997e9fdbd580a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "conciertos",
+      "destacado"
+    ],
+    "description": "Presentación en directo del álbum Lo Que Me Pasa de la cantautora Maria Rodés.",
+    "formato": "puntual",
+    "lid": "824774c3"
+  },
   "1c917c88b971b9b2": {
-    "title": "Mariana de Austria",
-    "description": "La exposición recorre la figura de la última reina de la dinastía Habsburgo como promotora artística y el papel de la mujer en el arte. Se analiza la construcción de su imagen pública y su ejercicio del poder a través de una selección de pinturas, esculturas y otros objetos históricos.",
+    "title": "Conferencia: Mariana de Austria",
+    "description": "Análisis histórico sobre la vida de la reina Mariana de Austria y su influencia en la corte de Felipe IV. Vinculado a la exposición vigente en el Museo del Prado.",
     "start_time": "18:30:00",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=260831bf31992a10VgnVCM200000f921e388RCRD",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "exposiciones"
+      "conferencias",
+      "gratis",
+      "patrimonio"
     ],
-    "price": "15 €",
+    "price": "0",
     "formato": "puntual",
     "lid": "68bf7b77"
   },
@@ -7028,6 +7195,20 @@
     "description": "Concierto del cantautor Marwán presentando su repertorio más destacado.",
     "formato": "exposicion",
     "lid": "e411800a"
+  },
+  "2a09407252240fbb": {
+    "title": "Masterclass: Dirección de cine",
+    "description": "Sesión formativa dirigida a público juvenil y adulto sobre las técnicas y fundamentos de la dirección cinematográfica. Se requiere inscripción previa a través de contacto directo con la organización.",
+    "start_time": "17:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=dd953e1339372a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "cine",
+      "talleres",
+      "conferencias"
+    ],
+    "formato": "puntual",
+    "lid": "f6706f88"
   },
   "e757e800f23aa7a2": {
     "title": "Maui en Sinetiq",
@@ -7597,16 +7778,17 @@
     "lid": "7d1896a5"
   },
   "9875dce1ab13cde5": {
-    "title": "Nada espontáneo. Una mirada a los 90",
+    "title": "Nada Espontáneo. Una mirada a los 90",
     "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=0e24a96682bae910VgnVCM200000f921e388RCRD",
     "source": "esmadrid,madrid_agenda",
     "categories": [
       "exposiciones",
-      "fotografía",
+      "conferencias",
       "gratis"
     ],
-    "description": "Exposición fotográfica de Jesús Ugalde que reúne retratos de figuras icónicas de la música española y del cine durante la década de los 90. La muestra incluye instantáneas inéditas y momentos únicos capturados en la trayectoria del autor.",
-    "price": "Gratis",
+    "description": "Ciclo temático que explora la cultura, el arte y la sociedad de la década de los 90. Un programa que agrupa diversas actividades sobre la estética y los cambios del fin de siglo.",
+    "price": "0",
+    "is_multi_event": true,
     "formato": "exposicion",
     "lid": "95a62894"
   },
@@ -8152,6 +8334,22 @@
     "formato": "puntual",
     "lid": "1b4b08af"
   },
+  "c74e951cb9c05782": {
+    "title": "Pausa de invierno: historias que abrigan",
+    "start_time": "11:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f96f76eebc2a2a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "fiestas",
+      "gratis",
+      "literatura"
+    ],
+    "description": "Evento cultural dentro de un ciclo festivo invernal con narración de historias para todos los públicos.",
+    "price": "0€",
+    "is_multi_event": true,
+    "formato": "puntual",
+    "lid": "6ba590e1"
+  },
   "42f518186734a54a": {
     "title": "Espectáculo infantil: Los payasos Colorinchis",
     "description": "Representación cómica navideña con música y situaciones disparatadas para toda la familia. Entrada libre hasta completar aforo.",
@@ -8301,6 +8499,22 @@
     "price": "0€",
     "formato": "exposicion",
     "lid": "212de84d"
+  },
+  "55c851bc440c59e5": {
+    "title": "Teatro: 'Petición de mano' por el grupo 'Mientras tanto'",
+    "description": "Representación de la comedia corta en un acto escrita a finales del siglo XIX por el dramaturgo Antón Chéjov.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=bcf388ad932a2a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "comedia",
+      "destacado",
+      "gratis"
+    ],
+    "price": "Gratis",
+    "formato": "puntual",
+    "lid": "523428da"
   },
   "2b4f63f9c713aa6b": {
     "title": "Animación: Photocall infantil",
@@ -9278,6 +9492,22 @@
     "formato": "puntual",
     "lid": "9335e955"
   },
+  "ea2616fe7f8b5db5": {
+    "title": "Senda guiada: El invierno en el Retiro",
+    "description": "Itinerario guiado por los Jardines del Buen Retiro centrado en la botánica y la historia invernal del parque. Dirigido a público adulto.",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=d97cede7c4aca910VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "naturaleza",
+      "patrimonio",
+      "aire libre"
+    ],
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "0402c527"
+  },
   "83420a77a4b811b6": {
     "title": "Senda guiada: Especies exóticas en el Retiro",
     "description": "Itinerario por los Jardines del Buen Retiro para conocer la flora y fauna exótica e invasora. Dirigido a público adulto.",
@@ -9611,7 +9841,7 @@
       "literatura"
     ],
     "formato": "puntual",
-    "lid": "45843cb6"
+    "lid": "f6706f88"
   },
   "eda17286eb6ead04": {
     "title": "Taller cuentacuentos: 'Clota la gota'",
@@ -9660,7 +9890,7 @@
     ],
     "price": "0",
     "formato": "puntual",
-    "lid": "45843cb6"
+    "lid": "f6706f88"
   },
   "ae44a3c5c7be3431": {
     "title": "Taller de ajedrez para adultos",
@@ -9738,7 +9968,7 @@
     ],
     "is_multi_event": true,
     "formato": "exposicion",
-    "lid": "45843cb6"
+    "lid": "f6706f88"
   },
   "a4593c44ddd23aba": {
     "title": "Taller de Circo con JoacoShowman",
@@ -9803,7 +10033,7 @@
     ],
     "price": "gratis",
     "formato": "exposicion",
-    "lid": "45843cb6"
+    "lid": "f6706f88"
   },
   "0127dccd2d0df59f": {
     "title": "Taller de cómic en la Biblioteca Iván de Vargas",
@@ -10733,15 +10963,15 @@
   },
   "35b44f1afe554a89": {
     "title": "Teatro de grandeza. Arte, arquitectura y ciudad en el Madrid Barroco",
-    "description": "Esta exposición explora el esplendor artístico, arquitectónico y urbanístico del Madrid de los siglos XVI a XVIII. La muestra reúne más de 180 obras procedentes de prestigiosas instituciones culturales nacionales e internacionales.",
+    "description": "Explora el concepto de 'Teatro de Grandeza' a través del arte, la arquitectura y el urbanismo del Madrid Barroco. Descubre cómo la ciudad se transformó en un escenario monumental durante este periodo.",
     "start_time": "10:00:00",
     "url": "https://www.teatrofernangomez.es/actividades/teatro-de-grandeza-arte-arquitectura-y-ciudad-en-el-madrid-barroco",
-    "price": "Gratis",
+    "price": "Acceso libre y gratuito",
     "image": "images/events/5a3b5f4a5db5.jpg",
     "source_url": "https://www.esmadrid.com/agenda/teatro-grandeza-arte-arquitectura-ciudad-madrid-barroco-teatro-fernan-gomez-centro-cultural",
     "source": "esmadrid,madrid_agenda",
     "categories": [
-      "exposiciones",
+      "destacado",
       "patrimonio",
       "gratis"
     ],
@@ -11048,6 +11278,36 @@
     "formato": "puntual",
     "lid": "de38613f"
   },
+  "1e40abc6176ff70b": {
+    "title": "Teatro: Mujeres al borde de un ataque de nervios",
+    "description": "Comedia coral basada en la película de Pedro Almodóvar que explora la locura provocada por el desamor.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=038a6f0f472a2a10VgnVCM200000f921e388RCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "gratis",
+      "comedia"
+    ],
+    "price": "0€",
+    "formato": "puntual",
+    "lid": "40c9bbca"
+  },
+  "d5f84b84be131489": {
+    "title": "Teatro: Parejas formales",
+    "description": "Comedia de enredos sobre cuatro jóvenes adultos que se enfrentan a las grandes decisiones de la vida en pareja. Un retrato actual de las relaciones sentimentales.",
+    "start_time": "19:00:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=f652b83a63de0a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "comedia",
+      "gratis"
+    ],
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "9e9db1a1"
+  },
   "df987a0446bf1ece": {
     "title": "Teatro: Tic, tac, toc",
     "description": "Obra teatral sobre un grupo de pacientes con trastornos obsesivo-compulsivos que coinciden en una sala de espera.",
@@ -11062,6 +11322,35 @@
     "price": "0€",
     "formato": "puntual",
     "lid": "40c9bbca"
+  },
+  "ce7b9c24b6c9fd34": {
+    "title": "Teatro: El día de la virgen",
+    "description": "Comedia dramática ambientada en la Andalucía de los años 30 con tintes lorquianos. Una pieza teatral que explora la tradición y el drama social.",
+    "start_time": "18:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=36ce3d67fad92a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "gratis"
+    ],
+    "price": "gratis",
+    "formato": "puntual",
+    "lid": "ab545dfb"
+  },
+  "3c0a989306b8e93c": {
+    "title": "Teatro: Tú y yo somos tres",
+    "description": "Comedia de enredo de Enrique Jardiel Poncela sobre una mujer que descubre que su marido tiene un hermano siamés.",
+    "start_time": "18:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=081ee8842cd92a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "teatro",
+      "gratis",
+      "comedia"
+    ],
+    "price": "0€",
+    "formato": "puntual",
+    "lid": "08cc2680"
   },
   "d022a9225af14d40": {
     "title": "Teatro: Proyecto Ramen",
@@ -11885,6 +12174,22 @@
     "formato": "exposicion",
     "lid": "5b0073c9"
   },
+  "d2fe146d631162e6": {
+    "title": "Visita a la exposición permanente del Museo Nacional de Artes Decorativas",
+    "description": "Un recorrido centrado en el concepto de diseño y cómo este modela nuestra vida cotidiana. Descubre los objetos que definen nuestra identidad y entorno.",
+    "start_time": "10:30:00",
+    "url": "https://www.madrid.es/sites/v/index.jsp?vgnextoid=22e1e49674992a10VgnVCM100000891ecb1aRCRD",
+    "source": "madrid_agenda",
+    "categories": [
+      "visitas guiadas",
+      "gratis",
+      "exposiciones",
+      "patrimonio"
+    ],
+    "price": "0",
+    "formato": "puntual",
+    "lid": "aed4d982"
+  },
   "9c69bd15cfc96f13": {
     "title": "Visita guiada al Parque de la Fuente del Berro",
     "description": "Paseo guiado por el parque histórico de la Fuente del Berro para público adulto. Se requiere inscripción previa.",
@@ -12475,7 +12780,7 @@
     ],
     "is_multi_event": true,
     "formato": "festival",
-    "lid": "45843cb6"
+    "lid": "f6706f88"
   },
   "f82f0b174cbe43c7": {
     "title": "Ciclo 'Con Lorcura Teatro' - Biblioteca Manuel Vázquez Montalbán",
@@ -13200,10 +13505,10 @@
   },
   "d13149465455f9d5": {
     "title": "Los miserables",
-    "description": "El musical narra una historia de sueños rotos, amor, sacrificio y redención ambientada en la Francia posrevolucionaria. Es una aclamada producción basada en el cuento clásico de Victor Hugo con una icónica partitura original.",
+    "description": "Adaptación musical del clásico que narra la historia de redención de Jean Valjean en la Francia del siglo XIX. Un relato de fuerza y superación humana.",
     "start_time": "20:00:00",
     "url": "https://miserableselmusical.es/",
-    "price": "Desde 34,90 €",
+    "price": "0",
     "image": "images/events/886ccb9cef66.jpg",
     "_image_candidates": [
       "https://estaticos.esmadrid.com/cdn/farfuture/VHvTo73x1tR1VBHiJylV1SBvNp5PXRqpkfmrbdYtdbI/mtime:1743678469/sites/default/files/eventos/eventos/los_miserables_musical.jpg",
@@ -13216,7 +13521,10 @@
     "source_url": "https://www.esmadrid.com/agenda/miserables-teatro-apolo",
     "source": "esmadrid",
     "categories": [
-      "teatro"
+      "musicales",
+      "conciertos",
+      "teatro",
+      "gratis"
     ],
     "formato": "exposicion",
     "lid": "e28cdcb5"
@@ -13731,7 +14039,7 @@
     ],
     "is_multi_event": true,
     "formato": "festival",
-    "lid": "50107e1c"
+    "lid": "30c87bc1"
   },
   "acbd8c9aeb50e1d8": {
     "title": "Rock In Family - Amazing Michael Jackson",
@@ -14237,22 +14545,6 @@
     "formato": "exposicion",
     "lid": "eec48cba"
   },
-  "7ea7b76f83e29e7a": {
-    "title": "El Crédito",
-    "description": "Una versión inédita de la célebre comedia de Jordi Galceran que sitúa a una mujer en el centro de una negociación bancaria. La obra explora el pulso verbal y el juego de poder entre una clienta sin avales y el director de una sucursal.",
-    "start_time": "20:00:00",
-    "url": "https://gruposmedia.com/cartelera/el-credito/",
-    "price": "Desde 21.30 €",
-    "image": "images/events/facbe2082f41.jpg",
-    "source_url": "https://www.esmadrid.com/agenda/credito-pequeno-teatro-gran-via",
-    "source": "esmadrid",
-    "categories": [
-      "teatro",
-      "comedia"
-    ],
-    "formato": "exposicion",
-    "lid": "7fb49dd2"
-  },
   "9f3c3905238ed43d": {
     "title": "Prerrafaelismo. Itinerarios femeninos, 1850-1914",
     "description": "Una exposición que analiza la obra de diversas artistas victorianas que adoptaron y adaptaron el movimiento prerrafaelista. La muestra reúne una variada antología de piezas que incluyen óleos, acuarelas, dibujos, fotografías y artes textiles.",
@@ -14513,25 +14805,6 @@
     ],
     "formato": "exposicion",
     "lid": "50b7e303"
-  },
-  "e3d33c9b8634262e": {
-    "title": "Colores del Sonido",
-    "description": "Concierto inmersivo que combina música en vivo con iluminación y proyecciones visuales envolventes. El espectáculo realiza un recorrido por grandes éxitos de artistas internacionales acompañados de una narrativa visual única.",
-    "start_time": "20:00:00",
-    "url": "https://teatrocalderonmadrid.com/es/colores-del-sonido",
-    "price": "Desde 22,68 €",
-    "image": "images/events/3f89baf30ce5.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/NryvUcasVQWSvoIU5p54ohUW72iL1Q_cFLisBmNpXug/mtime:1789050926/sites/default/files/eventos/eventos/imgi_19_1783068064_2.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/y1iBHJ1r1vo4cu_kj_vGCfCpbf2I3u7k1h9BhKI3MGI/mtime:1789051813/sites/default/files/eventos/eventos/colores_del_sonido_madrid_1153_650.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/colores-sonido-teatro-calderon",
-    "source": "esmadrid",
-    "categories": [
-      "conciertos"
-    ],
-    "formato": "exposicion",
-    "lid": "c05dd0a1"
   },
   "80a226cef4568afc": {
     "title": "Continentes como semillas",
@@ -14850,19 +15123,15 @@
   },
   "5fc3868261c6b3ce": {
     "title": "Utopías pasadas. Ciudades presentes",
-    "description": "Ciclo de actividades dedicado a César Cort y la Quinta de los Molinos que propone descubrir el patrimonio a través de visitas, talleres, instalaciones y teatro de objetos. Explora la relación entre ciudad y campo mediante experiencias de creación colectiva y recorridos temáticos.",
+    "description": "Un evento que explora la relación entre las visiones utópicas del pasado y la configuración de las ciudades actuales. Invita a la reflexión sobre el urbanismo y la sociedad.",
     "url": "https://www.espacioabiertoqm.es/ciclos/utopias-pasadas-ciudades-presentes/",
-    "price": "Consultar precio en cada actividad del ciclo",
+    "price": "null",
     "image": "images/events/b27a8ca6df9e.jpg",
     "source_url": "https://www.esmadrid.com/agenda/utopias-pasadas-ciudades-presentes-espacio-abierto-quinta-molinos",
     "source": "esmadrid",
     "categories": [
-      "patrimonio",
-      "talleres",
-      "teatro",
       "exposiciones"
     ],
-    "is_multi_event": true,
     "formato": "exposicion",
     "lid": "cfdf6f71"
   },
@@ -14965,10 +15234,10 @@
   },
   "ec526749d16862ff": {
     "title": "Yerma",
-    "description": "El dramaturgo Eduardo Vasco recupera y reivindica la fuerza eterna de la tragedia de Federico García Lorca con el fin de reconectar al público contemporáneo con su esencia más profunda. La pieza narra el conflicto de una mujer que se enfrenta a un destino que no acepta: la imposibilidad de ser madre.",
+    "description": "Representación de la célebre obra de Federico García Lorca. Una pieza fundamental del teatro español sobre el deseo y la frustración.",
     "start_time": "19:00:00",
     "url": "https://www.teatroespanol.es/yerma",
-    "price": "Desde 6 €",
+    "price": "General: 6-22 €",
     "image": "images/events/a400b08ed038.jpg",
     "source_url": "https://www.esmadrid.com/agenda/yerma-teatro-espanol",
     "source": "esmadrid",
@@ -16369,7 +16638,7 @@
       "teatro"
     ],
     "formato": "exposicion",
-    "lid": "50107e1c"
+    "lid": "30c87bc1"
   },
   "603ca24d1f16fb17": {
     "title": "Pista de hielo de Colón Javier Fernández",
@@ -16533,28 +16802,6 @@
     "formato": "puntual",
     "lid": "1f1e0e14"
   },
-  "be62fb540da57753": {
-    "title": "Sorteo Lotería de Navidad",
-    "description": "Vive en directo el sorteo de lotería más popular de España, una tradición navideña que se remonta al siglo XIX. Los niños de San Ildefonso son los encargados de cantar los números.",
-    "start_time": "08:00:00",
-    "url": "https://www.laloterianavidad.com/",
-    "price": "Gratis",
-    "image": "images/events/cd4e1ef7984e.jpg",
-    "_image_candidates": [
-      "https://estaticos.esmadrid.com/cdn/farfuture/PVJsNj66VxERrOGiiGxDQOJQwzsPnFFCP2iB6vDWstc/mtime:1487808208/sites/default/files/agenda/eventos/sorteo_extraordinario_de_navidad2.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/YBHnjYeRLnYEB0qW2VujG9-ASoR87291lnagDxGSxw4/mtime:1487808270/sites/default/files/agenda/eventos/sorteo_extraordinario_de_navidad_2.jpg",
-      "https://estaticos.esmadrid.com/cdn/farfuture/vAD-elPy82bZqiqDvazNfZkvKuep1zRxNEfN75pardI/mtime:1487808216/sites/default/files/agenda/eventos/sorteo_extraordinario_de_navidad1.jpg"
-    ],
-    "source_url": "https://www.esmadrid.com/agenda/sorteo-loteria-navidad-teatro-real",
-    "source": "esmadrid",
-    "categories": [
-      "fiestas",
-      "gratis",
-      "otros"
-    ],
-    "formato": "puntual",
-    "lid": "50107e1c"
-  },
   "bc430043ef40e72d": {
     "title": "Flor de greguerías",
     "description": "La compañía Luna Teatro presenta un espectáculo de teatro de objetos para toda la familia, rindiendo homenaje al universo poético y humorístico de Ramón Gómez de la Serna. La propuesta, inspirada en las greguerías, se despliega como una sucesión de pequeñas poesías visuales que invitan a mirar la realidad desde otra perspectiva.",
@@ -16581,7 +16828,7 @@
   },
   "d90aabde1515e3b4": {
     "title": "Sòmion",
-    "description": "Una obra de títeres y música en directo que explora la imaginación, el esfuerzo y la capacidad de perseguir los sueños. El espectáculo invita a reflexionar sobre la importancia de imaginar futuros posibles fuera de los caminos establecidos.",
+    "description": "Espectáculo diseñado para el público infantil.",
     "start_time": "11:00:00",
     "url": "https://dramatico.inaem.gob.es/evento/somion/",
     "price": "7 €",
@@ -16589,8 +16836,8 @@
     "source_url": "https://www.esmadrid.com/agenda/somion-teatro-valle-inclan",
     "source": "esmadrid",
     "categories": [
-      "infantil",
-      "teatro"
+      "teatro",
+      "infantil"
     ],
     "formato": "puntual",
     "lid": "e42e13eb"
