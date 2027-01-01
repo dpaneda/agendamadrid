@@ -47,6 +47,13 @@
     "latitude": 40.49120609425076,
     "longitude": -3.6916379633219116
   },
+  "9f9324a7": {
+    "location_name": "Auditorio Carmen Laforet (Ciudad Lineal)",
+    "address": "CALLE JAZMIN 46",
+    "district": "CiudadLineal",
+    "latitude": 40.47967249471556,
+    "longitude": -3.6657243894913565
+  },
   "25253f08": {
     "location_name": "Centro Cultural Lavapiés (Centro)",
     "address": "CALLE OLIVAR 46",
@@ -60,6 +67,13 @@
     "district": "Retiro",
     "latitude": 40.41906571939961,
     "longitude": -3.684053112760816
+  },
+  "b1a47d14": {
+    "location_name": "Centro Sociocultural Francisco Fatou (Villa de Vallecas)",
+    "address": "CALLE MANUEL VELEZ 10",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37959032098656,
+    "longitude": -3.62310875744905
   },
   "6ba590e1": {
     "location_name": "Espacio de Igualdad Gloria Fuertes. Vicálvaro",
@@ -110,12 +124,12 @@
     "latitude": 40.39130985242181,
     "longitude": -3.6958028442054074
   },
-  "12355570": {
-    "location_name": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
-    "address": "PASEO FERNÁN NÚÑEZ 24",
-    "district": "Retiro",
-    "latitude": 40.4166091081099,
-    "longitude": -3.6795930368034804
+  "040b80fc": {
+    "location_name": "Espacio de Igualdad Nieves Torres. Chamartín",
+    "address": "CALLE ENRIQUE JARDIEL PONCELA 8",
+    "district": "Chamartin",
+    "latitude": 40.46088981165102,
+    "longitude": -3.6700689174427326
   },
   "2cbf29db": {
     "location_name": "Parroquia San Basilio el Grande",
@@ -138,13 +152,6 @@
     "latitude": 40.44774002225867,
     "longitude": -3.6292874542291638
   },
-  "08cc2680": {
-    "location_name": "Centro Sociocultural Alfonso XII (Fuencarral - El Pardo)",
-    "address": "CALLE MIRA EL RIO 4",
-    "district": "Fuencarral-ElPardo",
-    "latitude": 40.519673311658686,
-    "longitude": -3.7779055687726535
-  },
   "c3355e2c": {
     "location_name": "Centro Cultural Buenavista (Salamanca)",
     "address": "AVENIDA TOREROS 5",
@@ -165,6 +172,20 @@
     "district": "Latina",
     "latitude": 40.39420907754556,
     "longitude": -3.744687315765447
+  },
+  "f6706f88": {
+    "location_name": "Teatro Municipal de Vallecas",
+    "address": "CALLE PASO DE VILLAMANRIQUE 3",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37762362093048,
+    "longitude": -3.6229095774784765
+  },
+  "c2271205": {
+    "location_name": "Espacio de Igualdad Emilia Pardo Bazán. Ciudad Lineal",
+    "address": "AVENIDA BADAJOZ 60",
+    "district": "CiudadLineal",
+    "latitude": 40.442311100791215,
+    "longitude": -3.6534806246311913
   },
   "a3d5cce9": {
     "location_name": "Centro Sociocultural Bohemios (Villaverde)",
@@ -187,13 +208,6 @@
     "latitude": 40.40971737692924,
     "longitude": -3.6529822109115133
   },
-  "297b23a2": {
-    "location_name": "Espacio de Igualdad Lucía Sánchez Saornil. San Blas-Canillejas",
-    "address": "PLAZA EURIPIDES 1",
-    "district": "SanBlas-Canillejas",
-    "latitude": 40.449003967549075,
-    "longitude": -3.6069161377213526
-  },
   "31352bed": {
     "location_name": "Imprenta Municipal. Artes del libro",
     "address": "CALLE CONCEPCION JERONIMA 15",
@@ -207,13 +221,6 @@
     "district": "PuenteDeVallecas",
     "latitude": 40.385179370371446,
     "longitude": -3.6444628142076514
-  },
-  "b0b9722e": {
-    "location_name": "Espacio de Igualdad Hermanas Mirabal. Tetuán",
-    "address": "CALLE BRAVO MURILLO 133",
-    "district": "Tetuan",
-    "latitude": 40.45012255255781,
-    "longitude": -3.7037047897267947
   },
   "1e252e1d": {
     "location_name": "Centro Socio Comunitario Colonias Históricas",
@@ -264,13 +271,6 @@
     "latitude": 40.47324881250678,
     "longitude": -3.5784908616003723
   },
-  "b1a47d14": {
-    "location_name": "Centro Sociocultural Francisco Fatou (Villa de Vallecas)",
-    "address": "CALLE MANUEL VELEZ 10",
-    "district": "VillaDeVallecas",
-    "latitude": 40.37959032098656,
-    "longitude": -3.62310875744905
-  },
   "6d0e53b1": {
     "location_name": "Centro Cultural Lope de Vega (Puente de Vallecas)",
     "address": "CALLE CONCEJO DE TEVERGA 1",
@@ -285,8 +285,8 @@
     "latitude": 40.389367699255175,
     "longitude": -3.6884383126394686
   },
-  "a2e904a5": {
-    "location_name": "Nave de Terneras del Centro Cultural Casa del Reloj",
+  "9c620465": {
+    "location_name": "Espacio de Igualdad Juana Doña. Arganzuela",
     "address": "PASEO CHOPERA 10",
     "district": "Arganzuela",
     "latitude": 40.39307289237465,
@@ -327,12 +327,12 @@
     "latitude": 40.41087442118042,
     "longitude": -3.6538891267077664
   },
-  "b470f69d": {
-    "location_name": "Centro Cultural Federico Chueca (Hortaleza)",
-    "address": "CALLE BENITA AVILA 23",
-    "district": "Hortaleza",
-    "latitude": 40.465513265035874,
-    "longitude": -3.650585652034587
+  "94811600": {
+    "location_name": "Centro Sociocultural San Fermín (Usera)",
+    "address": "CALLE ESTAFETA 33",
+    "district": "Usera",
+    "latitude": 40.371654294908154,
+    "longitude": -3.692056897625109
   },
   "5b0073c9": {
     "location_name": "Biblioteca Pública Municipal Iván de Vargas (Centro)",
@@ -340,6 +340,13 @@
     "district": "Centro",
     "latitude": 40.41410290844665,
     "longitude": -3.7098591212735883
+  },
+  "2a930101": {
+    "location_name": "Espacio de Igualdad Ana Orantes. Barajas",
+    "address": "CALLE PLAYA DE SAN JUAN 6",
+    "district": "Barajas",
+    "latitude": 40.473659104975354,
+    "longitude": -3.592395079190456
   },
   "212de84d": {
     "location_name": "Espacio de Igualdad Elena Arnedo Soriano. Retiro",
@@ -404,13 +411,6 @@
     "latitude": 40.40596936645757,
     "longitude": -3.698589986849812
   },
-  "1a009f5e": {
-    "location_name": "Plaza de Daoíz y Velarde",
-    "address": "PLAZA DAOIZ Y VELARDE 2",
-    "district": "Retiro",
-    "latitude": 40.402190438836826,
-    "longitude": -3.6772826298329093
-  },
   "61a0fba7": {
     "location_name": "Centro Cultural Carril del Conde (Hortaleza)",
     "address": "CALLE CARRIL DEL CONDE 57",
@@ -418,19 +418,19 @@
     "latitude": 40.46089499555313,
     "longitude": -3.654366821391548
   },
-  "c6c5db82": {
-    "location_name": "Centro Cultural Sanchinarro - Hispanidad (Hortaleza)",
-    "address": "CALLE PRINCESA DE EBOLI 29",
-    "district": "Hortaleza",
-    "latitude": 40.49042200599307,
-    "longitude": -3.6553467891079854
-  },
   "a15e3fff": {
     "location_name": "Centro Cultural Hortaleza",
     "address": "CALLE SANTA VIRGILIA 15",
     "district": "Hortaleza",
     "latitude": 40.47682410775741,
     "longitude": -3.6420497457238
+  },
+  "c6c5db82": {
+    "location_name": "Centro Cultural Sanchinarro - Hispanidad (Hortaleza)",
+    "address": "CALLE PRINCESA DE EBOLI 29",
+    "district": "Hortaleza",
+    "latitude": 40.49042200599307,
+    "longitude": -3.6553467891079854
   },
   "f57701ad": {
     "location_name": "Centro de Información y Educación Ambiental Casa de Campo",
@@ -446,6 +446,13 @@
     "latitude": 40.39466755008527,
     "longitude": -3.700396761468562
   },
+  "1a630411": {
+    "location_name": "Espacio de Igualdad Lourdes Hernández. Carabanchel",
+    "address": "CALLE COMANDANTE FONTANES 8",
+    "district": "Carabanchel",
+    "latitude": 40.395326406887946,
+    "longitude": -3.721622686264932
+  },
   "a77bed0e": {
     "location_name": "Centro Cultural Príncipe de Asturias (Ciudad Lineal)",
     "address": "CALLE HERMANOS GARCIA NOBLEJAS 14",
@@ -453,12 +460,19 @@
     "latitude": 40.43644651057092,
     "longitude": -3.6372924261150033
   },
-  "3c67bbc4": {
-    "location_name": "Centro Cultural San Francisco La Prensa (Carabanchel)",
-    "address": "CALLE ALISEDA 4",
-    "district": "Carabanchel",
-    "latitude": 40.37691447788016,
-    "longitude": -3.7416256113806847
+  "12355570": {
+    "location_name": "Biblioteca Pública Municipal Eugenio Trías. Casa de Fieras de El Retiro (Retiro)",
+    "address": "PASEO FERNÁN NÚÑEZ 24",
+    "district": "Retiro",
+    "latitude": 40.4166091081099,
+    "longitude": -3.6795930368034804
+  },
+  "05a2048c": {
+    "location_name": "Centro Cultural Benjamín Palencia (Villa de Vallecas)",
+    "address": "AVENIDA LA GAVIA 55",
+    "district": "VillaDeVallecas",
+    "latitude": 40.36691109856854,
+    "longitude": -3.6164419466246676
   },
   "5ec0d445": {
     "location_name": "Biblioteca Pública Municipal Francisco Ayala (Vicálvaro)",
@@ -509,6 +523,13 @@
     "latitude": 40.47900813206291,
     "longitude": -3.709138377702435
   },
+  "32296fa0": {
+    "location_name": "Espacio de Igualdad María Moliner. Villa de Vallecas",
+    "address": "CALLE HONRUBIA 4",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37128211425518,
+    "longitude": -3.6292460351699867
+  },
   "ab545dfb": {
     "location_name": "Centro Cultural Alfredo Kraus (Fuencarral - El Pardo)",
     "address": "GLORIETA PRADERA DE VAQUERIZAS 9",
@@ -544,13 +565,6 @@
     "latitude": 40.42299730556785,
     "longitude": -3.6625213630031794
   },
-  "32296fa0": {
-    "location_name": "Espacio de Igualdad María Moliner. Villa de Vallecas",
-    "address": "CALLE HONRUBIA 4",
-    "district": "VillaDeVallecas",
-    "latitude": 40.37128211425518,
-    "longitude": -3.6292460351699867
-  },
   "9c07c98c": {
     "location_name": "Espacio Cultural Núñez de Balboa, 40 (Salamanca)",
     "address": "CALLE NUÑEZ DE BALBOA 40",
@@ -565,12 +579,26 @@
     "latitude": 40.44834125150792,
     "longitude": -3.6761992414203526
   },
+  "08cc2680": {
+    "location_name": "Centro Sociocultural Alfonso XII (Fuencarral - El Pardo)",
+    "address": "CALLE MIRA EL RIO 4",
+    "district": "Fuencarral-ElPardo",
+    "latitude": 40.519673311658686,
+    "longitude": -3.7779055687726535
+  },
   "9e9db1a1": {
     "location_name": "Centro Sociocultural Valle Inclán (Fuencarral - El Pardo)",
     "address": "CALLE ARZOBISPO MORCILLO 7",
     "district": "Fuencarral-ElPardo",
     "latitude": 40.48106787416528,
     "longitude": -3.6933504628706095
+  },
+  "1a009f5e": {
+    "location_name": "Plaza de Daoíz y Velarde",
+    "address": "PLAZA DAOIZ Y VELARDE 2",
+    "district": "Retiro",
+    "latitude": 40.402190438836826,
+    "longitude": -3.6772826298329093
   },
   "40c9bbca": {
     "location_name": "Centro Cultural el Torito (Moratalaz)",
@@ -599,13 +627,6 @@
     "district": "Centro",
     "latitude": 40.42802889001877,
     "longitude": -3.710182353581842
-  },
-  "65c43a3d": {
-    "location_name": "Parroquia Santos Inocentes",
-    "address": "CALLE EMBAJADORES 209",
-    "district": "Arganzuela",
-    "latitude": 40.38711705327618,
-    "longitude": -3.6903264029480414
   },
   "bf703bb0": {
     "location_name": "Parroquia Beata María Ana de Jesús",
@@ -642,13 +663,6 @@
     "latitude": 40.49504564211655,
     "longitude": -3.6880070256093758
   },
-  "1a630411": {
-    "location_name": "Espacio de Igualdad Lourdes Hernández. Carabanchel",
-    "address": "CALLE COMANDANTE FONTANES 8",
-    "district": "Carabanchel",
-    "latitude": 40.395326406887946,
-    "longitude": -3.721622686264932
-  },
   "38e0e792": {
     "location_name": "Casa del Lector",
     "address": "PASEO CHOPERA 14",
@@ -669,13 +683,6 @@
     "district": "Salamanca",
     "latitude": 40.4293927571053,
     "longitude": -3.664846244443566
-  },
-  "c2271205": {
-    "location_name": "Espacio de Igualdad Emilia Pardo Bazán. Ciudad Lineal",
-    "address": "AVENIDA BADAJOZ 60",
-    "district": "CiudadLineal",
-    "latitude": 40.442311100791215,
-    "longitude": -3.6534806246311913
   },
   "1a7c6818": {
     "location_name": "Centro de Información y Educación Ambiental de Dehesa de la Villa",
@@ -732,12 +739,19 @@
     "latitude": 40.33378974534553,
     "longitude": -3.698026716448742
   },
-  "e232e586": {
-    "location_name": "Espacio de Igualdad María Zambrano. Chamberí",
-    "address": "CALLE ANDRES MELLADO 44",
-    "district": "Chamberi",
-    "latitude": 40.433958260960964,
-    "longitude": -3.7143358486689415
+  "f07e42d3": {
+    "location_name": "Centro Cultural Zazuar (Villa de Vallecas)",
+    "address": "CALLE ZAZUAR 4",
+    "district": "VillaDeVallecas",
+    "latitude": 40.38281866921273,
+    "longitude": -3.6061377076487906
+  },
+  "df400a29": {
+    "location_name": "Centro Cultural la Elipa (Ciudad Lineal)",
+    "address": "CALLE SANTA FELICIDAD 39",
+    "district": "CiudadLineal",
+    "latitude": 40.42446957496409,
+    "longitude": -3.6504201407465917
   },
   "824774c3": {
     "location_name": "Centro de Cultura Contemporánea CondeDuque",
@@ -760,26 +774,12 @@
     "latitude": 40.37738097077752,
     "longitude": -3.715659887802671
   },
-  "21406225": {
-    "location_name": "Biblioteca Pública Municipal Benjamín Palencia (Villa de Vallecas)",
-    "address": "AVENIDA LA GAVIA 55",
-    "district": "VillaDeVallecas",
-    "latitude": 40.36691109856854,
-    "longitude": -3.6164419466246676
-  },
   "4f409aab": {
     "location_name": "Salón y sala de exposiciones en Junta Municipal de Usera",
     "address": "AVENIDA RAFAELA YBARRA 41",
     "district": "Usera",
     "latitude": 40.3823867401053,
     "longitude": -3.710861696949648
-  },
-  "402a0176": {
-    "location_name": "Centro Cultural Julio Cortázar (Moncloa - Aravaca)",
-    "address": "CALLE ANTONIO MACHADO 20",
-    "district": "Moncloa-Aravaca",
-    "latitude": 40.46678417843686,
-    "longitude": -3.7195598670929315
   },
   "3182d5e2": {
     "location_name": "Centro Sociocultural Eduardo Chillida (Moratalaz)",
@@ -809,26 +809,12 @@
     "latitude": 40.49319040214108,
     "longitude": -3.606390228323425
   },
-  "2a930101": {
-    "location_name": "Espacio de Igualdad Ana Orantes. Barajas",
-    "address": "CALLE PLAYA DE SAN JUAN 6",
-    "district": "Barajas",
-    "latitude": 40.473659104975354,
-    "longitude": -3.592395079190456
-  },
   "58c0410c": {
     "location_name": "Centro Cultural Antonio Machado (San Blas - Canillejas)",
     "address": "CALLE SAN ROMAN DEL VALLE 8",
     "district": "SanBlas-Canillejas",
     "latitude": 40.420280457570335,
     "longitude": -3.621730741880216
-  },
-  "f07e42d3": {
-    "location_name": "Centro Cultural Zazuar (Villa de Vallecas)",
-    "address": "CALLE ZAZUAR 4",
-    "district": "VillaDeVallecas",
-    "latitude": 40.38281866921273,
-    "longitude": -3.6061377076487906
   },
   "dac4ad46": {
     "location_name": "Instalación Deportiva Municipal Básica Pump Track de Butarque",
@@ -865,19 +851,19 @@
     "latitude": 40.3347558542528,
     "longitude": -3.7008037217338274
   },
-  "a172fa00": {
-    "location_name": "Centro Sociocultural Montecarmelo (Fuencarral - El Pardo)",
-    "address": "Carretera M-607 Km 13 L-10",
-    "district": "Fuencarral-ElPardo",
-    "latitude": 40.515712291624084,
-    "longitude": -3.6860532895354448
-  },
   "63c0a6a0": {
     "location_name": "Centro Sociocultural Teresa de Calcuta (Barajas)",
     "address": "PLAZA NAVIO 4",
     "district": "Barajas",
     "latitude": 40.455320740232835,
     "longitude": -3.5876301858469386
+  },
+  "a172fa00": {
+    "location_name": "Centro Sociocultural Montecarmelo (Fuencarral - El Pardo)",
+    "address": "Carretera M-607 Km 13 L-10",
+    "district": "Fuencarral-ElPardo",
+    "latitude": 40.515712291624084,
+    "longitude": -3.6860532895354448
   },
   "aa25e685": {
     "location_name": "Centro Cultural Fuente de San Pedro - Valderrivas (Vicálvaro)",
@@ -899,6 +885,13 @@
     "district": "SanBlas-Canillejas",
     "latitude": 40.44844757572015,
     "longitude": -3.598099871155595
+  },
+  "e232e586": {
+    "location_name": "Espacio de Igualdad María Zambrano. Chamberí",
+    "address": "CALLE ANDRES MELLADO 44",
+    "district": "Chamberi",
+    "latitude": 40.433958260960964,
+    "longitude": -3.7143358486689415
   },
   "fef6f71f": {
     "location_name": "Jardín del Bulevar de Peña Gorbea",
@@ -928,12 +921,26 @@
     "latitude": 40.382311100280766,
     "longitude": -3.7227552919050586
   },
+  "53979c9c": {
+    "location_name": "Parque Enrique Tierno Galván",
+    "address": "CALLE MENESES 4",
+    "district": "Arganzuela",
+    "latitude": 40.39210151448589,
+    "longitude": -3.681620654746187
+  },
   "db46a17d": {
     "location_name": "Parque de Las Cruces",
     "address": "AVENIDA POBLADOS 74",
     "district": "Carabanchel",
     "latitude": 40.37746689917427,
     "longitude": -3.7547689345277977
+  },
+  "297b23a2": {
+    "location_name": "Espacio de Igualdad Lucía Sánchez Saornil. San Blas-Canillejas",
+    "address": "PLAZA EURIPIDES 1",
+    "district": "SanBlas-Canillejas",
+    "latitude": 40.449003967549075,
+    "longitude": -3.6069161377213526
   },
   "0402c527": {
     "location_name": "Aula ambiental La Cabaña del Retiro",
@@ -955,12 +962,12 @@
     "latitude": 40.42737760210632,
     "longitude": -3.7106116887809817
   },
-  "94811600": {
-    "location_name": "Centro Sociocultural San Fermín (Usera)",
-    "address": "CALLE ESTAFETA 33",
-    "district": "Usera",
-    "latitude": 40.371654294908154,
-    "longitude": -3.692056897625109
+  "b470f69d": {
+    "location_name": "Centro Cultural Federico Chueca (Hortaleza)",
+    "address": "CALLE BENITA AVILA 23",
+    "district": "Hortaleza",
+    "latitude": 40.465513265035874,
+    "longitude": -3.650585652034587
   },
   "5175bde4": {
     "location_name": "Centro de Día Municipal 'Mora de Rubielos'",
@@ -990,12 +997,12 @@
     "latitude": 40.39597072367931,
     "longitude": -3.7562716852987847
   },
-  "f6706f88": {
-    "location_name": "Teatro Municipal de Vallecas",
-    "address": "CALLE PASO DE VILLAMANRIQUE 3",
-    "district": "VillaDeVallecas",
-    "latitude": 40.37762362093048,
-    "longitude": -3.6229095774784765
+  "e7c7e926": {
+    "location_name": "Biblioteca Pública Municipal Victoria Prego (Carabanchel)",
+    "address": "AVENIDA CARABANCHEL ALTO 53",
+    "district": "Carabanchel",
+    "latitude": 40.36161849969019,
+    "longitude": -3.7537019050296867
   },
   "7d1896a5": {
     "location_name": "Jardines de la Plaza de Chamberí",
@@ -1064,12 +1071,12 @@
     "latitude": 40.337870856032524,
     "longitude": -3.5813821771569554
   },
-  "ccc906e4": {
-    "location_name": "Auditorio y sala de exposiciones Paco de Lucía (Latina)",
-    "address": "AVENIDA LAS AGUILAS 2",
-    "district": "Latina",
-    "latitude": 40.38493929920335,
-    "longitude": -3.7641963952601154
+  "3f386eb8": {
+    "location_name": "Biblioteca Pública Municipal Gloria Fuertes (Barajas)",
+    "address": "AVENIDA LOGROÑO 179",
+    "district": "Barajas",
+    "latitude": 40.46055947228695,
+    "longitude": -3.5937461811785347
   },
   "b32cd0eb": {
     "location_name": "Centro Cultural José Luis López Vázquez (San Blas - Canillejas)",
@@ -1106,13 +1113,6 @@
     "latitude": 40.399832138328044,
     "longitude": -3.6212720265227873
   },
-  "a0c50125": {
-    "location_name": "Centro Cultural Fernando de los Ríos (Latina)",
-    "address": "CALLE CAMARENA 10",
-    "district": "Latina",
-    "latitude": 40.395739032378984,
-    "longitude": -3.7566163518635967
-  },
   "665f7b8a": {
     "location_name": "Centro Cultural Juan Genovés (Moncloa - Aravaca)",
     "address": "TRAVESIA CA&amp;Ntilde;O 5",
@@ -1120,19 +1120,19 @@
     "latitude": 40.45867841791346,
     "longitude": -3.7863499043313373
   },
+  "1d11f16a": {
+    "location_name": "Biblioteca Pública Municipal María Lejárraga (Hortaleza)",
+    "address": "CALLE PRINCESA DE EBOLI 29",
+    "district": "Hortaleza",
+    "latitude": 40.49041562546542,
+    "longitude": -3.655356751728003
+  },
   "eb02bd78": {
     "location_name": "Biblioteca Pública Municipal Pío Baroja (Arganzuela)",
     "address": "CALLE ARGANDA 12",
     "district": "Arganzuela",
     "latitude": 40.40003652682007,
     "longitude": -3.7074488154950584
-  },
-  "e7c7e926": {
-    "location_name": "Biblioteca Pública Municipal Victoria Prego (Carabanchel)",
-    "address": "AVENIDA CARABANCHEL ALTO 53",
-    "district": "Carabanchel",
-    "latitude": 40.36161849969019,
-    "longitude": -3.7537019050296867
   },
   "28cc7d13": {
     "location_name": "Biblioteca Pública Municipal Francisco Umbral (Villaverde)",
@@ -1147,13 +1147,6 @@
     "district": "Usera",
     "latitude": 40.366768324753416,
     "longitude": -3.701141063083806
-  },
-  "1d11f16a": {
-    "location_name": "Biblioteca Pública Municipal María Lejárraga (Hortaleza)",
-    "address": "CALLE PRINCESA DE EBOLI 29",
-    "district": "Hortaleza",
-    "latitude": 40.49041562546542,
-    "longitude": -3.655356751728003
   },
   "8df27ab6": {
     "location_name": "Biblioteca Pública Municipal La Elipa (Ciudad Lineal)",
@@ -1190,12 +1183,12 @@
     "latitude": 40.42941133441142,
     "longitude": -3.6416899839787695
   },
-  "3f386eb8": {
-    "location_name": "Biblioteca Pública Municipal Gloria Fuertes (Barajas)",
-    "address": "AVENIDA LOGROÑO 179",
-    "district": "Barajas",
-    "latitude": 40.46055947228695,
-    "longitude": -3.5937461811785347
+  "a0c50125": {
+    "location_name": "Centro Cultural Fernando de los Ríos (Latina)",
+    "address": "CALLE CAMARENA 10",
+    "district": "Latina",
+    "latitude": 40.395739032378984,
+    "longitude": -3.7566163518635967
   },
   "8bc8072f": {
     "location_name": "Centro Deportivo Municipal Barajas",
@@ -1218,6 +1211,20 @@
     "latitude": 40.37881526578977,
     "longitude": -3.7818814193235477
   },
+  "402a0176": {
+    "location_name": "Centro Cultural Julio Cortázar (Moncloa - Aravaca)",
+    "address": "CALLE ANTONIO MACHADO 20",
+    "district": "Moncloa-Aravaca",
+    "latitude": 40.46678417843686,
+    "longitude": -3.7195598670929315
+  },
+  "6ebb77f9": {
+    "location_name": "Auditorio Municipal al aire libre Lola Camarena",
+    "address": "AVENIDA LA GAVIA 13",
+    "district": "VillaDeVallecas",
+    "latitude": 40.37447621683769,
+    "longitude": -3.6101291550314283
+  },
   "9e757641": {
     "location_name": "Centro Sociocultural Aula de Aire Libre (Puente de Vallecas)",
     "address": "CALLE SIERRA CARBONERA 74",
@@ -1231,6 +1238,13 @@
     "district": "Latina",
     "latitude": 40.39950355569066,
     "longitude": -3.775020201264123
+  },
+  "ccc906e4": {
+    "location_name": "Auditorio y sala de exposiciones Paco de Lucía (Latina)",
+    "address": "AVENIDA LAS AGUILAS 2",
+    "district": "Latina",
+    "latitude": 40.38493929920335,
+    "longitude": -3.7641963952601154
   },
   "f616b9eb": {
     "location_name": "Instalación Deportiva Municipal Básica Los Rosales I",
@@ -1259,13 +1273,6 @@
     "district": "CiudadLineal",
     "latitude": 40.43644651057092,
     "longitude": -3.6372924261150033
-  },
-  "4417d2f9": {
-    "location_name": "Centro Sociocultural Oporto (Carabanchel)",
-    "address": "AVENIDA OPORTO 78",
-    "district": "Carabanchel",
-    "latitude": 40.38682740756541,
-    "longitude": -3.7277493066262406
   },
   "b4d499b0": {
     "location_name": "Centro Cultural Daoíz y Velarde",
